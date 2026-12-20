@@ -15,39 +15,36 @@ Replace the bracketed inputs. Leave optional fields blank when they do not apply
 ```text
 Extract a design system.
 
-WHAT I NEED
+My brief — [Screens, component source, brand rules and platform]
+Naming conventions and limits on migration — [optional]
+
+Find the smallest useful system
+
+Use the screens and component source as evidence. Annotate a dense view and a sparse view with component role, state and actual value. Identify one change the system should make easy, such as increasing control contrast without altering marketing illustrations. Avoid publishing packages or changing consumers outside the requested scope.
+
 Group repeated decisions by function. Identify near-duplicate colors, spacing and type styles. Propose a small semantic token set, component states and usage boundaries. Map two real screens onto it before adding exceptions.
 
-MY MATERIAL
-- Starting information — [Screens, component source, brand rules and platform]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
-
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Use a real task as the unit of comparison. Write down the starting state, the first decision, the expected next state and how someone knows it worked. Preserve the original and work in an isolated draft. Carry through the actual content and the longest realistic labels. Separate content constraints from style preferences.
-
-2. Separate roles from coincidences
+1. Separate roles from coincidences
 
 Inventory actual repeated values and states. Group by purpose before matching appearance. Distinguish a value reused accidentally from a relationship that should stay synchronized. Identify private component tokens, semantic aliases and base values. For example, a destructive action and an invalid input can share a red today but require separate roles.
 
-3. Define a minimal component contract
+Before recommending a third-party component, compare its public props, naming, focus contract, dependencies and styling escape hatches with the existing implementation. A similar appearance is insufficient reason for a migration.
+
+2. Define a minimal component contract
 
 Specify a minimal token tree with names, units, defaults and a real use. Define the public API of one component, including content limits, keyboard behavior and supported combinations of loading, disabled and error states. State which combinations are invalid. Apply the system to one dense screen and one sparse screen before freezing it.
 
-4. Migrate and check exceptions
+3. Migrate and check exceptions
 
 Show the migration of a real instance, the legacy alias period and the point at which an old token can be removed. Provide a small visual regression matrix and a rule for accepting exceptions. Avoid designing unused variants or inventing a dark theme.
 
-5. Challenge the result
+4. Break one proposed abstraction
+
+Find two values that match today but must be able to change independently, and two values that differ only through accidental drift. Simulate a change to the base token. Trace affected consumers and show which ones should remain stable. Split aliases when ownership or behavior diverges.
 
 Check error, disabled, busy, focus and high-contrast states. Show where the system needs flexibility and which original styles must remain.
 
-For rendered work, compare the same state at phone and desktop widths and near the point where navigation changes. Try keyboard-only control, visible focus, zoom, touch, back and reduced motion. For a screen that fetches data, inspect slow, empty and failed states. Check one route through to completion. With screenshots alone, describe visible evidence and list interactions that still require a live page. Never infer motion quality or screen-reader support from pixels.
-
-6. Deliver the result
+5. Migration example
 
 Token definitions, reusable component contracts and a migration sequence with the first example.
 
@@ -56,6 +53,6 @@ Show one real migration as old value, new alias, component state and consuming s
 
 ## What a useful answer looks like
 
-A useful entry might tie a field's error border to a semantic danger token and separately define the icon and message. The acceptance check is that the invalid state remains legible without color.
+> Suppose a destructive action and an overdue status both use the same red. Give them distinct semantic aliases over one primitive. Changing the action's hover shade must leave the overdue status unchanged. Include that pair in the regression fixture.
 
 Identical current values are insufficient reason to merge tokens with unrelated future uses.

@@ -4,7 +4,7 @@
 
 Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
 
-- [Build five distinct portfolios](portfolio-lab.md) — A comparison page with paired versions, revision and viewport selectors, source links, evidence, remaining flaws and a recommendation.
+- [Build five distinct portfolios](portfolio-lab.md) — A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation.
 
 - [Research a visual direction](design-research.md) — A sourced visual brief with annotated decisions, a rough layout in words and a first prototype experiment.
 

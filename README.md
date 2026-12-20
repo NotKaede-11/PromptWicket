@@ -34,7 +34,7 @@ Use redacted material. Leave out credentials, private records and content you ca
 
 - **Task** prompts aim for a usable result with checks suited to the available evidence. Give a time limit or ask for a particular format in the optional fields.
 - **Interactive** prompts for tutoring, defense and interview practice wait for your answer. Reply naturally to continue.
-- **Multi-stage** work can span sessions. The portfolio lab calls for five runnable options, two reviews per option and a side-by-side comparison. Save the checkpoint before switching sessions.
+- **Multi-stage** work can span sessions. The portfolio lab starts with five runnable designs. Each gets two rounds of revision, a content audit and a side-by-side comparison with the existing site. Save the checkpoint before switching sessions.
 
 You can use these with any assistant or your own skills. [SkillWicket](https://github.com/NotKaede-11/SkillWicket) is an optional companion for reusable development and design workflows. No installation or account with a specific service is required to read or copy a prompt.
 

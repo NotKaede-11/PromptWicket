@@ -75,9 +75,11 @@ class LibraryTests(unittest.TestCase):
     def test_copied_procedure(self):
         a, b = [r for r in self.rows if r["mode"] == "task"][:2]
         page = self.root / b["path"]
-        section = re.compile(r"^2\. .*?(?=^5\. )", re.M | re.S)
-        copied = section.search(extract(self.root, a)).group()
-        text = section.sub(lambda _: copied, page.read_text(encoding="utf-8"))
+        original = extract(self.root, b)
+        copied = extract(self.root, a).replace(a["inputs"], b["inputs"])
+        copied = copied.replace(a["deliverable"], b["deliverable"])
+        copied = re.sub(r"^([1-9]\d*)\. .+$", r"\1. Changed heading", copied, flags=re.M)
+        text = page.read_text(encoding="utf-8").replace(original, copied)
         page.write_text(text, encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "Duplicate workflow"):
             validate(self.root)

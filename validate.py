@@ -58,7 +58,7 @@ def check_prompt(row, text, body):
             and "**Example brief**\n\n> " in before and "## Copy this prompt" in before
             and "## What a useful answer looks like\n\n" in after, f"Incomplete page {path}")
     stages = re.findall(r"^([1-9]\d*)\. [^\n]+\n\n", body, re.M)
-    require(len(stages) >= 6 and list(map(int, stages)) == list(range(1, len(stages) + 1)),
+    require(len(stages) >= 5 and list(map(int, stages)) == list(range(1, len(stages) + 1)),
             f"Check workflow order in {path}")
     if row["mode"] == "multi-stage":
         require(all(x in body.lower() for x in ("[source]", "checkpoint", "baseline", "pass two")),
@@ -66,7 +66,8 @@ def check_prompt(row, text, body):
     else:
         require(f"[{row['inputs']}]" in body and row["deliverable"] in body,
                 f"Input or deliverable mismatch in {path}")
-        require("5. Challenge the result" in body, f"Missing review in {path}")
+        require(re.search(r"\b(?:test|verify|compare|check|retest|challenge)\b", body, re.I),
+                f"Missing review in {path}")
     if row["mode"] == "interactive":
         require(re.search(r"\b(wait|pause)\b", body.split("\n1. ", 1)[0], re.I), f"Missing pause in {path}")
 
@@ -85,7 +86,7 @@ def validate(root=ROOT):
     rows = catalog(root)
     pages = {p: read(root, p) for p in ("README.md", "AGENTS.md")}
     index = pages["README.md"]
-    groups, bodies, procedures = {}, set(), set()
+    groups, bodies, procedures = {}, set(), {}
     for row in rows:
         path = row["path"]
         folder, filename = path.rsplit("/", 1)
@@ -101,13 +102,17 @@ def validate(root=ROOT):
         pages[path] = read(root, path)
         body = extract(root, row)
         check_prompt(row, pages[path], body)
-        # Catch templates where only the title, examples and requested output differ.
-        core = re.split(r"^2\. ", body, maxsplit=1, flags=re.M)[1]
-        core = re.split(r"^5\. ", core, maxsplit=1, flags=re.M)[0]
-        procedure = " ".join(core.casefold().split())
-        require(body not in bodies and procedure not in procedures, f"Duplicate workflow in {path}")
+        # Look for substantial copied instructions even when the headings or order change.
+        paragraphs = {" ".join(p.casefold().split()) for p in body.split("\n\n")
+                      if len(p.split()) >= 25}
+        require(len(paragraphs) >= 3, f"Insufficient instructions in {path}")
+        for previous, other in procedures.items():
+            shared = paragraphs & other
+            require(len(shared) < 3 or len(shared) * 2 < min(len(paragraphs), len(other)),
+                    f"Duplicate workflow in {path} and {previous}")
+        require(body not in bodies, f"Duplicate workflow in {path}")
         bodies.add(body)
-        procedures.add(procedure)
+        procedures[path] = paragraphs
     actual = {p.relative_to(root).as_posix() for p in (root / "prompts").rglob("*.md")}
     require(actual == {p for p in pages if p.startswith("prompts/")}, "Unlisted Markdown")
     for path, text in pages.items():

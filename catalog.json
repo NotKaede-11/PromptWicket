@@ -6,7 +6,7 @@
     "path": "prompts/web-design/portfolio-lab.md",
     "inputs": "My approved biography, work samples, design constraints and preferred tools",
     "mode": "multi-stage",
-    "deliverable": "A comparison page with paired versions, revision and viewport selectors, source links, evidence, remaining flaws and a recommendation. With chat only, provide independently usable page source in stages and mark browser checks pending."
+    "deliverable": "A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation. With chat only, provide independently usable page source in stages and mark browser checks pending."
   },
   {
     "id": "design-research",
