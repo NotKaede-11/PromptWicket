@@ -1,0 +1,116 @@
+"""Regression tests for navigation, extraction and intentionally damaged copies."""
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+from validate import ROOT, catalog, extract, validate
+
+
+class LibraryTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name).resolve()
+        for name in ("catalog.json", "AGENTS.md", "README.md", "LICENSE"):
+            shutil.copy(ROOT / name, self.root / name)
+        shutil.copytree(ROOT / "prompts", self.root / "prompts")
+        self.rows = catalog(self.root)
+        self.first = self.root / self.rows[0]["path"]
+
+    def write_catalog(self):
+        (self.root / "catalog.json").write_text(json.dumps(self.rows), encoding="utf-8")
+
+    def append(self, file, text):
+        with file.open("a", encoding="utf-8") as out:
+            out.write("\n" + text + "\n")
+
+    def test_library(self):
+        expected = len(self.rows), len({r["category"] for r in self.rows})
+        self.assertEqual(validate(self.root), expected)
+
+    def test_duplicate_catalog_id(self):
+        self.rows.append(self.rows[0])
+        self.write_catalog()
+        with self.assertRaisesRegex(ValueError, "Duplicate id"):
+            catalog(self.root)
+
+    def test_disallow_catalog_traversal(self):
+        self.rows[0]["path"] = "prompts/../README.md"
+        self.write_catalog()
+        with self.assertRaisesRegex(ValueError, "Bad path"):
+            catalog(self.root)
+
+    def test_extra_block(self):
+        self.append(self.first, (chr(96) * 3 + "text\nsecond block\n" + chr(96) * 3))
+        with self.assertRaisesRegex(ValueError, "one block"):
+            validate(self.root)
+
+    def test_local_uri(self):
+        self.append(self.first, "file:///" + "synthetic")
+        with self.assertRaisesRegex(ValueError, "sensitive"):
+            validate(self.root)
+
+    def test_broken_relative_link(self):
+        self.append(self.first, "[broken](../../missing.md)")
+        with self.assertRaisesRegex(ValueError, "Broken link"):
+            validate(self.root)
+
+    def test_missing_category_link(self):
+        index = self.first.parent / "README.md"
+        index.write_text(index.read_text(encoding="utf-8").replace(self.first.name, "missing.md"),
+                         encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "index entry"):
+            validate(self.root)
+
+    def test_leftover_flat_prompt(self):
+        self.append(self.root / "prompts" / "stray.md", "unlisted")
+        with self.assertRaisesRegex(ValueError, "Unlisted"):
+            validate(self.root)
+
+    def test_copied_procedure(self):
+        a, b = [r for r in self.rows if r["mode"] == "task"][:2]
+        page = self.root / b["path"]
+        section = re.compile(r"^2\. .*?(?=^5\. )", re.M | re.S)
+        copied = section.search(extract(self.root, a)).group()
+        text = section.sub(lambda _: copied, page.read_text(encoding="utf-8"))
+        page.write_text(text, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Duplicate workflow"):
+            validate(self.root)
+
+    def test_interactive_turn(self):
+        row = next(r for r in self.rows if r["mode"] == "interactive")
+        page = self.root / row["path"]
+        page.write_text(re.sub("wait", "continue", page.read_text(encoding="utf-8"),
+                               flags=re.I), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Missing pause"):
+            validate(self.root)
+
+
+class SelectionTests(unittest.TestCase):
+    def select(self, *args):
+        return subprocess.run([sys.executable, "-B", str(ROOT / "choose.py"), *args],
+                              capture_output=True, text=True, encoding="utf-8")
+
+    def test_all_ids(self):
+        output = self.select()
+        self.assertEqual(output.returncode, 0, output.stderr)
+        self.assertEqual([line.split()[0] for line in output.stdout.splitlines()],
+                         [r["id"] for r in catalog()])
+
+    def test_print_only_body(self):
+        for slug in ("resume", "interview", "portfolio-lab"):
+            row = next(r for r in catalog() if r["id"] == slug)
+            result = self.select(slug)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(result.stdout, extract(ROOT, row) + "\n")
+            self.assertNotIn("**Example brief**", result.stdout)
+
+    def test_unknown_id(self):
+        result = self.select("../README.md")
+        self.assertEqual(result.returncode, 2)
+        self.assertFalse(result.stdout)

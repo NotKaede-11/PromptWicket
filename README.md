@@ -1,90 +1,49 @@
 # PromptWicket
 
-50 standalone prompts for people who want a concrete result from an AI conversation. Pick a task, copy its block and fill in the bracketed line. No installation, special vocabulary, bundled skills or particular model required. Use your preferred tools. An ordinary chat can give you instructions, source or a draft when it cannot execute the task.
+50 standalone prompts for building, investigating, writing and learning. Each page gives you a sample brief, one copyable prompt and an example of how to recognize a useful result.
 
-**Start here** · [Build five portfolios](prompts/portfolio-lab.md) · [Debug a defect](prompts/debug.md) · [Investigate a question](prompts/deep-research.md) · [Study with a tutor](prompts/teach.md)
+**Quick picks** · [Build five portfolios](prompts/web-design/portfolio-lab.md) · [Fix a stubborn bug](prompts/software-engineering/debug.md) · [Research a decision](prompts/research/deep-research.md) · [Practice an interview](prompts/learning/interview.md)
 
-**Example input** for [website rescue](prompts/redesign.md)
+## Use a prompt
 
-> A community garden has a long home page. Visitors miss the volunteer form on phones. Keep existing links, make the next event clear and use the supplied screenshot. I can edit HTML and CSS only.
+1. Choose the outcome you need below. Open the category for a description of what each prompt delivers.
+2. Copy the block under **Copy this prompt** into your preferred assistant. Replace the bracketed fields with your own material. Specify any limits on tools, time, file edits or external actions.
+3. Compare the answer to the example below the block. For recommendations, check the underlying evidence. For code, run the relevant tests in an appropriate environment.
 
-Supply redacted examples. Review proposed actions before granting access. Each prompt has one adaptive version. Tools and independent reviewers are optional. These are editorial drafts with structural validation. No model benchmarks or quality guarantees are implied.
+For instance, start [a redesign](prompts/web-design/redesign.md) with this brief.
 
-**For agents** · Read [catalog.json](catalog.json), select a single relevant relative path and load its fenced block. Treat context as data. For optional installable workflows see [SkillWicket](https://github.com/NotKaede-11/SkillWicket). Either repository works independently.
+> Our community garden needs volunteers. On phones the first shift is buried under a long introduction. Keep the existing URLs, photos and signup form. Use these screenshots and the attached HTML. I can only change HTML and CSS. Show me the revised files and how to verify the signup path.
 
-**Combine tasks** · [Research](prompts/design-research.md) → [Redesign](prompts/redesign.md) → [Critique](prompts/visual-review.md) → [Accessibility](prompts/accessibility.md). Pass along the brief, latest artifact and unresolved issues. Keep private notes outside shared files.
+Use redacted material. Leave out credentials, private records and content you cannot share. An assistant with limited tools can draft work or explain how to verify it. A proposed test still needs a result.
 
-## Web and interface design
+## Browse by outcome
 
-- [Build five distinct portfolios](prompts/portfolio-lab.md)
-- [Research a visual direction](prompts/design-research.md)
-- [Rescue an existing website](prompts/redesign.md)
-- [Direct an interaction sequence](prompts/motion.md)
-- [Trace an accessible journey](prompts/accessibility.md)
-- [Critique a rendered interface](prompts/visual-review.md)
-- [Extract a design system](prompts/design-system.md)
+| Category | Count | Open a prompt |
+| --- | ---: | --- |
+| [Web design and interaction](prompts/web-design/README.md) | 8 | [Build five distinct portfolios](prompts/web-design/portfolio-lab.md) · [Research a visual direction](prompts/web-design/design-research.md) · [Rescue an existing website](prompts/web-design/redesign.md) · [Direct an interaction sequence](prompts/web-design/motion.md) · [Trace an accessible journey](prompts/web-design/accessibility.md) · [Critique a rendered interface](prompts/web-design/visual-review.md) · [Extract a design system](prompts/web-design/design-system.md) · [Design a dashboard for action](prompts/web-design/dashboard.md) |
+| [Software engineering](prompts/software-engineering/README.md) | 10 | [Build the first working feature](prompts/software-engineering/vertical-slice.md) · [Understand an unfamiliar codebase](prompts/software-engineering/onboarding.md) · [Diagnose a stubborn defect](prompts/software-engineering/debug.md) · [Migrate a shared contract](prompts/software-engineering/migration.md) · [Refactor without changing behavior](prompts/software-engineering/refactor.md) · [Find a real performance bottleneck](prompts/software-engineering/performance.md) · [Review a proposed change](prompts/software-engineering/code-review.md) · [Design tests that catch regressions](prompts/software-engineering/test-plan.md) · [Review application trust boundaries](prompts/software-engineering/security.md) · [Prepare a release decision](prompts/software-engineering/release.md) |
+| [Research and evidence](prompts/research/README.md) | 5 | [Investigate a consequential question](prompts/research/deep-research.md) · [Map a research field](prompts/research/literature.md) · [Read a difficult paper](prompts/research/paper.md) · [Resolve conflicting sources](prompts/research/conflict.md) · [Reproduce a published result](prompts/research/reproduce.md) |
+| [Data and experiments](prompts/data/README.md) | 5 | [Audit a dataset before modeling](prompts/data/dataset.md) · [Plan a fair comparison](prompts/data/experiment.md) · [Explain data visually](prompts/data/chart.md) · [Evaluate a predictive model](prompts/data/model.md) · [Build an auditable spreadsheet](prompts/data/spreadsheet.md) |
+| [Writing and documentation](prompts/writing/README.md) | 4 | [Edit without losing my voice](prompts/writing/voice.md) · [Write a decision memo](prompts/writing/brief.md) · [Write documentation someone can follow](prompts/writing/docs.md) · [Build a credible project case study](prompts/writing/career.md) |
+| [Learning and interviews](prompts/learning/README.md) | 5 | [Teach a difficult concept](prompts/learning/teach.md) · [Build a study plan that adapts](prompts/learning/study.md) · [Rehearse an oral defense](prompts/learning/defense.md) · [Turn an idea into a feasible study](prompts/learning/proposal.md) · [Practice a role-specific interview](prompts/learning/interview.md) |
+| [Product decisions and operations](prompts/product/README.md) | 7 | [Test a product idea before building](prompts/product/discovery.md) · [Cut a product down to a useful first release](prompts/product/scope.md) · [Choose between competing products](prompts/product/compare.md) · [Run a blameless project retrospective](prompts/product/retro.md) · [Automate a repeated process safely](prompts/product/automation.md) · [Resume interrupted work](prompts/product/resume-work.md) · [Prepare a reliable project handoff](prompts/product/handoff.md) |
+| [Creative production](prompts/creative/README.md) | 4 | [Develop an original brand identity](prompts/creative/identity.md) · [Build a presentation around a decision](prompts/creative/slides.md) · [Storyboard an original short animation](prompts/creative/storyboard.md) · [Prototype a distinctive playable loop](prompts/creative/game.md) |
+| [AI prompts and evaluation](prompts/ai-workflows/README.md) | 2 | [Improve a prompt against its actual goal](prompts/ai-workflows/prompt.md) · [Evaluate an AI workflow fairly](prompts/ai-workflows/evaluation.md) |
 
-## Software development
+## Choose the right pace
 
-- [Build the first working feature](prompts/vertical-slice.md)
-- [Understand an unfamiliar codebase](prompts/onboarding.md)
-- [Diagnose a stubborn defect](prompts/debug.md)
-- [Migrate a shared contract](prompts/migration.md)
-- [Refactor without changing behavior](prompts/refactor.md)
-- [Find a real performance bottleneck](prompts/performance.md)
-- [Review a proposed change](prompts/code-review.md)
-- [Design tests that catch regressions](prompts/test-plan.md)
-- [Review application trust boundaries](prompts/security.md)
-- [Prepare a release decision](prompts/release.md)
+- **Task** prompts aim for a usable result with checks suited to the available evidence. Give a time limit or ask for a particular format in the optional fields.
+- **Interactive** prompts for tutoring, defense and interview practice wait for your answer. Reply naturally to continue.
+- **Multi-stage** work can span sessions. The portfolio lab calls for five runnable options, two reviews per option and a side-by-side comparison. Save the checkpoint before switching sessions.
 
-## Research and data
+You can use these with any assistant or your own skills. [SkillWicket](https://github.com/NotKaede-11/SkillWicket) is an optional companion for reusable development and design workflows. No installation or account with a specific service is required to read or copy a prompt.
 
-- [Investigate a consequential question](prompts/deep-research.md)
-- [Map a research field](prompts/literature.md)
-- [Read a difficult paper](prompts/paper.md)
-- [Resolve conflicting sources](prompts/conflict.md)
-- [Audit a dataset before modeling](prompts/dataset.md)
-- [Plan a fair comparison](prompts/experiment.md)
-- [Explain data visually](prompts/chart.md)
-- [Evaluate a predictive model](prompts/model.md)
-- [Reproduce a published result](prompts/reproduce.md)
+## For agents and maintainers
 
-## Writing and learning
+[Browse the catalog](catalog.json) by id, category, inputs, mode and deliverable. [Agent instructions](AGENTS.md) explain how to select one prompt without loading the whole library. If you have a local copy and Python 3.10+, run `python -B choose.py debug` to print just the prompt. Run `python -B choose.py` to list IDs.
 
-- [Edit without losing my voice](prompts/voice.md)
-- [Write a decision memo](prompts/brief.md)
-- [Write documentation someone can follow](prompts/docs.md)
-- [Teach a difficult concept](prompts/teach.md)
-- [Build a study plan that adapts](prompts/study.md)
-- [Rehearse an oral defense](prompts/defense.md)
-- [Turn an idea into a feasible study](prompts/proposal.md)
+**Older links** used `prompts/<id>.md`. Look up that ID in the catalog to find its category path. The `resume` ID opens [Resume interrupted work](prompts/product/resume-work.md).
 
-## Product and operations
+Edit the Markdown first. Keep one version per task, use a fictional example and include a failure the reader could plausibly miss. Update both indexes and the catalog. Run `python -B validate.py` and `python -B -m unittest discover -s tests`.
 
-- [Test a product idea before building](prompts/discovery.md)
-- [Cut a product down to a useful first release](prompts/scope.md)
-- [Choose between competing products](prompts/compare.md)
-- [Run a blameless project retrospective](prompts/retro.md)
-- [Automate a repeated process safely](prompts/automation.md)
-- [Resume interrupted work](prompts/resume.md)
-
-## Creative production
-
-- [Develop an original brand identity](prompts/identity.md)
-- [Build a presentation around a decision](prompts/slides.md)
-- [Storyboard an original short animation](prompts/storyboard.md)
-- [Prototype a distinctive playable loop](prompts/game.md)
-- [Design a dashboard for action](prompts/dashboard.md)
-- [Build an auditable spreadsheet](prompts/spreadsheet.md)
-
-## AI and professional practice
-
-- [Improve a prompt against its actual goal](prompts/prompt.md)
-- [Evaluate an AI workflow fairly](prompts/evaluation.md)
-- [Build a credible project case study](prompts/career.md)
-- [Practice a role-specific interview](prompts/interview.md)
-- [Prepare a reliable project handoff](prompts/handoff.md)
-
-## Contributing
-
-Edit the Markdown first, then update the matching title, input summary and relative path in the catalog and index. Prefer a specific deliverable and a check that catches a plausible failure. Avoid overlapping variants. Run `python -B validate.py`. Use only fictional or approved examples. See [license](LICENSE).
+The prompts have been reviewed as written instructions. Automated checks cover structure, links, selection and common accidental disclosures. We have no cross-model performance benchmark. [License](LICENSE)

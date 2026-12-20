@@ -1,41 +1,120 @@
-"""Offline structural checks. No model calls or network."""
+"""Check navigation and copyable content locally, without contacting a model."""
 import json
-from pathlib import Path
 import re
+from pathlib import Path
 
-root = Path(__file__).resolve().parent
-rows = json.loads((root / "catalog.json").read_text(encoding="utf-8"))
-index = (root / "README.md").read_text(encoding="utf-8")
-paths, titles, bodies = set(), set(), set()
-for row in rows:
-    slug = row["id"]
-    path = row["path"]
-    title = row["title"]
-    if not re.fullmatch("[a-z0-9-]+", slug) or path != f"prompts/{slug}.md":
-        raise ValueError(path)
-    if path in paths or title in titles or f"[{title}]({path})" not in index:
-        raise ValueError(title)
+ROOT = Path(__file__).resolve().parent
+SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
+SENSITIVE = re.compile(
+    r"(?i)(?:[a-z]:[\\/]+users[\\/]|/(?:home|users)/|file://|"
+    r"gh[pousr]_[a-z0-9]{30,}|sk-[a-z0-9_-]{32,}|"
+    r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|"
+    r"https?://(?:localhost|127\.0\.0\.1|\[::1\])(?=[:/]|$))"
+)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read(root, path):
     file = root / path
-    if file.is_symlink() or not file.resolve().is_relative_to(root):
-        raise ValueError(path)
+    require(file.resolve() == file and file.is_file(), f"Missing or redirected file {path}")
     text = file.read_text(encoding="utf-8")
-    blocks = re.findall(r"\x60{3}text\n(.*?)\n\x60{3}", text, re.S)
-    if len(blocks) != 1 or not text.startswith("# " + title + "\n"):
-        raise ValueError(path)
-    block = blocks[0]
-    if ("[" + row["inputs"] + "]" not in block or "Deliver the following" not in block
-            or len(block.split()) < 75 or block in bodies):
-        raise ValueError(path)
-    paths.add(path)
-    titles.add(title)
-    bodies.add(block)
-if paths != {p.relative_to(root).as_posix() for p in (root / "prompts").glob("*.md")} or not paths:
-    raise ValueError("Catalog mismatch")
-for p in [root / "catalog.json", root / "README.md", *(root / name for name in paths)]:
-    text = p.read_text(encoding="utf-8")
-    if re.search(r"(?i)[a-z]:[\\/]users[\\/]|/home/|file:///|gh[pousr]_[a-z0-9]{30,}|sk-[a-z0-9]{32,}",text):
-        raise ValueError(f"Review sensitive data in {p.name}")
-    for url in re.findall(r"\]\(([^)]+)\)",text):
-        if not url.startswith("https://") and not (p.parent / url).is_file():
-            raise ValueError(url)
-print(f"{len(paths)} standalone prompt files and index entries validated")
+    require(not SENSITIVE.search(text), f"Review sensitive content in {path}")
+    return text
+
+
+def catalog(root=ROOT):
+    rows = json.loads(read(root, "catalog.json"))
+    require(isinstance(rows, list) and rows, "Empty catalog")
+    fields = {"id", "title", "category", "path", "inputs", "mode", "deliverable"}
+    for row in rows:
+        require(isinstance(row, dict) and all(isinstance(row.get(k), str)
+                and row[k].strip() for k in fields), "Incomplete catalog entry")
+        slug = row["id"]
+        require(re.fullmatch(SLUG, slug), "Invalid ID")
+        name = "resume-work" if slug == "resume" else slug
+        require(re.fullmatch(fr"prompts/{SLUG}/{name}\.md", row["path"]), f"Bad path for {slug}")
+        require(row["mode"] in ("task", "interactive", "multi-stage"), f"Unknown mode for {slug}")
+    for key in ("id", "title", "path"):
+        require(len({r[key] for r in rows}) == len(rows), f"Duplicate {key}")
+    return rows
+
+
+def extract(root, row):
+    text = read(root, row["path"])
+    fence = chr(96) * 3
+    blocks = re.findall(fr"^{fence}text\n(.+?)\n{fence}$", text, re.M | re.S)
+    require(len(blocks) == 1 and text.count(fence) == 2, f"Expected one block in {row['path']}")
+    return blocks[0].strip()
+
+
+def check_prompt(row, text, body):
+    path = row["path"]
+    before, after = text.split(body, 1)
+    require(f"\n# {row['title']}\n" in before and "**Bring** " in before
+            and "**Example brief**\n\n> " in before and "## Copy this prompt" in before
+            and "## What a useful answer looks like\n\n" in after, f"Incomplete page {path}")
+    stages = re.findall(r"^([1-9]\d*)\. [^\n]+\n\n", body, re.M)
+    require(len(stages) >= 6 and list(map(int, stages)) == list(range(1, len(stages) + 1)),
+            f"Check workflow order in {path}")
+    if row["mode"] == "multi-stage":
+        require(all(x in body.lower() for x in ("[source]", "checkpoint", "baseline", "pass two")),
+                f"Check portfolio evidence in {path}")
+    else:
+        require(f"[{row['inputs']}]" in body and row["deliverable"] in body,
+                f"Input or deliverable mismatch in {path}")
+        require("5. Challenge the result" in body, f"Missing review in {path}")
+    if row["mode"] == "interactive":
+        require(re.search(r"\b(wait|pause)\b", body.split("\n1. ", 1)[0], re.I), f"Missing pause in {path}")
+
+
+def check_links(root, path, text):
+    for link in re.findall(r"\]\(([^)]+)\)", text):
+        if link.startswith("https://"):
+            continue
+        target = (root / path).parent / link.split("#", 1)[0]
+        require(target.resolve().is_relative_to(root) and target.is_file(),
+                f"Broken link in {path} to {link}")
+
+
+def validate(root=ROOT):
+    root = root.resolve()
+    rows = catalog(root)
+    pages = {p: read(root, p) for p in ("README.md", "AGENTS.md")}
+    index = pages["README.md"]
+    groups, bodies, procedures = {}, set(), set()
+    for row in rows:
+        path = row["path"]
+        folder, filename = path.rsplit("/", 1)
+        contents = folder + "/README.md"
+        title, category = row["title"], row["category"]
+        if contents not in pages:
+            pages[contents] = read(root, contents)
+        require(groups.setdefault(category, folder) == folder
+                and f"[{category}]({contents})" in index
+                and f"# {category}\n" in pages[contents], f"Category mismatch in {path}")
+        require(f"[{title}]({path})" in index and f"[{title}]({filename})" in pages[contents],
+                f"Missing index entry for {path}")
+        pages[path] = read(root, path)
+        body = extract(root, row)
+        check_prompt(row, pages[path], body)
+        # Catch templates where only the title, examples and requested output differ.
+        core = re.split(r"^2\. ", body, maxsplit=1, flags=re.M)[1]
+        core = re.split(r"^5\. ", core, maxsplit=1, flags=re.M)[0]
+        procedure = " ".join(core.casefold().split())
+        require(body not in bodies and procedure not in procedures, f"Duplicate workflow in {path}")
+        bodies.add(body)
+        procedures.add(procedure)
+    actual = {p.relative_to(root).as_posix() for p in (root / "prompts").rglob("*.md")}
+    require(actual == {p for p in pages if p.startswith("prompts/")}, "Unlisted Markdown")
+    for path, text in pages.items():
+        check_links(root, path, text)
+    return len(rows), len(groups)
+
+
+if __name__ == "__main__":
+    count, groups = validate()
+    print(f"Checked {count} prompts across {groups} categories. No model calls.")
