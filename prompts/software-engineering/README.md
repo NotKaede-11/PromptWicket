@@ -4,22 +4,15 @@
 
 Start with onboarding when you cannot trace an operation. Choose debugging for a known failure, performance for a measured delay, and refactoring when behavior must stay fixed. A migration changes the contract across versions. A release review decides whether the evidence supports shipping.
 
-- [Build the first working feature](vertical-slice.md) — Working changes or complete files with run instructions, test results, data assumptions and a rollback path.
-
-- [Understand an unfamiliar codebase](onboarding.md) — A compact call map, setup commands with evidence and the safest first edit.
-
-- [Diagnose a stubborn defect](debug.md) — A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete.
-
-- [Migrate a shared contract](migration.md) — A staged migration, representative code or queries, compatibility matrix and rollback runbook.
-
-- [Refactor without changing behavior](refactor.md) — A reviewable patch grouped by intent, regression evidence and the trade-off still present.
-
-- [Find a real performance bottleneck](performance.md) — A before/after record, focused change, limitations and a revert criterion.
-
-- [Review a proposed change](code-review.md) — A severity-ordered review, test gaps and a concise merge recommendation with conditions.
-
-- [Design tests that catch regressions](test-plan.md) — A risk-to-test matrix, executable examples and a small fast development subset.
-
-- [Review application trust boundaries](security.md) — A prioritized defensive report with evidence, mitigations and a regression test for each material issue.
-
-- [Prepare a release decision](release.md) — A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals.
+| Prompt | What you get | Check to try |
+| --- | --- | --- |
+| [Build the first working feature](vertical-slice.md) | Working changes or complete files with run instructions, test results, data assumptions and a rollback path. | In a disposable fixture distinguish three outcomes. Reject invalid input before work starts, lose the response after a successful write, then reuse the same operation identifier with changed input. |
+| [Understand an unfamiliar codebase](onboarding.md) | A compact call map, setup commands with evidence and the safest first edit. | Take one real request or job and draw the caller tree. Mark asynchronous handoffs and distinguish two children of one parent from a chain of calls. |
+| [Diagnose a stubborn defect](debug.md) | A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete. | If an untestable revision borders the apparent change, report the candidate range and a way to narrow it. |
+| [Migrate a shared contract](migration.md) | A staged migration, representative code or queries, compatibility matrix and rollback runbook. | Name one consumer that survives application deployment, such as a running worker, cached schema, database view or replica. |
+| [Refactor without changing behavior](refactor.md) | A reviewable patch grouped by intent, regression evidence and the trade-off still present. | Move one caller behind the proposed boundary while the old implementation remains available. Give a fixture where both paths agree and a counterexample where a caller intentionally differs. |
+| [Find a real performance bottleneck](performance.md) | A before/after record, focused change, limitations and a revert criterion. | Match build mode, runtime, hardware, power settings and instrumentation across samples. Use a profiler to locate work, then repeat the comparison outside the debugger in a representative build. |
+| [Review a proposed change](code-review.md) | A severity-ordered review, test gaps and a concise merge recommendation with conditions. | Review the most consequential new test as carefully as the implementation. Describe a plausible broken change that its assertion must reject. Check whether the expected value comes from the same function under review, whether the fixture reaches the changed branch and whether an existing guard defeats your concern. |
+| [Design tests that catch regressions](test-plan.md) | A risk-to-test matrix, executable examples and a small fast development subset. | For each deliberately wrong behavior, distinguish a failure at the intended assertion from code never reached, code reached with a passing assertion, a timeout or a setup error. |
+| [Review application trust boundaries](security.md) | A prioritized defensive report with evidence, mitigations and a regression test for each material issue. | Make a matrix of role, resource relationship, operation and expected decision. Include the default when no rule matches. |
+| [Prepare a release decision](release.md) | A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals. | Define a bounded trial on paper with a comparison group, representative workload, affected resource, observation window, stop signal and safe recovery path. |

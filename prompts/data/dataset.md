@@ -31,11 +31,11 @@ Follow one record through time
 
 Select one ordinary entity and one with late updates, corrections or multiple events. Reconstruct the values an operator could see at the cutoff. Challenge the result with a record that happened before the cutoff but arrived later. Detect joins that multiply rows. Reconcile retained, rejected, merged and deliberately expanded records at each step, using the right unit for each count.
 
+Build the split before fitting any imputation, encoding, feature selection or scaling. Change an extreme value only in a held-out fixture and rerun preparation. The fitted training parameters and training rows should remain unchanged. If they move, trace the first shared statistic. For a non-modeling audit, repeat the test with an excluded or future record. Preserve the original input and reconcile row counts.
+
 Reconcile the transformation
 
 Produce a reconciliation from raw to eligible rows with exclusions by reason. Check that a second run yields the same result. Provide assertions for schema, key uniqueness, time boundaries and joins. Separate issues blocking the analysis from improvements that can wait.
-
-Check counts before and after each rule. Look for target leakage, selection bias and train/test overlap. Never overwrite raw data.
 
 Data readiness decision
 
@@ -49,3 +49,7 @@ Give a before-and-after audit table with counts and percentages, stable checks t
 > A cancellation dated Monday but received Wednesday cannot inform a Tuesday renewal prediction. Keep it in the history for later uses. For the Tuesday snapshot, assert that its cancellation flag is unavailable and that an account with two matching events still contributes one eligible row.
 
 A clean-looking table can still encode information that was unavailable on the forecast date.
+
+## Why this check matters
+
+Scikit-learn shows how preprocessing can leak information across a split. A deliberately changed held-out value gives you a way to test whether the boundary actually holds. [Scikit-learn on common pitfalls](https://scikit-learn.org/stable/common_pitfalls.html)

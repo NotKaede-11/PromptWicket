@@ -31,11 +31,11 @@ Make the measurement earn its place
 
 Write one fictional observation from collection through coding to analysis. State the decision rule for ambiguous evidence. If human judgment is involved, propose a small calibration exercise and how disagreements would be resolved. If a proxy is easier to obtain than the real outcome, explain exactly what it misses. Choose a feasible fallback question the remaining data could still answer.
 
+Draft the headings of the results table you would need before collecting data. For each proposed column identify who enters the analysis, which observation supplies the value, what happens when it is missing and which conclusion it can support. For observational work, choose guidance appropriate to the actual design. If a required measure needs access you lack, narrow the question. Leave every result blank.
+
 Design a pilot
 
 Plan a small pilot with a clear failure condition and a fallback using fewer resources. Build a timeline around dependencies such as access and ethics review. Explain what a null or ambiguous outcome would mean. Provide a proposal outline with evidence gaps, never fictional citations, participants or findings.
-
-Test whether each planned observation answers the question and whether consent, access and timing are realistic. Do not invent results.
 
 What goes to the supervisor
 
@@ -49,3 +49,7 @@ Use a traceability table connecting objective, observation, analysis and allowab
 > Define revision quality using a rubric for correctness and explanatory improvement. Have two reviewers independently score a small approved sample without seeing feedback timing. If they cannot agree on the examples, refine the rubric before comparing timing groups.
 
 A convenient measure such as edit count is not automatically a measure of quality.
+
+## Why this check matters
+
+STROBE has separate reporting checklists for cohort, case-control and cross-sectional studies. Working backward from the report can expose an impossible measurement early. A checklist alone cannot establish the quality of the study design. [EQUATOR’s STROBE reporting resources](https://equator-network.org/reporting-guidelines/strobe/)

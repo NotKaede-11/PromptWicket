@@ -35,7 +35,7 @@ Construct a world where both are right
 
 Use an explicit small population or timeline to show how both statements could hold. Mark synthetic values. If reconciliation is impossible, identify the irreducible contradiction, the evidence needed to settle it and which decision remains safe while it is unresolved. Recheck whether later revisions silently changed definitions.
 
-Find the strongest reading of each side. Specify a discriminating observation and avoid averaging incompatible estimates.
+Put the exact questions or measurement definitions side by side. Change one difference at a time in a hypothetical example, including population, period and wording. Distinguish a difference between groups from a change over time. For two reported percentages show the percentage-point gap and explain whether the comparison is meaningful. Leave incompatible estimates separate and specify what would resolve the disagreement.
 
 A statement I can safely quote
 
@@ -49,3 +49,7 @@ Show claims side by side with harmonized units where possible. Annotate the exac
 > Suppose 8 of 10 firms use the tool somewhere. Each firm employs 100 people, and 10 people in each adopting firm use it. Organizational adoption is 80%, while individual use is 80 of 1,000, or 8%. Both ratios are consistent. Verify how each survey defines use.
 
 Do not average these percentages or treat them as contradictory until the populations and measures align.
+
+## Why this check matters
+
+Pew reported 60% and 48% for two wordings about local work. The 12 percentage points separated groups asked different questions. They did not show a decline over time. [Pew Research Center on survey wording](https://www.pewresearch.org/short-reads/2019/01/29/good-jobs-vs-jobs-survey-experiments-can-measure-the-effects-of-question-wording-and-more/)

@@ -67,6 +67,8 @@ Finish the current version through both review cycles before starting another. S
 
 Work with the actual longest title, smallest image, missing optional field and densest project. Define loading, empty, error and recovery behavior where applicable. Give the interface a coherent point of view at phone widths. Do not introduce a light/dark toggle. Avoid generic card grids, unexplained badges, filler copy and ornamental dashboards.
 
+Run a second discovery task with the hero hidden. Choose an approved project outside the featured group. From a phone and with a keyboard, find it by a clue a visitor might know, such as the year or kind of work. Follow its evidence, return and reopen it by direct URL. Record the path and what the visitor can still learn if an external link dies. Where there are few projects, use a secondary artifact on a project page. Repair a missing route before polishing the opening.
+
 6. Direct motion
 
 Choose effects for the content. Try a video text mask, image stack, kinetic headline or dithered transition for an opening. For project exploration consider an accordion, hover index, X-ray reveal, split comparison or slow 3D parallax. For personality consider cursor-aware illustrations, pixel creatures, ASCII animation or halftone changes. For controls consider spring feedback, a morphing menu, icon swaps or an accessible status animation. For continuity across routes, test an editorial page turn, a shared-image transition or a section color change. For direct manipulation, consider magnetic feedback, tilt, organic spring motion or an interactive project preview. For waiting, use a truthful progress state that yields immediately when content is ready. Find further techniques in live work.
@@ -119,3 +121,7 @@ An illustrative critique for the museum brief might read as follows.
 A useful comparison includes the baseline and both revisions, with the critique linked to the exact state that changed.
 
 A distinctive first screen still fails if the project evidence disappears on mobile.
+
+## Why this check matters
+
+A portfolio can make one story memorable while hiding everything else. Chiang’s archive separates year, project, organization, technologies and links. It suggests a useful test for finding less prominent work even when a design takes a completely different form. [Brittany Chiang’s project archive](https://brittanychiang.com/archive)

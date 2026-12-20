@@ -35,7 +35,7 @@ Account for discrepancies
 
 Compare like for like. Report observed differences, uncertainty and any deliberate departures from the paper. Rank plausible causes of disagreement and change one factor at a time. Distinguish inability to reproduce, resource limits and contradictory evidence. Give another reader the shortest path to repeat the verified portion.
 
-Match intermediate counts, tolerances and baseline output. Record deviations and distinguish failed replication from insufficient access.
+Separate finding the artifacts, running them successfully and independently confirming the result. For each stage record inputs, environment, observed output and a stop condition. A successful launch with a different dataset may establish that the code works. Name the matched baseline, tolerance and intermediate check required before claiming the reported result holds.
 
 Reproduction record
 
@@ -49,3 +49,7 @@ Give a version manifest, minimal launch recipe and discrepancy table with expect
 > A smaller accelerator can test whether the speed ordering survives under a matched local workload. Measure both implementations there, with identical batch size and precision. Label that a local comparison. The paper’s absolute throughput remains unverified.
 
 A smaller model run can test the pipeline but cannot establish reproduction of the published score.
+
+## Why this check matters
+
+ACM separates artifact availability, evaluation and validation of results. This distinction keeps a working installation from being mistaken for a reproduced result. [ACM’s artifact review and badging policy](https://www.acm.org/publications/policies/artifact-review-and-badging-current)

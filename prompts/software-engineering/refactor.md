@@ -35,7 +35,7 @@ Run the old and new paths side by side
 
 Build a fixture set from real call sites with private data replaced. Compare values, rounding, order, exceptions, mutation and emitted events as appropriate. Normalize only fields whose variation is demonstrably irrelevant. When callers diverge, decide whether an explicit policy belongs at the caller. If a new abstraction needs a flag for every entry point, try a smaller extraction.
 
-Compare normal, boundary and rejected inputs before and after. Check downstream consumers and remove speculative abstractions.
+Move one caller behind the proposed boundary while the old implementation remains available. Give a fixture where both paths agree and a counterexample where a caller intentionally differs. Compare return values, error shape and side effects without sending duplicate writes. Explain when the temporary switch and the old path can be removed. For a local extraction, use a characterization test instead of introducing a permanent abstraction.
 
 Evidence for a safe merge
 
@@ -49,3 +49,7 @@ Show one public input before and after the change, including the result or error
 > For a fractional discount, compare rounding each line with rounding the total. Two 5-cent items at 10% off can expose the difference under half-up rounding. Preserve each caller’s documented rule. Share only the arithmetic they truly have in common.
 
 Do not make two callers agree by silently changing customer-visible totals.
+
+## Why this check matters
+
+Fowler describes moving clients behind a boundary incrementally. A useful checkpoint is a working mixed state in which the next consumer can migrate independently. [Martin Fowler’s Branch by Abstraction](https://martinfowler.com/bliki/BranchByAbstraction.html)

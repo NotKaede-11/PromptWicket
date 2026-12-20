@@ -42,7 +42,7 @@ Choose one structural change, one typographic change and one interaction change 
 
 Try to disprove your strongest complaint. If a repeated frame is essential for comparison, show why removing it would harm scanning. If emphasis feels wrong, specify which element should yield and which one should inherit attention. Ask whether the element makes the work recognizable or merely follows a trend.
 
-Tie each critique to a visible region. For each change state what would prove the critique wrong. Compare a revised render when available.
+Read only the visible headings and predict the page structure. Compare that reading with the visual emphasis given to labels, badges and actions. If markup is available, compare actual heading levels too. Name one change to size or spacing that preserves the semantic outline. For each finding identify the region, what would disprove it and whether the revised render passed. Leave code claims pending when reviewing images alone.
 
 5. Rank the changes
 
@@ -56,3 +56,7 @@ Order the proposed edits by how much confusion they remove. Give the exact regio
 > The promotion is the only saturated object in the first view, so it competes with the product title. Test a neutral badge beside the price. Keep the stronger treatment if the promotion changes eligibility and is essential to choosing the product.
 
 Avoid reducing every observation to a preference for minimalism. A dense control room may need more simultaneous information.
+
+## Why this check matters
+
+A large label can outrank a heading visually, and changing a heading’s level just to adjust its size can damage navigation. GOV.UK documents separate controls for heading markup and its visual treatment. [GOV.UK’s typography guidance for headings](https://design-system.service.gov.uk/styles/headings/)

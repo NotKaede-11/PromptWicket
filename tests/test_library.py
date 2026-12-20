@@ -16,7 +16,7 @@ class LibraryTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name).resolve()
-        for name in ("catalog.json", "AGENTS.md", "README.md", "LICENSE"):
+        for name in ("catalog.json", "AGENTS.md", "README.md", "LICENSE", "CASES.md"):
             shutil.copy(ROOT / name, self.root / name)
         shutil.copytree(ROOT / "prompts", self.root / "prompts")
         self.rows = catalog(self.root)
@@ -71,6 +71,38 @@ class LibraryTests(unittest.TestCase):
         self.append(self.root / "prompts" / "stray.md", "unlisted")
         with self.assertRaisesRegex(ValueError, "Unlisted"):
             validate(self.root)
+
+    def test_source_points_to_wrong_page(self):
+        source = self.rows[0]["source"]
+        text = self.first.read_text(encoding="utf-8")
+        self.first.write_text(text.replace(source["url"], self.rows[1]["source"]["url"]),
+                              encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Source mismatch"):
+            validate(self.root)
+
+    def test_source_not_part_of_prompt(self):
+        row = self.rows[0]
+        block = extract(self.root, row)
+        page = self.first.read_text(encoding="utf-8")
+        self.first.write_text(page.replace(block, block + "\n" + row["source"]["url"]),
+                              encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Source inside prompt"):
+            validate(self.root)
+
+    def test_invalid_source_url(self):
+        for value in ("http://example.org", "https:///missing", "https://user@example.org/",
+                      "https://example.org/has spaces", "https://example.org:99999/"):
+            with self.subTest(value=value):
+                self.rows[0]["source"]["url"] = value
+                self.write_catalog()
+                with self.assertRaisesRegex(ValueError, "Invalid source"):
+                    catalog(self.root)
+
+    def test_missing_source(self):
+        del self.rows[0]["source"]
+        self.write_catalog()
+        with self.assertRaisesRegex(ValueError, "Invalid source"):
+            catalog(self.root)
 
     def test_copied_procedure(self):
         a, b = [r for r in self.rows if r["mode"] == "task"][:2]
@@ -132,12 +164,12 @@ class SelectionTests(unittest.TestCase):
                          [r["id"] for r in catalog()])
 
     def test_print_only_body(self):
-        for slug in ("resume", "interview", "portfolio-lab"):
-            row = next(r for r in catalog() if r["id"] == slug)
-            result = self.select(slug)
+        for row in catalog():
+            result = self.select(row["id"])
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(result.stdout, extract(ROOT, row) + "\n")
             self.assertNotIn("**Example brief**", result.stdout)
+            self.assertNotIn(row["source"]["url"], result.stdout)
 
     def test_unknown_id(self):
         result = self.select("../README.md")

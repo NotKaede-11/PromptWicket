@@ -27,6 +27,8 @@ Define exposure and measurement
 
 Specify how eligibility, exposure, repeated participation, dropouts and incomplete follow-up are recorded. State what variance or baseline rate is needed to estimate sample size. Provide a formula or range if inputs are unknown. Set stopping conditions and a treatment for multiple comparisons before reading outcomes.
 
+Before interpreting an effect, compare expected and observed group counts at assignment, exposure, logging and final analysis. Where random allocation applies, distinguish normal variation from a meaningful imbalance using a declared diagnostic. For an unexpected discrepancy, locate the first step where participants disappear and pause the winner decision. Explain how a filter affected by treatment could reverse the conclusion.
+
 Rehearse interpretation
 
 Draft a blank results table containing effect size, uncertainty, counts and guardrail changes. Describe what would justify adoption, another trial or stopping. Walk through a positive result with a failed guardrail and a null result with inadequate precision. Do not manufacture observations.
@@ -34,8 +36,6 @@ Draft a blank results table containing effect size, uncertainty, counts and guar
 Stress the decision before launch
 
 Write a mock results table for four cases. Cover a meaningful gain, a gain paired with unacceptable harm, an inconclusive interval and an apparent win caused by uneven exposure. For each give the action, the reason and the diagnostic to run first. Address early stopping, repeated observations and missing follow-up. If random assignment is unavailable, narrow the causal claim and explain the remaining confounding.
-
-Check confounding, leakage, unequal budgets and sensitivity to outliers. Explain how to interpret inconclusive results.
 
 Before anyone sees the results
 
@@ -49,3 +49,7 @@ Write the decision rule in observable terms before any analysis. Include eligibi
 > For seven-day activation, users who joined yesterday have incomplete follow-up. Define the mature cohort before analysis. If activation improves but support contacts exceed the agreed limit, hold expansion and examine where the extra work comes from.
 
 Do not move the success threshold after learning which group improved.
+
+## Why this check matters
+
+Microsoft describes an MSN carousel experiment in which missing observations disproportionately affected engaged users. Diagnosing the missing data changed the direction of the result. [Microsoft Research on sample ratio mismatch](https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/)

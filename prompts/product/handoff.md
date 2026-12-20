@@ -35,7 +35,7 @@ Rehearse the first hour
 
 Read the handoff from a fresh checkout or simulate one explicitly. Identify an implicit dependency, a stale note and an operation that could affect shared state if those risks exist. For each command state where to run it, what success looks like and when to stop. Give a read-only alternative if setup cannot be completed. Revise any step that requires undocumented knowledge.
 
-Check that a new contributor could locate each artifact and reproduce one result. Remove credentials, personal details and stale instructions.
+End with a handover that someone can acknowledge. Give the incoming owner the current decision, the next safe step, the one operation to avoid repeating and where proof of completion will appear. Ask for a readback when the handoff happens. Until an actual acknowledgement exists, mark ownership as proposed. Keep credentials, personal details and stale instructions out of the document.
 
 What the new owner sees first
 
@@ -49,3 +49,7 @@ Open with the current state and first safe command. Then list evidence links, ow
 > Begin with the sample report in the local dashboard. Compare its visible row count with the exported fixture. If the download contains the right rows but omits the selected date range, inspect the export serializer before changing the filter. Leave the live reporting job disabled.
 
 A list of tickets without current artifact identities forces the next person to repeat discovery.
+
+## Why this check matters
+
+Google’s incident guidance makes the transfer of command explicit. A project handoff benefits from the same distinction between a document being available and a person accepting the next action. [Google SRE’s incident management chapter](https://sre.google/sre-book/managing-incidents/)

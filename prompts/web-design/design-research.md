@@ -36,6 +36,8 @@ A template gallery can suggest a composition. For specific behavior, inspect a l
 
 Build a reference card for each observation. Include a direct link, creator, inspected state and width, what the user did, what changed, and an explanation of why it helped or confused them. Extract the transferable relationship between elements rather than a palette or screenshot. For example, keeping date and venue visible while selecting a seat can preserve orientation. Document where that approach would fail with my content.
 
+Write the strongest reference card twice. First record only the page, device, input and observable change. Then give your interpretation and a competing explanation. If the action was yours, identify it as a walkthrough. A screenshot supports a visual observation, never a claim about how real users behaved. Discard any recommendation that rests only on popularity.
+
 4. Translate principles into a prototype
 
 Sketch two scene sequences in words. State the first thing noticed, next meaningful action, transition and exit. Select one based on the brief. Finish with a testable prototype question and a list of references discarded because they were impressive but irrelevant.
@@ -43,8 +45,6 @@ Sketch two scene sequences in words. State the first thing noticed, next meaning
 5. Make a counterexample
 
 Try a reference that solves the same problem with the opposite interaction. For a cinema, compare a date-first schedule against a film-first index. Use the same late show, accessibility requirement and sold-out alternative. Record where a person would have to backtrack. Select a principle only if you can explain why it survives a change in content and device.
-
-Name the exact page and interaction behind each observation. Distinguish supplied screenshots from live visits. Drop anything justified only by popularity.
 
 6. Decisions to carry into a prototype
 
@@ -58,3 +58,7 @@ Group the reference cards by the decision they inform. For the chosen direction 
 > At the showtime step, keep the selected date and caption availability visible when the visitor opens seating. Try a second film after the first sells out. Reject this layout if the visitor has to reselect the date or loses the accessibility filter.
 
 A screenshot cannot verify that the header actually stays in place. Label that observation pending until tested.
+
+## Why this check matters
+
+“The date stayed visible after seat selection” is an observation. “People felt reassured” needs evidence from people. GOV.UK separates what a researcher saw or heard from the meaning assigned to it. [GOV.UK’s guide to analysing research sessions](https://www.gov.uk/service-manual/user-research/analyse-a-research-session)

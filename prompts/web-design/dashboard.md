@@ -44,7 +44,7 @@ Demonstrate one synthetic record through every aggregation. Reconcile the summar
 
 Have two operators open one item. The first assigns it while the second still sees the old state. Demonstrate the second operator's recovery, preserving filters and unsent notes. Require the updated record before another action. Separate a stale result from a real zero and from denied access.
 
-Simulate missing, stale, extreme and contradictory values. Check table navigation, compact screens and non-color cues.
+Hide the chart. Using only the nearby summary and accessible detail, identify the highest-priority exception, its timestamp and the records behind it. Change a zero to an unknown value in the fixture. Verify the summary, table and permitted action agree. Restore the chart and repeat at phone width without hover or color cues. An unexplained disagreement blocks acceptance.
 
 6. Operator view and fixture
 
@@ -58,3 +58,7 @@ Include a metric dictionary, a narrow-screen view and a small data fixture. For 
 > At 09:15, 12 of 80 pickups are late. At 09:30 the refresh fails. Keep the 15% figure labeled with its 09:15 timestamp, show the failed refresh and require a current ownership check before reassignment. Never turn the failed refresh into 0%.
 
 The summary and drill-down must use the same time range and eligibility rules.
+
+## Why this check matters
+
+The W3C pairs a short identification of a complex image with more detailed information. Checking the operator’s decision across both representations catches summaries that sound plausible while referring to stale or different data. [W3C guidance on complex images](https://www.w3.org/WAI/tutorials/images/complex/)

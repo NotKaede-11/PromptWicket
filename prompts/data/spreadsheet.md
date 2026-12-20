@@ -35,7 +35,7 @@ Recalculate and reconcile
 
 Supply a miniature test dataset with a known total. Change a parameter, insert a row and try a duplicate identifier, blank date and zero denominator. Recalculate in the target app if possible. Return the formulas and expected results separately from verified results. Never overwrite an original workbook.
 
-Hand-calculate a small example. Change one input and predict dependent outputs. Test duplicates, blank rows and zero denominators.
+Append a record beyond the original last row, insert a blank row and add a category with no spending. Predict which formulas, summaries and warnings should change. Verify every reference expands as intended and a new calculated row inherits the right formula. Use a separate hand total to catch omitted rows. Check a duplicate key and a zero denominator too. If the workbook cannot be recalculated, show the expected values and leave the result pending.
 
 Workbook handover
 
@@ -49,3 +49,7 @@ Include the sheet map, sample rows, exact copy-down formulas, expected control t
 > A budget of 1,000 with 300 paid and 200 still committed has 500 free. Recognizing 80 of that commitment changes paid to 380 and outstanding to 120. Free funds must stay at 500. A result of 420 signals the same amount was counted twice.
 
 Summing all commitments and actuals indiscriminately can count the same invoice twice.
+
+## Why this check matters
+
+Excel tables can refer to named columns instead of fixed cell addresses. A report can still mix dynamic and fixed ranges. Adding a row at the old boundary exposes an inconsistent total. [Microsoft’s guide to Excel table references](https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables)

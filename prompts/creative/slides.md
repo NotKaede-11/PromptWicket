@@ -31,11 +31,11 @@ Rehearse the decision
 
 Rehearse the argument with a skeptical reader. Remove slides that repeat a point. Check reading distance, chart labels, color contrast, overflow and timing. If you can produce a file, inspect the actual render and preserve editable objects. Otherwise give a build-ready script with exact asset specifications and timing totals.
 
+Rehearse the most important chart with the screen turned away. Say the comparison, units, caveat and decision in words. Then mute the narration and check what the slide alone communicates. Repair any conflicting takeaway and restore the source. Recheck reading distance, contrast and speaking time after the change. If you cannot rehearse, provide a timed script with verification still open.
+
 Rehearse two cuts
 
 Make the full talk fit the clock including pauses and a clear close. Then simulate losing a third of the slot. Identify which slides to skip, which claim needs its source on screen and which objection must still be answered. Inspect rendered pages for clipped labels, weak contrast, misleading chart scales and text competing with speech. Revise the weakest slide and time the transition again. Without rendering, give exact checks for the presenter.
-
-Verify numbers and source captions. Estimate speaking time and cut slides if the talk runs long. Check contrast and readability from the back of a room.
 
 Presentation package
 
@@ -49,3 +49,7 @@ Provide a line for each slide covering intended takeaway, visible text, graphic 
 > For eight minutes, use 0:00–0:45 for the ask, 0:45–2:15 for evidence, 2:15–4:15 for the pilot, 4:15–6:00 for costs, 6:00–7:00 for objections and 7:00–8:00 for the vote. In the short cut, move the survey breakdown to backup and preserve the funding limit.
 
 A captivating introduction that consumes the evidence and decision time fails the brief.
+
+## Why this check matters
+
+W3C provides separate guidance for planning and delivering an accessible presentation. Rehearsing with either channel missing helps detect a decision that depends entirely on a pointer gesture or an unsaid qualification. [W3C’s accessible presentations checklist](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)

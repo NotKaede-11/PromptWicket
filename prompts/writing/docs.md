@@ -27,6 +27,8 @@ Explain each consequential step
 
 For each step give the command or action, where it runs, required prior state and a recognizable success signal. Label placeholders and show a safe concrete example. Keep shell syntax consistent. Explain what files or services will change before any write. Provide a reversible test destination and a precise recovery step.
 
+After the first consequential action, give an observable checkpoint before another command can mask a mistake. Name the file, record, screen or output the reader should see, what to do if it is absent and where to rejoin the guide after recovery. Run in a disposable environment if authorized. Otherwise label expected output as illustrative. Move optional theory out of the path to first success.
+
 Try the guide with no remembered state
 
 Open a clean session in an isolated directory when authorized. Reproduce the path using only the page, including the working directory and prerequisites it names. Deliberately omit one required input in the fixture. Write the recovery beside the error a reader would recognize. Run the corrected command twice and explain whether the result is replaced, duplicated or skipped. Verify cleanup touches only the example.
@@ -34,8 +36,6 @@ Open a clean session in an isolated directory when authorized. Reproduce the pat
 Diagnose from the reader’s symptom
 
 For each likely failure give the visible symptom, one check that distinguishes it from another cause and the smallest corrective action. Include an observed error message only if available. Document where a successful run writes its result so a user can find it even after closing the terminal.
-
-Trace the instructions as a new user without implicit state. Verify commands in a disposable environment when permitted. Mark untested commands.
 
 The published wording
 
@@ -49,3 +49,7 @@ Write the page as users will see it. Separate copyable commands from expected ou
 > A three-row CSV contains two distinct IDs. If the importer updates existing IDs, the first run should leave two records. Repeat the import and inspect the record count, then undo the fixture and verify a pre-existing unrelated record is unchanged.
 
 A successful command exit can still leave the user looking in the wrong workspace.
+
+## Why this check matters
+
+Diátaxis treats a tutorial as an experience built around actions the learner performs. An intermediate checkpoint gives a newcomer a way to notice a wrong directory or missing prerequisite before the final step. [Diátaxis on tutorials](https://diataxis.fr/tutorials/)

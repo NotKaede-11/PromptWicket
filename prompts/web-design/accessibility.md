@@ -42,7 +42,7 @@ Retest backwards navigation, invalid input, escape, repeated submission and reco
 
 Compare the visible label, computed accessible name, focus location and announced message. A screenshot supports only visual observations. If source and render disagree, preserve the exact state and inspect both. Check forced colors and text spacing where available. Keep unresolved findings separate from confirmed barriers.
 
-Repeat at 200% zoom, narrow width and reduced motion where available. Identify which claims need a screen reader or real device. Never infer conformance from a scan.
+Submit two invalid fields in a safe fixture. Follow the summary link for the second field, repair just that value and submit again. Verify that the remaining error is discoverable, its wording agrees with the field and earlier valid input survives. Check focus and reading order at narrow width, 200% zoom and reduced motion. For a flow without a form, repeat the first blocked step using an alternate input. Leave screen-reader claims open unless observed.
 
 5. Report and retest
 
@@ -56,3 +56,7 @@ Use one row per distinct barrier. Include user task, steps, evidence type, sever
 > After an invalid date, pressing Enter on the error summary link should focus the actual date control. Correct the date, reopen the dialog and cancel. Check that the chosen value, focus and all earlier entries survive.
 
 Seeing a red message does not establish that keyboard or assistive technology users can find it.
+
+## Why this check matters
+
+GOV.UK pairs a summary with errors near their controls. The second submission exposes stale links and focus mistakes that a static scan of the first error state can miss. [GOV.UK’s error summary pattern](https://design-system.service.gov.uk/components/error-summary/)

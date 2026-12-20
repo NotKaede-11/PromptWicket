@@ -31,11 +31,11 @@ Test the rules independently of presentation
 
 Compare the same recorded inputs at two frame rates. For movement, use elapsed simulation time with bounded steps, consistent units and collision handling at the fastest legal speed. Check pause, lost focus, a held input during restart and re-entry after a background tab. Verify that restarting clears state, timers and duplicate listeners. Tune one variable at a time and replay the same starting conditions before changing another.
 
+Introduce a long frame or resume after a pause. Set a maximum amount of simulation work for one render and explain what happens to excess elapsed time. Replay the same timed inputs on a fast and slow display. Compare position, collisions, scoring and loss conditions within stated tolerances. If the game is turn-based, test one action arriving twice before the next turn. Confirm restart removes all pending input and simulation debt.
+
 Test reset and balance
 
 Run or specify a win, a loss, two consecutive resets, a slow frame and a boundary input. Check for unavoidable losses, dominant strategies and state that leaks across rounds. Give a fixed-seed or reproducible test where helpful. Offer one tuning change with a predicted effect. With chat only, supply the complete runnable file before expansion ideas.
-
-Test failure, restart, input boundaries and an unexpected player strategy. Check whether skill changes the outcome more than luck.
 
 Playable build
 
@@ -49,3 +49,7 @@ Provide the run method and controls before the playable source. Avoid missing de
 > Start the boat just upstream of a fork with a fixed current. Do nothing on the first run, steer early on the second and repeat the steering after restart. Compare final positions at 30 and 60 fps within a declared tolerance. If steering changes with frame rate, fix the simulation before adjusting difficulty.
 
 A player who resets should never inherit speed, score or active timers from a previous attempt.
+
+## Why this check matters
+
+Fiedler shows why falling behind can create still more catch-up work. A short stall can reveal failure modes that a steady frame-rate comparison misses. [Glenn Fiedler on simulation time steps](https://gafferongames.com/post/fix_your_timestep/)

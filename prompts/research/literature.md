@@ -27,6 +27,8 @@ Screen and extract
 
 Screen titles and abstracts, then full text where available. Give a reason for each consequential exclusion. Link multiple reports of one study. Extract sample size, design, measure, comparator, result, uncertainty, missing data and applicability. Group by mechanism and study quality. Avoid pooling incomparable outcome measures.
 
+Keep a report ID and a separate study ID. For a preprint, conference paper and follow-up using the same cohort, show the evidence for linking or separating them. Extract distinct outcomes once and flag conflicting values. Report how many documents and how many independent samples support the conclusion. Mark uncertain matches and unavailable full texts. Do not generalize a gap in the search to the whole field.
+
 Audit a borderline study
 
 Show one clear inclusion, one clear exclusion and one uncertain case if the corpus contains them. Revisit the uncertain case under a defensible alternative rule. If multiple articles report the same participants, group them and explain what each adds. Compare conclusions with and without the weakest evidence. Avoid pooled estimates when outcomes or designs differ materially.
@@ -34,8 +36,6 @@ Show one clear inclusion, one clear exclusion and one uncertain case if the corp
 Synthesize comparable findings
 
 Find a disagreement between credible studies and test whether measurement, setting or selection explains it. Separate an unanswered question from a question the search failed to cover. Produce counts only for actual records examined. Never label a limited exploratory review systematic without the method and coverage to support it.
-
-Flag missing full texts, potential publication bias and repeated datasets. Distinguish gaps in the sample from gaps in the field.
 
 Evidence map and search record
 
@@ -49,3 +49,7 @@ Include a search appendix with exact queries, screening decisions and duplicate 
 > A novice-programming study measures time to fix the current error. Another measures success on a new problem a week later. Code these as immediate correction and delayed transfer. A benefit on the first measure leaves the second question open.
 
 More publications do not necessarily mean more independent evidence.
+
+## Why this check matters
+
+Cochrane’s data-collection guidance uses studies as the unit of interest. Several papers may document a single group of participants, while each contributes a different outcome. [Cochrane Handbook on collecting data](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05)

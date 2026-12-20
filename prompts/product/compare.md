@@ -35,7 +35,7 @@ Price the exit
 
 Create a small reversible trial with fictional data, including a difficult record, a permission rule and one offline or interrupted action. Export the result and describe how to check it in a neutral format. Identify lost fields, attachments, history and rework. Separate one-time migration costs from recurring charges. A hard requirement that fails rules out the option regardless of its weighted score.
 
-Change the two most uncertain weights and see if the winner changes. Include the cost of staying put.
+Price a departure at the end of the trial and again after two years of growth. Include data extraction, reimplementation of integrations, retraining and any overlap in subscriptions. Model an adverse but plausible change to one dependency. Re-run the comparison against staying put and report the smallest change that alters your recommendation. Leave missing exit terms visibly unverified.
 
 Buying recommendation
 
@@ -49,3 +49,7 @@ Show deal breakers before numerical rankings. Provide comparable costs over the 
 > Trial task — edit one issue offline while a teammate changes its owner, reconnect, then export it. Check that the edit and owner both survive. If exports with attachments require a higher plan, use that plan for the two-year estimate and account for the transition out.
 
 An unreachable low advertised price should never drive a recommendation.
+
+## Why this check matters
+
+GOV.UK guidance on cloud lock-in discusses switching costs that grow as a system develops. Measuring only the introductory price misses the cost of leaving after the team depends on a service. [GOV.UK on managing technical lock-in](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud)

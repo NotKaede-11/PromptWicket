@@ -35,7 +35,7 @@ Run a recognition and production trial
 
 Mask the name and compare silhouettes. Print or simulate the smallest use in one color and actual size. Examine counters, stroke loss, spacing and confusion with adjacent marks. Translate the leading idea into a layout and a short line of copy. Critique the weakest application, revise it and repeat the test. Record what changed. Distinguish a proposed visual trial from an actual rendering and flag any clearance work still needed.
 
-Remove color and shrink each idea. Check legibility, distinctness and whether it depends on a familiar mark. Flag rights questions for review.
+For each concept derive a clear-space unit from its own geometry. Show a valid placement and an intentionally cramped one on the smallest real application. Reduce the mark in one color until a distinctive feature fails, record the first failure and propose a size boundary or simplified variant. Specify how to reproduce the test if you cannot render or print. Flag unresolved usage rights.
 
 Identity presentation
 
@@ -49,3 +49,7 @@ Use the same comparison board for each concept. Include a one-sentence premise, 
 > For the repair shop, explore a join between two offset shapes, a service ticket with a distinctive punched edge and a wordmark built from measured gaps. On a narrow receipt the punched edge may survive better than fine linework. Test the mark on a real-size print before committing.
 
 Three mockups of the same symbol in different colors still represent one concept.
+
+## Why this check matters
+
+NASA defines protected space and minimum sizes for its own marks. The transferable practice is specifying and testing the boundary, independent of NASA’s artwork or measurements. [NASA’s brand standards](https://www.nasa.gov/nasa-brand-center/brand-guidelines/)

@@ -31,11 +31,11 @@ Inspect the cut frame by frame
 
 For the hardest handoff, specify the outgoing pose and velocity, incoming pose, screen direction, eyeline and camera movement. Allocate frames to anticipation, contact, follow-through and a readable hold. Describe weight, contact, inertia and occlusion where they affect believability. Recompose the vertical version around the action. Test the story as thumbnails and with captions alone. Revise the first cut where a viewer might lose the subject.
 
+Reconcile the timeline in frames. Use inclusive starts and exclusive ends. For two consecutive 48-frame shots with a 12-frame overlap, the combined interval is 84 frames. Identify any gap where a tool might hold the outgoing or incoming frame. Inspect the frame before, during and after the most important transition. Confirm screen direction and caption reading time without audio in both aspect ratios.
+
 Check the edit
 
 Sum frame counts and account for overlapping transitions. Check readability at phone size, comprehension without sound, safe caption duration and continuity. Recompose for the second aspect ratio without cropping critical action. Supply an animatic plan and an ordered asset list. Clearly distinguish produced footage from planned frames.
-
-Add shot durations and check continuity, caption legibility and comprehension without audio. Cut a shot that repeats information.
 
 Production handoff
 
@@ -49,3 +49,7 @@ List shot identifiers, inclusive start and exclusive end frames, duration, actio
 > At 24 fps a 25-second piece has 600 frames. Reserve frames [192, 240) for the handoff. Keep the parcel moving right across the cut, match the tape stripe and show the receiving belt take its weight. In portrait, stack the two stations vertically and preserve the stripe as the visual link.
 
 A vertical crop that loses the handoff breaks the story even if the master composition is strong.
+
+## Why this check matters
+
+Blender documents how a crossfade across a gap can extend boundary frames. A seemingly correct total can hide an unintended pause at exactly the moment the viewer follows a moving object. [Blender’s cross-transition documentation](https://docs.blender.org/manual/en/latest/video_editing/edit/montage/strips/transitions/cross.html)

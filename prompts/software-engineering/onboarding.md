@@ -27,6 +27,8 @@ Trace across boundaries
 
 Construct a map of responsibilities. For each critical arrow give the caller, callee, contract, persistence boundary and a file or symbol that supports the claim. Follow at least one downstream consumer outside the obvious directory. Explain where an apparently local edit could accidentally change shared behavior.
 
+Take one real request or job and draw the caller tree. Mark asynchronous handoffs and distinguish two children of one parent from a chain of calls. For each edge give a path and symbol, a redacted trace observation or a clear inference label. Test one alternate entry point. If no runtime trace exists, name the single observation that would confirm the most uncertain edge.
+
 Choose the first safe change
 
 Give a reading order for a newcomer with limited time. Identify the first test that should fail if the intended change is missing and a neighboring behavior that should remain stable. Separate setup from execution, warn about commands with side effects and keep the repository read-only for this onboarding task.
@@ -34,8 +36,6 @@ Give a reading order for a newcomer with limited time. Identify the first test t
 Try to invalidate the map
 
 Choose a plausible location a newcomer would edit by mistake. Show which runtime choice, build step, feature flag or alternate caller would bypass it. Identify the smallest observable test that proves the right path is active. If setup instructions disagree, prioritize a reproducible command from the current automation and state what it assumes. Never label an unrun setup successful.
-
-Cite paths and symbols for material claims. Check an alternate input path and mark any missing coverage. Avoid inferring behavior from names alone.
 
 What I should read first
 
@@ -49,3 +49,7 @@ Include a ten-minute reading order and a path written as entry → decision → 
 > For a billing export, start at the download handler, then follow its job payload to the serializer. A date shown correctly in the browser proves little about the CSV. Use a timestamp just before midnight in the business time zone and inspect the actual exported cell.
 
 Do not list the directory tree as a substitute for tracing a real call.
+
+## Why this check matters
+
+OpenTelemetry illustrates sibling spans under one parent. Seeing two operations together in a log does not establish that one called the other. Editing the wrong caller can leave an export or background job untouched. [OpenTelemetry’s trace example](https://opentelemetry.io/docs/concepts/signals/traces/)

@@ -35,7 +35,7 @@ Prove the tests can fail
 
 For the two highest-risk cases, describe one plausible wrong implementation each. Predict which exact assertion fails. In an isolated copy, if authorized, try the change and restore the original before rerunning. An import error, stale fixture or timeout does not demonstrate discrimination. If you cannot run the experiment, mark it as a prediction. Keep the oracle independent of the production calculation.
 
-Explain what broken implementation each test rejects. Remove duplicate assertions and detect order, clock and environment dependencies.
+For each deliberately wrong behavior, distinguish a failure at the intended assertion from code never reached, code reached with a passing assertion, a timeout or a setup error. State what you would change in the fixture or oracle for each outcome. If the candidate is behaviorally equivalent, explain why no new assertion is warranted. Label predicted outcomes separately from executed ones.
 
 Coverage we can defend
 
@@ -49,3 +49,7 @@ Present the smallest suite that can distinguish the correct contract from identi
 > Freeze a cart at a quoted total of 18.00, then change the active discount before retrying checkout. Assert the recorded amount is 18.00 and one order exists. A test that recalculates the expected total with the live pricing function could silently accept the wrong answer.
 
 An assertion that the discount helper was called can pass even when the order total is wrong.
+
+## Why this check matters
+
+Stryker distinguishes surviving changes, lack of coverage and timeouts. Those results point to different next steps. A timeout in a deliberately changed program is not proof that the expected behavior was checked. [Stryker’s mutation test outcomes](https://stryker-mutator.io/docs/mutation-testing-elements/mutant-states-and-metrics/)

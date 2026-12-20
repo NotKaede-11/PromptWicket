@@ -27,6 +27,8 @@ Evaluate decisions
 
 Evaluate discrimination, calibration and business impact separately. State the cost assumptions and show how threshold changes affect false alerts, missed cases and capacity. Inspect a sample of errors across meaningful subgroups. Use uncertainty intervals only when the design supports them. Do not tune on the final report.
 
+Hold predicted scores fixed. On validation data compare the current decision rule, a plausible alternate threshold and the action-capacity limit. Show which cases switch decisions, with the cost of each added false alarm or missed event. Lock the rule before using final test data. Report uncertainty and avoid crediting the model for a gain that came entirely from a policy change.
+
 Replay a working day
 
 Order predictions as they would arrive. Apply the actual intervention limit and count useful actions, missed opportunities, false alarms and time spent. Compare the same workload under the current policy. Repeat for a peak day and a low-volume group. If costs are uncertain, show where the preferred policy changes. Compare probability calibration when the score is interpreted as risk.
@@ -34,8 +36,6 @@ Order predictions as they would arrive. Apply the actual intervention limit and 
 Challenge the deployment case
 
 Check temporal leakage, duplicated entities, preprocessing fitted outside training and underrepresented groups. Compare against the same baseline on identical cases. Provide a monitoring signal, drift response, safe fallback and a reason to decline deployment even if the headline metric improves.
-
-Check duplicates across splits, future information, threshold tuning and performance against the baseline. Report uncertainty and important failure examples.
 
 Deployment recommendation
 
@@ -49,3 +49,7 @@ Use an evaluation table with split dates or group boundaries, sample sizes, base
 > With 30 review slots, a dispatch team can act on only the top 30 alerts. Compare how many later delays each approach captured in those slots, then review missed rural cases separately. A better overall ranking can still make this queue worse.
 
 A good ranking score can coexist with a threshold that overwhelms the team.
+
+## Why this check matters
+
+Scikit-learn distinguishes producing scores from choosing actions based on them. An organization may change its operating point without retraining the predictor. [Scikit-learn on decision thresholds](https://scikit-learn.org/stable/modules/classification_threshold.html)

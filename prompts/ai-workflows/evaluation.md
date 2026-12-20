@@ -31,11 +31,11 @@ Check whether the verdict survives blinding
 
 Remove system names and shuffle the presentation order. Keep the task, constraints and original evidence with each answer. Have reviewers score independently when authorized, or label your assessment as a single review. Record disagreements and revisit the deciding cases. Change a plausible weight, exclude the largest timing outlier and inspect which individual failures remain. Reserve unseen cases for confirmation before recommending a broad replacement.
 
+For an important paired comparison, hide the labels and judge it again with the order reversed. If the winner flips, mark the pair unstable. Check whether extra length supplied useful evidence or merely looked thorough. Apply the same pass criteria to both answers. Report individual regressions before aggregate savings. Keep missing telemetry unknown. Do not launch new calls without authorization.
+
 Decide from paired results
 
 Show each new failure before reporting aggregate gains. Check whether one slow or unusually easy case drives the result. Separate ties, regressions, credible improvements and insufficient evidence. State a decision rule that protects mandatory behavior and explain which additional observation would change the recommendation. If I supply no outputs, return a protocol and blank table without a verdict.
-
-Check individual regressions, aggregate cost and timing variability. Missing telemetry remains unknown. Do not launch paid evaluations unless authorized.
 
 What warrants a switch
 
@@ -49,3 +49,7 @@ Provide a blank case form, judging guide, acceptable trade-offs, holdout policy 
 > In a review set, a candidate may save 40 seconds on an ordinary diff and still miss a duplicated background notification. If repeated external effects were a predeclared blocker, retain the baseline for that task class. Record the time benefit separately and leave missing token counts unknown.
 
 Averages can hide regressions on infrequent but consequential tasks.
+
+## Why this check matters
+
+The guide identifies position and verbosity bias in automated judging. An order reversal is a low-cost diagnostic when assessing existing outputs, although stable preferences alone cannot prove correctness. [OpenAI’s evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices)

@@ -44,7 +44,7 @@ Compare a quick tap, repeated open-close-open and dismissal during loading. Conf
 
 Run a race between a new input and an old completion. Open, close halfway, reopen and deliver the first response last. The current state owns focus, pending work and visible data. Make completion handlers ignore obsolete work. Test cancellation when the page is hidden, the route changes or the component unmounts.
 
-Try rapid reversal, repeated taps, a slow device and keyboard operation. Check whether a user can finish while the effect is running. Compare against the cut.
+Interrupt a transition while a completion callback is pending. With the Web Animations API, cancel a running animation, account for rejection of its current finished promise and handle only the expected cancellation. In another stack use its documented cancellation signal. Trigger a second transition before the old one settles. Verify that stale completion cannot move focus or commit old data, and that genuine errors still surface. Compare with the immediate cut on a slow device.
 
 6. Implementation and playback evidence
 
@@ -58,3 +58,7 @@ Use a transition table with current state, event, next state, visual response, d
 > At 0 ms the panel starts opening. Escape arrives at 70 ms and returns focus to search. At 100 ms the visitor opens it again. The first request completes at 190 ms. Its result must never overwrite the second query or dismiss the new panel.
 
 A smooth opening that loses keystrokes or steals focus on close is a defect.
+
+## Why this check matters
+
+A visual reversal can look perfect while leaving a rejected promise or obsolete completion handler behind. MDN documents how cancelling a non-idle animation affects its current completion promise. [MDN on Animation.cancel()](https://developer.mozilla.org/en-US/docs/Web/API/Animation/cancel)

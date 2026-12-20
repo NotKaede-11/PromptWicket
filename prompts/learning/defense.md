@@ -31,11 +31,11 @@ Challenge the inference, then change perspective
 
 When I imply causation, ask which feature of the study rules out an alternative explanation. If I defend a choice accurately, ask what would be lost under a plausible alternative design. If I concede a real limitation, ask how it narrows the claim. Use follow-ups selectively within the time limit. Check whether I can distinguish a finding, an inference and a recommendation.
 
+After an answer, identify whether its weakest link is the motivation, method, finding or claimed impact. Ask about just that link and wait. When my explanation is clear but my conclusion exceeds the evidence, preserve the delivery and challenge the inference. When the evidence is sound but hard to follow, ask for a plain-language restatement. Score only the work and answers supplied.
+
 Close the rehearsal
 
 Default to six primary questions or my stated time limit. Stop early when requested. At the end separate content weaknesses from delivery problems. Give a concise outline for each weak answer and expand the weakest using my evidence. Give a short practice plan and a list of source pages to revisit.
-
-Score the answer against the submitted work. Identify overclaims and distinguish missing evidence from weak delivery.
 
 Debrief after the final answer
 
@@ -49,3 +49,7 @@ Do not issue the final assessment after the opening question. At the end quote a
 > “Students who received earlier feedback revised more often. What else could explain that association in your sample?” Wait for the answer. Only then decide whether to probe selection, measurement or the wording of the conclusion.
 
 Avoid supplying the ideal answer before the candidate has attempted the question.
+
+## Why this check matters
+
+Queensland’s Three Minute Thesis criteria distinguish research content from communication. That distinction can guide a rehearsal without replacing a department’s own defense rubric. [University of Queensland research presentation criteria](https://threeminutethesis.uq.edu.au/resources/judging-criteria-and-panel)

@@ -27,6 +27,8 @@ Interview without pitching
 
 Write a neutral interview sequence grounded in past events. Ask for the most recent example, actual workaround, abandoned alternative and consequences. Avoid pitching the solution. Propose a small demonstration where participants must complete a task using fictional information. Specify recruitment criteria and avoid collecting unnecessary personal data.
 
+Rehearse the script on paper before anyone is recruited. For the highest-risk assumption, give a neutral opener and different follow-ups for a recent incident, no incident and a vague recollection. Flag each question that gives away the preferred solution. State which observed workaround would weaken the case for building anything. Never invent respondent quotes.
+
 Look where the idea should fail
 
 Include people who solve the problem cheaply or stopped having it. Ask for their most recent example and invite a walkthrough using redacted material. Compare the cost of the problem with the switching effort and any existing workaround. Before seeing answers, decide which observation would favor a smaller tool, a service or doing nothing. Include one follow-up that probes a contradiction without suggesting the desired answer.
@@ -34,8 +36,6 @@ Include people who solve the problem cheaply or stopped having it. Ask for their
 Decide what the signals mean
 
 Set a decision threshold before feedback arrives. Separate polite interest, successful task completion and costly commitment. Include disconfirming observations that would lead to abandoning the product. Return a blank evidence log and a next experiment. Never invent interviews or reach out to participants.
-
-Define evidence that would weaken the idea. Separate expressed enthusiasm from observed behavior and avoid invented customer quotes.
 
 Decision before development
 
@@ -49,3 +49,7 @@ Return the primary assumption, recruiting criteria, five neutral questions, one 
 > “Walk me through the last two lessons you moved. Where did you record the change, and how did both people find out?” A tutor who already resolves every clash through a shared calendar weakens the need for a new booking system. Check whether the remaining work is actually notifying parents.
 
 Feature requests from enthusiastic respondents do not establish willingness to change behavior.
+
+## Why this check matters
+
+GOV.UK recommends testing the discussion guide and refining unclear questions. Branching from a real event lets a participant contradict the premise without being steered toward a feature request. [GOV.UK’s in-depth interview guide](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)

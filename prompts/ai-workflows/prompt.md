@@ -31,11 +31,11 @@ Edit for a fresh session
 
 Remove references to earlier messages, unspecified local tools and unshared examples. Label required material and optional preferences. Where the original request relies on a personal workflow, describe the needed capability in ordinary language and supply a fallback for text-only execution. Keep any reviewer commentary outside the copyable block.
 
+If an example is useful, pair a normal input with a contrasting boundary case that changes what the assistant should do. State the intended difference in the answers. Then imagine a third request with different names, numbers and constraints. Check that it follows the rule without importing sample facts. Walk through missing inputs and unavailable tools on paper. Do not run model calls or add examples that merely consume space.
+
 Try to make the instructions fail
 
 Imagine the model has half the time, lacks an expected tool or receives two incompatible requirements. Show which instruction tells it what to preserve, what to omit and when to ask. Challenge one line by removing it. If no meaningful failure becomes more likely, keep it out. Verify the final prompt includes every required input, a specific deliverable and an observable standard for a good answer.
-
-Walk through a normal case, an ambiguous request and a tool-limited case without executing them. State where judgment is still required.
 
 Copy-ready result
 
@@ -49,3 +49,7 @@ Keep the rewritten block self-contained and independent of this conversation. Af
 > Replace “make the plan detailed” with “For each milestone give the deliverable, dependency and observable completion check. Estimate only from the supplied capacity and similar completed work. Where either is missing, name the missing input and leave the date open.” This changes what the model must prove.
 
 Do not add elaborate phases that merely repeat the original goal.
+
+## Why this check matters
+
+The guide discusses using varied input and output examples to establish a pattern. A contrast between enough evidence and missing evidence teaches when the response should change. [OpenAI’s guide to prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering)

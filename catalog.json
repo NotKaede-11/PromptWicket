@@ -7,7 +7,11 @@
     "inputs": "My approved biography, work samples, design constraints and preferred tools",
     "mode": "multi-stage",
     "deliverable": "A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation. With chat only, provide independently usable page source in stages and mark browser checks pending.",
-    "check": "A broken essential task is a blocker whatever the score."
+    "check": "Run a second discovery task with the hero hidden. Choose an approved project outside the featured group. From a phone and with a keyboard, find it by a clue a visitor might know, such as the year or kind of work.",
+    "source": {
+      "label": "Brittany Chiang’s project archive",
+      "url": "https://brittanychiang.com/archive"
+    }
   },
   {
     "id": "design-research",
@@ -17,7 +21,11 @@
     "inputs": "Audience, product, existing screenshots, references and desired impression",
     "mode": "task",
     "deliverable": "A sourced visual brief with annotated decisions, a rough layout in words and a first prototype experiment.",
-    "check": "Name the exact page and interaction behind each observation. Distinguish supplied screenshots from live visits. Drop anything justified only by popularity."
+    "check": "First record only the page, device, input and observable change. Then give your interpretation and a competing explanation.",
+    "source": {
+      "label": "GOV.UK’s guide to analysing research sessions",
+      "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session"
+    }
   },
   {
     "id": "redesign",
@@ -27,7 +35,11 @@
     "inputs": "Current pages, core audience, priority journey and nonnegotiable behavior",
     "mode": "task",
     "deliverable": "A revised page or implementation-ready patch, a before/after explanation and concrete remaining risks.",
-    "check": "Compare old and new on the same tasks and widths. Check back navigation, zoom and the failure state. Reverse changes that only move friction elsewhere."
+    "check": "Write one neutral task before either design is tested. Give the visitor a goal without naming the control, label or path you hope they find.",
+    "source": {
+      "label": "GOV.UK on moderated usability testing",
+      "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
+    }
   },
   {
     "id": "motion",
@@ -37,7 +49,11 @@
     "inputs": "Screen states, purpose, device constraints and motion budget",
     "mode": "task",
     "deliverable": "A state table, minimal implementation and a playback checklist covering the busiest moment.",
-    "check": "Try rapid reversal, repeated taps, a slow device and keyboard operation. Check whether a user can finish while the effect is running. Compare against the cut."
+    "check": "With the Web Animations API, cancel a running animation, account for rejection of its current finished promise and handle only the expected cancellation.",
+    "source": {
+      "label": "MDN on Animation.cancel()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Animation/cancel"
+    }
   },
   {
     "id": "accessibility",
@@ -47,7 +63,11 @@
     "inputs": "Page source or screenshots, intended journey and assistive technology available",
     "mode": "task",
     "deliverable": "Prioritized barriers with the affected step, impact, minimal remediation and a retest for each.",
-    "check": "Repeat at 200% zoom, narrow width and reduced motion where available. Identify which claims need a screen reader or real device. Never infer conformance from a scan."
+    "check": "Submit two invalid fields in a safe fixture. Follow the summary link for the second field, repair just that value and submit again. Verify that the remaining error is discoverable, its wording agrees with the field and earlier valid input survives.",
+    "source": {
+      "label": "GOV.UK’s error summary pattern",
+      "url": "https://design-system.service.gov.uk/components/error-summary/"
+    }
   },
   {
     "id": "visual-review",
@@ -57,7 +77,11 @@
     "inputs": "Renders at multiple sizes, user task, brand intent and constraints",
     "mode": "task",
     "deliverable": "An annotated critique by region, proposed layout and a second-pass decision on each revision.",
-    "check": "Tie each critique to a visible region. For each change state what would prove the critique wrong. Compare a revised render when available."
+    "check": "Read only the visible headings and predict the page structure. Compare that reading with the visual emphasis given to labels, badges and actions.",
+    "source": {
+      "label": "GOV.UK’s typography guidance for headings",
+      "url": "https://design-system.service.gov.uk/styles/headings/"
+    }
   },
   {
     "id": "design-system",
@@ -67,7 +91,11 @@
     "inputs": "Screens, component source, brand rules and platform",
     "mode": "task",
     "deliverable": "Token definitions, reusable component contracts and a migration sequence with the first example.",
-    "check": "Check error, disabled, busy, focus and high-contrast states. Show where the system needs flexibility and which original styles must remain."
+    "check": "Before promoting a local pattern, find two real uses and one counterexample. Show which behavior must stay consistent, which states need variation and whether an existing component already solves it.",
+    "source": {
+      "label": "GOV.UK Design System contribution criteria",
+      "url": "https://design-system.service.gov.uk/community/contribution-criteria/"
+    }
   },
   {
     "id": "dashboard",
@@ -77,7 +105,11 @@
     "inputs": "Role, recurring decision, metrics and data refresh rules",
     "mode": "task",
     "deliverable": "A layout or usable component, data contract and example states including an explicit missing-data view.",
-    "check": "Simulate missing, stale, extreme and contradictory values. Check table navigation, compact screens and non-color cues."
+    "check": "Hide the chart. Using only the nearby summary and accessible detail, identify the highest-priority exception, its timestamp and the records behind it.",
+    "source": {
+      "label": "W3C guidance on complex images",
+      "url": "https://www.w3.org/WAI/tutorials/images/complex/"
+    }
   },
   {
     "id": "vertical-slice",
@@ -87,7 +119,11 @@
     "inputs": "Goal, existing stack, users and constraints",
     "mode": "task",
     "deliverable": "Working changes or complete files with run instructions, test results, data assumptions and a rollback path.",
-    "check": "Test the public behavior, a permission failure and a repeated operation. Run relevant native checks and identify any dependency on external services."
+    "check": "In a disposable fixture distinguish three outcomes. Reject invalid input before work starts, lose the response after a successful write, then reuse the same operation identifier with changed input.",
+    "source": {
+      "label": "Stripe’s idempotent request documentation",
+      "url": "https://docs.stripe.com/api/idempotent_requests"
+    }
   },
   {
     "id": "onboarding",
@@ -97,7 +133,11 @@
     "inputs": "Repository or selected files and the first change I need to make",
     "mode": "task",
     "deliverable": "A compact call map, setup commands with evidence and the safest first edit.",
-    "check": "Cite paths and symbols for material claims. Check an alternate input path and mark any missing coverage. Avoid inferring behavior from names alone."
+    "check": "Take one real request or job and draw the caller tree. Mark asynchronous handoffs and distinguish two children of one parent from a chain of calls.",
+    "source": {
+      "label": "OpenTelemetry’s trace example",
+      "url": "https://opentelemetry.io/docs/concepts/signals/traces/"
+    }
   },
   {
     "id": "debug",
@@ -107,7 +147,11 @@
     "inputs": "Expected behavior, symptoms, reproduction steps and recent changes",
     "mode": "task",
     "deliverable": "A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete.",
-    "check": "Show failure before and success after when executable. Test a nearby input and the original environment. If the defect is intermittent, report frequency and uncertainty."
+    "check": "If an untestable revision borders the apparent change, report the candidate range and a way to narrow it.",
+    "source": {
+      "label": "Git’s bisect documentation",
+      "url": "https://git-scm.com/docs/git-bisect"
+    }
   },
   {
     "id": "migration",
@@ -117,7 +161,11 @@
     "inputs": "Current contract, desired change, consumers and deployment constraints",
     "mode": "task",
     "deliverable": "A staged migration, representative code or queries, compatibility matrix and rollback runbook.",
-    "check": "Simulate mixed versions, interruption halfway through, repeat execution and invalid legacy records. Define reconciliation counts and a stop threshold."
+    "check": "Name one consumer that survives application deployment, such as a running worker, cached schema, database view or replica.",
+    "source": {
+      "label": "GitLab’s guide to migrations without downtime",
+      "url": "https://docs.gitlab.com/development/database/avoiding_downtime_in_migrations/"
+    }
   },
   {
     "id": "refactor",
@@ -127,7 +175,11 @@
     "inputs": "Code, public contract and maintenance problem",
     "mode": "task",
     "deliverable": "A reviewable patch grouped by intent, regression evidence and the trade-off still present.",
-    "check": "Compare normal, boundary and rejected inputs before and after. Check downstream consumers and remove speculative abstractions."
+    "check": "Move one caller behind the proposed boundary while the old implementation remains available. Give a fixture where both paths agree and a counterexample where a caller intentionally differs.",
+    "source": {
+      "label": "Martin Fowler’s Branch by Abstraction",
+      "url": "https://martinfowler.com/bliki/BranchByAbstraction.html"
+    }
   },
   {
     "id": "performance",
@@ -137,7 +189,11 @@
     "inputs": "Slow task, workload, target environment and existing metrics",
     "mode": "task",
     "deliverable": "A before/after record, focused change, limitations and a revert criterion.",
-    "check": "Repeat matched runs and report sample size, median and variability. Compare output correctness, tail behavior and memory costs. Label estimates clearly."
+    "check": "Match build mode, runtime, hardware, power settings and instrumentation across samples. Use a profiler to locate work, then repeat the comparison outside the debugger in a representative build.",
+    "source": {
+      "label": "BenchmarkDotNet good practices",
+      "url": "https://benchmarkdotnet.org/articles/guides/good-practices.html"
+    }
   },
   {
     "id": "code-review",
@@ -147,7 +203,11 @@
     "inputs": "Diff, intended behavior and constraints",
     "mode": "task",
     "deliverable": "A severity-ordered review, test gaps and a concise merge recommendation with conditions.",
-    "check": "Try to disprove each issue using existing guards and tests. Cite file and line when available and identify untested areas even with no findings."
+    "check": "Review the most consequential new test as carefully as the implementation. Describe a plausible broken change that its assertion must reject. Check whether the expected value comes from the same function under review, whether the fixture reaches the changed branch and whether an existing guard defeats your concern.",
+    "source": {
+      "label": "Google’s engineering review guidance",
+      "url": "https://google.github.io/eng-practices/review/reviewer/looking-for.html"
+    }
   },
   {
     "id": "test-plan",
@@ -157,7 +217,11 @@
     "inputs": "Feature contract, risk tolerance and current suite",
     "mode": "task",
     "deliverable": "A risk-to-test matrix, executable examples and a small fast development subset.",
-    "check": "Explain what broken implementation each test rejects. Remove duplicate assertions and detect order, clock and environment dependencies."
+    "check": "For each deliberately wrong behavior, distinguish a failure at the intended assertion from code never reached, code reached with a passing assertion, a timeout or a setup error.",
+    "source": {
+      "label": "Stryker’s mutation test outcomes",
+      "url": "https://stryker-mutator.io/docs/mutation-testing-elements/mutant-states-and-metrics/"
+    }
   },
   {
     "id": "security",
@@ -167,7 +231,11 @@
     "inputs": "Authorized code, architecture, roles and sensitive data",
     "mode": "task",
     "deliverable": "A prioritized defensive report with evidence, mitigations and a regression test for each material issue.",
-    "check": "Use only local synthetic fixtures and mock external services. Confirm allowed and denied outcomes, including stored state. Redact sensitive values and avoid live probing."
+    "check": "Make a matrix of role, resource relationship, operation and expected decision. Include the default when no rule matches.",
+    "source": {
+      "label": "OWASP Authorization Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+    }
   },
   {
     "id": "release",
@@ -177,7 +245,11 @@
     "inputs": "Candidate revision, target, test evidence and rollback capabilities",
     "mode": "task",
     "deliverable": "A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals.",
-    "check": "Check the built output against source expectations. Treat missing evidence as unknown. Separate release approval from release execution."
+    "check": "Define a bounded trial on paper with a comparison group, representative workload, affected resource, observation window, stop signal and safe recovery path.",
+    "source": {
+      "label": "Cloudflare’s July 2019 incident report",
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+    }
   },
   {
     "id": "deep-research",
@@ -187,7 +259,11 @@
     "inputs": "Decision, location, time window and evidence standard",
     "mode": "task",
     "deliverable": "An answer first, a claim-to-source table, uncertainty and the evidence most likely to reverse the decision.",
-    "check": "Verify each consequential claim against the cited passage. Identify conflicts, shared sources and material missing data. With no browsing, work from supplied sources and produce a search plan."
+    "check": "For the source most likely to change the decision, check the publisher’s record for corrections, withdrawals and later versions.",
+    "source": {
+      "label": "Crossref’s Crossmark service",
+      "url": "https://www.crossref.org/services/crossmark/"
+    }
   },
   {
     "id": "literature",
@@ -197,7 +273,11 @@
     "inputs": "Research question, databases, timeframe and eligibility rules",
     "mode": "task",
     "deliverable": "A reproducible search log, evidence matrix, synthesis and ranked research questions.",
-    "check": "Flag missing full texts, potential publication bias and repeated datasets. Distinguish gaps in the sample from gaps in the field."
+    "check": "Keep a report ID and a separate study ID. For a preprint, conference paper and follow-up using the same cohort, show the evidence for linking or separating them.",
+    "source": {
+      "label": "Cochrane Handbook on collecting data",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05"
+    }
   },
   {
     "id": "paper",
@@ -207,7 +287,11 @@
     "inputs": "Paper, my background and the claim I need to understand",
     "mode": "task",
     "deliverable": "A layered explanation, a glossary and three diagnostic questions with answers.",
-    "check": "Check units, baseline choice, sample and alternative explanations. Mark statements from the paper separately from your interpretation."
+    "check": "Pick the sentence that carries the paper’s central conclusion. Recover the exact operational definition behind one result, including the question, intervention or scoring rule, comparator, sample and units.",
+    "source": {
+      "label": "Pew Research Center’s survey wording experiment",
+      "url": "https://www.pewresearch.org/short-reads/2019/01/29/good-jobs-vs-jobs-survey-experiments-can-measure-the-effects-of-question-wording-and-more/"
+    }
   },
   {
     "id": "conflict",
@@ -217,7 +301,11 @@
     "inputs": "Claims and available sources",
     "mode": "task",
     "deliverable": "A reconciliation table, strongest supported conclusion and unresolved disagreements.",
-    "check": "Find the strongest reading of each side. Specify a discriminating observation and avoid averaging incompatible estimates."
+    "check": "Distinguish a difference between groups from a change over time. For two reported percentages show the percentage-point gap and explain whether the comparison is meaningful.",
+    "source": {
+      "label": "Pew Research Center on survey wording",
+      "url": "https://www.pewresearch.org/short-reads/2019/01/29/good-jobs-vs-jobs-survey-experiments-can-measure-the-effects-of-question-wording-and-more/"
+    }
   },
   {
     "id": "reproduce",
@@ -227,7 +315,11 @@
     "inputs": "Paper, available code, data access and compute budget",
     "mode": "task",
     "deliverable": "A runnable plan or scripts, environment manifest and a discrepancy log.",
-    "check": "Match intermediate counts, tolerances and baseline output. Record deviations and distinguish failed replication from insufficient access."
+    "check": "Separate finding the artifacts, running them successfully and independently confirming the result.",
+    "source": {
+      "label": "ACM’s artifact review and badging policy",
+      "url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current"
+    }
   },
   {
     "id": "dataset",
@@ -237,7 +329,11 @@
     "inputs": "Schema, representative sample and intended decision",
     "mode": "task",
     "deliverable": "An audit summary, reproducible checks and a list of acceptable and unsupported uses.",
-    "check": "Check counts before and after each rule. Look for target leakage, selection bias and train/test overlap. Never overwrite raw data."
+    "check": "Change an extreme value only in a held-out fixture and rerun preparation. The fitted training parameters and training rows should remain unchanged.",
+    "source": {
+      "label": "Scikit-learn on common pitfalls",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+    }
   },
   {
     "id": "experiment",
@@ -247,7 +343,11 @@
     "inputs": "Hypothesis, alternatives, resources and success threshold",
     "mode": "task",
     "deliverable": "A preregistration-style plan, results table template and a decision rule.",
-    "check": "Check confounding, leakage, unequal budgets and sensitivity to outliers. Explain how to interpret inconclusive results."
+    "check": "Before interpreting an effect, compare expected and observed group counts at assignment, exposure, logging and final analysis.",
+    "source": {
+      "label": "Microsoft Research on sample ratio mismatch",
+      "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/"
+    }
   },
   {
     "id": "chart",
@@ -257,7 +357,11 @@
     "inputs": "Data, audience and key decision",
     "mode": "task",
     "deliverable": "A chart or reproducible specification with caption, accessible summary and caveats.",
-    "check": "Recalculate important values and check denominators, axis truncation, color dependence and uncertainty. Avoid causal language for associations."
+    "check": "Write a short identification and a fuller text alternative that gives the comparison, units, key values, uncertainty and any break in the scale.",
+    "source": {
+      "label": "W3C’s worked examples for complex images",
+      "url": "https://www.w3.org/WAI/tutorials/images/complex/"
+    }
   },
   {
     "id": "model",
@@ -267,7 +371,11 @@
     "inputs": "Prediction task, data split, deployment setting and error costs",
     "mode": "task",
     "deliverable": "A reproducible evaluation procedure, comparison table and deployment conditions.",
-    "check": "Check duplicates across splits, future information, threshold tuning and performance against the baseline. Report uncertainty and important failure examples."
+    "check": "Hold predicted scores fixed. On validation data compare the current decision rule, a plausible alternate threshold and the action-capacity limit.",
+    "source": {
+      "label": "Scikit-learn on decision thresholds",
+      "url": "https://scikit-learn.org/stable/modules/classification_threshold.html"
+    }
   },
   {
     "id": "spreadsheet",
@@ -277,7 +385,11 @@
     "inputs": "Source columns, calculation rules, units and desired report",
     "mode": "task",
     "deliverable": "A workbook when supported or precise sheet layouts and formulas with a worked test case.",
-    "check": "Hand-calculate a small example. Change one input and predict dependent outputs. Test duplicates, blank rows and zero denominators."
+    "check": "Append a record beyond the original last row, insert a blank row and add a category with no spending.",
+    "source": {
+      "label": "Microsoft’s guide to Excel table references",
+      "url": "https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables"
+    }
   },
   {
     "id": "voice",
@@ -287,7 +399,11 @@
     "inputs": "Draft, audience, purpose and optional writing sample",
     "mode": "task",
     "deliverable": "A clean revision first, then up to three high-impact edits and any decisions only I can make.",
-    "check": "Compare every factual statement, commitment and degree of certainty with the original. Flag ambiguity instead of guessing."
+    "check": "Scan the revision for a hidden change of responsibility. For every promise, request or deadline, compare who acts, what they do and how certain it is.",
+    "source": {
+      "label": "Google’s style guide on active voice",
+      "url": "https://developers.google.com/style/voice"
+    }
   },
   {
     "id": "brief",
@@ -297,7 +413,11 @@
     "inputs": "Decision, alternatives, evidence, deadline and reader",
     "mode": "task",
     "deliverable": "A one-page memo with an explicit ask, rationale, risks and a fallback.",
-    "check": "Present the strongest objection to your recommendation. Check that cost, scope and timing assumptions are visible."
+    "check": "Read the requested approval literally. If the decision maker signs today, what may someone do tomorrow and which funds or people are actually available? Separate permission to investigate, negotiate, spend and implement.",
+    "source": {
+      "label": "New Zealand Treasury guidance on Cabinet papers",
+      "url": "https://www.treasury.govt.nz/publications/guide/fiscal-golden-rules-cabinet-papers"
+    }
   },
   {
     "id": "docs",
@@ -307,7 +427,11 @@
     "inputs": "Tool or process, actual interface, audience and target outcome",
     "mode": "task",
     "deliverable": "A quickstart, a troubleshooting table based on observable symptoms and a maintenance checklist.",
-    "check": "Trace the instructions as a new user without implicit state. Verify commands in a disposable environment when permitted. Mark untested commands."
+    "check": "After the first consequential action, give an observable checkpoint before another command can mask a mistake.",
+    "source": {
+      "label": "Diátaxis on tutorials",
+      "url": "https://diataxis.fr/tutorials/"
+    }
   },
   {
     "id": "career",
@@ -317,7 +441,11 @@
     "inputs": "Project artifacts, my role, audience and permission boundaries",
     "mode": "task",
     "deliverable": "A concise portfolio case study, a short interview version and an evidence checklist.",
-    "check": "Trace each claim to an artifact. Remove confidential details, unsupported numbers and implied ownership. Keep useful qualitative evidence when metrics are absent."
+    "check": "Choose one approved piece of unfinished work and one final artifact. Explain the constraint or feedback that connects them, the decision I personally owned and the behavior a reader can see changed.",
+    "source": {
+      "label": "Nielsen Norman Group’s UX portfolio research",
+      "url": "https://www.nngroup.com/articles/ux-design-portfolios/"
+    }
   },
   {
     "id": "teach",
@@ -327,7 +455,11 @@
     "inputs": "Topic, learning goal, available time and prior knowledge",
     "mode": "interactive",
     "deliverable": "A short interactive lesson ending with a transfer problem. Pause for my answer when interaction is possible.",
-    "check": "Ask me to predict an outcome before revealing it. Use my answer to isolate the misconception and revisit that step."
+    "check": "After I respond, separate how confident I sound from what I can demonstrate.",
+    "source": {
+      "label": "Deslauriers and colleagues’ classroom experiment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6765278/"
+    }
   },
   {
     "id": "study",
@@ -337,7 +469,11 @@
     "inputs": "Exam date, syllabus, past mistakes and realistic study windows",
     "mode": "task",
     "deliverable": "A dated schedule, a first practice set with separate answers and a weekly progress check.",
-    "check": "Check that time fits the actual calendar. Give adjustment rules for missed sessions and persistent errors."
+    "check": "For a difficult topic, place a short closed-book attempt on a later day before any rereading.",
+    "source": {
+      "label": "The Learning Scientists on spaced practice",
+      "url": "https://www.learningscientists.org/blog/2016/7/21-1"
+    }
   },
   {
     "id": "defense",
@@ -347,7 +483,11 @@
     "inputs": "Abstract, methods, results, limitations and panel criteria",
     "mode": "interactive",
     "deliverable": "Begin with the first question. After the rehearsal return a prioritized practice list and improved answer outlines.",
-    "check": "Score the answer against the submitted work. Identify overclaims and distinguish missing evidence from weak delivery."
+    "check": "After an answer, identify whether its weakest link is the motivation, method, finding or claimed impact.",
+    "source": {
+      "label": "University of Queensland research presentation criteria",
+      "url": "https://threeminutethesis.uq.edu.au/resources/judging-criteria-and-panel"
+    }
   },
   {
     "id": "proposal",
@@ -357,7 +497,11 @@
     "inputs": "Question, access to participants or data, timeline and constraints",
     "mode": "task",
     "deliverable": "A proposal outline, feasibility risks and a first pilot with success criteria.",
-    "check": "Test whether each planned observation answers the question and whether consent, access and timing are realistic. Do not invent results."
+    "check": "Draft the headings of the results table you would need before collecting data. For each proposed column identify who enters the analysis, which observation supplies the value, what happens when it is missing and which conclusion it can support.",
+    "source": {
+      "label": "EQUATOR’s STROBE reporting resources",
+      "url": "https://equator-network.org/reporting-guidelines/strobe/"
+    }
   },
   {
     "id": "interview",
@@ -367,7 +511,11 @@
     "inputs": "Role description, experience, weak areas and time",
     "mode": "interactive",
     "deliverable": "Begin with the first scenario, then provide targeted feedback after each response and a closing practice plan.",
-    "check": "Distinguish missing knowledge from unclear explanation. Do not fill in experience I did not claim. Use a consistent scoring rubric."
+    "check": "For each scenario, choose one job-related competency and define what a weak, adequate and strong answer would demonstrate.",
+    "source": {
+      "label": "US Office of Personnel Management on structured interviews",
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/"
+    }
   },
   {
     "id": "discovery",
@@ -377,7 +525,11 @@
     "inputs": "Target user, current workaround, problem and constraints",
     "mode": "task",
     "deliverable": "A research script, evidence log and build, revise or stop criteria.",
-    "check": "Define evidence that would weaken the idea. Separate expressed enthusiasm from observed behavior and avoid invented customer quotes."
+    "check": "Rehearse the script on paper before anyone is recruited. For the highest-risk assumption, give a neutral opener and different follow-ups for a recent incident, no incident and a vague recollection.",
+    "source": {
+      "label": "GOV.UK’s in-depth interview guide",
+      "url": "https://www.gov.uk/service-manual/user-research/using-in-depth-interviews"
+    }
   },
   {
     "id": "scope",
@@ -387,7 +539,11 @@
     "inputs": "Outcome, capacity, constraints and feature wishlist",
     "mode": "task",
     "deliverable": "An ordered release backlog with acceptance criteria, exclusions and the first demonstrable slice.",
-    "check": "Walk one success, one failure and one recovery. Check each dependency and cut scope again if capacity is exceeded."
+    "check": "Write a time budget based on how much this outcome is worth to the team, then compare it with the evidence-based effort range.",
+    "source": {
+      "label": "Basecamp’s Shape Up chapter on setting boundaries",
+      "url": "https://basecamp.com/shapeup/1.2-chapter-03"
+    }
   },
   {
     "id": "compare",
@@ -397,7 +553,11 @@
     "inputs": "Candidates, budget, use case and deal breakers",
     "mode": "task",
     "deliverable": "A comparison table, conditional recommendation and short trial that could reverse it.",
-    "check": "Change the two most uncertain weights and see if the winner changes. Include the cost of staying put."
+    "check": "Price a departure at the end of the trial and again after two years of growth. Include data extraction, reimplementation of integrations, retraining and any overlap in subscriptions.",
+    "source": {
+      "label": "GOV.UK on managing technical lock-in",
+      "url": "https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud"
+    }
   },
   {
     "id": "retro",
@@ -407,7 +567,11 @@
     "inputs": "Timeline, decisions, incidents and outcomes",
     "mode": "task",
     "deliverable": "A timeline and one to three small experiments with suggested owners, leading indicators and review dates.",
-    "check": "Check alternative explanations and whether the proposed action would have prevented a concrete recurrence."
+    "check": "Write down the objective event that should have prompted review, then check whether a person with the information available at the time could have recognized it.",
+    "source": {
+      "label": "Google SRE on postmortem culture",
+      "url": "https://sre.google/sre-book/postmortem-culture/"
+    }
   },
   {
     "id": "automation",
@@ -417,7 +581,11 @@
     "inputs": "Current steps, inputs, boundaries, failure history and permitted tools",
     "mode": "task",
     "deliverable": "A workflow diagram in text, implementation or pseudocode, dry-run output and recovery instructions. Do not activate a schedule.",
-    "check": "Simulate duplicate events, partial completion and an uncertain response. Confirm that re-entry cannot repeat a completed action."
+    "check": "Give each intended operation a stable identifier. In the dry run compare a duplicate delivery with a second legitimate request that happens to carry identical values.",
+    "source": {
+      "label": "AWS Builders’ Library on safe retries",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+    }
   },
   {
     "id": "resume",
@@ -427,7 +595,11 @@
     "inputs": "Last checkpoint, goal, artifacts and observed failure",
     "mode": "task",
     "deliverable": "A verified state summary, work completed within scope and a compact next checkpoint.",
-    "check": "Test that the checkpoint belongs to this revision. If records conflict, isolate the uncertain branch and progress on safe independent tasks."
+    "check": "If a key may have expired, do not use replay as a status check. Look for a durable receipt or destination record.",
+    "source": {
+      "label": "Stripe’s API idempotency reference",
+      "url": "https://docs.stripe.com/api/idempotent_requests"
+    }
   },
   {
     "id": "handoff",
@@ -437,7 +609,11 @@
     "inputs": "Project goal, files, decisions, status and next owner",
     "mode": "task",
     "deliverable": "A concise handoff document, verification commands and explicit unresolved decisions.",
-    "check": "Check that a new contributor could locate each artifact and reproduce one result. Remove credentials, personal details and stale instructions."
+    "check": "Give the incoming owner the current decision, the next safe step, the one operation to avoid repeating and where proof of completion will appear.",
+    "source": {
+      "label": "Google SRE’s incident management chapter",
+      "url": "https://sre.google/sre-book/managing-incidents/"
+    }
   },
   {
     "id": "identity",
@@ -447,7 +623,11 @@
     "inputs": "Audience, positioning, name, usage contexts and exclusions",
     "mode": "task",
     "deliverable": "Three concept sheets, a chosen direction and a reproducible starter specification.",
-    "check": "Remove color and shrink each idea. Check legibility, distinctness and whether it depends on a familiar mark. Flag rights questions for review."
+    "check": "For each concept derive a clear-space unit from its own geometry. Show a valid placement and an intentionally cramped one on the smallest real application.",
+    "source": {
+      "label": "NASA’s brand standards",
+      "url": "https://www.nasa.gov/nasa-brand-center/brand-guidelines/"
+    }
   },
   {
     "id": "slides",
@@ -457,7 +637,11 @@
     "inputs": "Source material, audience, decision and speaking time",
     "mode": "task",
     "deliverable": "An editable deck when supported, otherwise a complete slide script with layouts, visuals, notes and source mapping.",
-    "check": "Verify numbers and source captions. Estimate speaking time and cut slides if the talk runs long. Check contrast and readability from the back of a room."
+    "check": "Rehearse the most important chart with the screen turned away. Say the comparison, units, caveat and decision in words.",
+    "source": {
+      "label": "W3C’s accessible presentations checklist",
+      "url": "https://www.w3.org/WAI/teach-advocate/accessible-presentations/"
+    }
   },
   {
     "id": "storyboard",
@@ -467,7 +651,11 @@
     "inputs": "Subject, message, running time, format and available assets",
     "mode": "task",
     "deliverable": "A timed shot list, asset checklist, rough animatic plan and one scene ready to prototype.",
-    "check": "Add shot durations and check continuity, caption legibility and comprehension without audio. Cut a shot that repeats information."
+    "check": "Reconcile the timeline in frames. Use inclusive starts and exclusive ends. For two consecutive 48-frame shots with a 12-frame overlap, the combined interval is 84 frames.",
+    "source": {
+      "label": "Blender’s cross-transition documentation",
+      "url": "https://docs.blender.org/manual/en/latest/video_editing/edit/montage/strips/transitions/cross.html"
+    }
   },
   {
     "id": "game",
@@ -477,7 +665,11 @@
     "inputs": "Player fantasy, input device, session length and constraints",
     "mode": "task",
     "deliverable": "A runnable prototype or complete minimal source with controls, a playtest script and the next balancing experiment.",
-    "check": "Test failure, restart, input boundaries and an unexpected player strategy. Check whether skill changes the outcome more than luck."
+    "check": "Set a maximum amount of simulation work for one render and explain what happens to excess elapsed time.",
+    "source": {
+      "label": "Glenn Fiedler on simulation time steps",
+      "url": "https://gafferongames.com/post/fix_your_timestep/"
+    }
   },
   {
     "id": "prompt",
@@ -487,7 +679,11 @@
     "inputs": "Original prompt, intended output, limits and one disappointing result",
     "mode": "task",
     "deliverable": "One standalone copyable prompt and a concise explanation of the most consequential edits.",
-    "check": "Walk through a normal case, an ambiguous request and a tool-limited case without executing them. State where judgment is still required."
+    "check": "If an example is useful, pair a normal input with a contrasting boundary case that changes what the assistant should do.",
+    "source": {
+      "label": "OpenAI’s guide to prompt engineering",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+    }
   },
   {
     "id": "evaluation",
@@ -497,6 +693,10 @@
     "inputs": "Two approaches, representative tasks, tool access and constraints",
     "mode": "task",
     "deliverable": "A reusable evaluation sheet and decision rule. With observations, return a supported verdict and limitations.",
-    "check": "Check individual regressions, aggregate cost and timing variability. Missing telemetry remains unknown. Do not launch paid evaluations unless authorized."
+    "check": "For an important paired comparison, hide the labels and judge it again with the order reversed.",
+    "source": {
+      "label": "OpenAI’s evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+    }
   }
 ]

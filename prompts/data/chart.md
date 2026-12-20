@@ -35,7 +35,7 @@ Try to overturn the headline
 
 Recompute one point by hand and compare the overall trend with the group trends. If weighting reverses the message, show the change in composition explicitly. Test a small-screen or print rendering and an equivalent text summary. Fix overlapping labels and explain how the chart distinguishes missing data from a real zero. If no rendering tool is available, give exact visual checks without claiming to have seen the chart.
 
-Recalculate important values and check denominators, axis truncation, color dependence and uncertainty. Avoid causal language for associations.
+Write a short identification and a fuller text alternative that gives the comparison, units, key values, uncertainty and any break in the scale. Hide the figure and answer the original question from the alternative alone. Recalculate one point from the source. If the answers disagree or a missing value looks like zero, revise both representations. Preserve the distinction between association and cause.
 
 Figure and accessible summary
 
@@ -49,3 +49,7 @@ Include a headline, one-sentence takeaway, field-to-encoding map, source and uni
 > Route A runs 90% on time and route B runs 60%. Switching the trip mix from 50/50 to 80/20 lifts network reliability from 75% to 84% even if neither route improves. Plot route rates beside service shares before crediting an operational change.
 
 Do not infer a trend from a change in the mix of routes alone.
+
+## Why this check matters
+
+W3C illustrates how text and structured detail can carry a chart’s meaning. A text-only reading is also a useful check for a headline that leaves out a denominator or exception. [W3C’s worked examples for complex images](https://www.w3.org/WAI/tutorials/images/complex/)

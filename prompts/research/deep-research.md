@@ -27,6 +27,8 @@ Trace evidence to its origin
 
 For each decisive source read the relevant section in context. Record title, author or institution, direct link, dates of publication and observation, sample, method and limitation. Follow a surprising figure back to its original denominator. Check for corrections, outdated versions, conflicts of interest and derivative reporting. Never cite a search result as though you read the underlying work.
 
+For the source most likely to change the decision, check the publisher’s record for corrections, withdrawals and later versions. Record which version supports the key claim and what changes if you remove it. Trace repeated citations back to their common origin. Without browsing, identify the exact source and passage to verify, give a search plan and keep the conclusion provisional.
+
 Challenge the conclusion
 
 Argue the strongest plausible alternative. Distinguish facts from extrapolation and recommendations. State which conclusions are robust, which depend on context and what data would change them. Put citations next to claims. Finish with a concise decision brief, a deeper evidence table and explicit unresolved questions.
@@ -34,8 +36,6 @@ Argue the strongest plausible alternative. Distinguish facts from extrapolation 
 Remove the strongest source
 
 Rebuild the argument without the most influential study or dataset. Which conclusion survives, and which now rests on a single assumption? Trace surprising numbers back to the underlying table. Explain how differences in population or implementation affect transfer. If no comparison is credible, design the smallest reversible pilot, its stopping rule and the evidence that would support expanding it.
-
-Verify each consequential claim against the cited passage. Identify conflicts, shared sources and material missing data. With no browsing, work from supplied sources and produce a search plan.
 
 Answer for the decision maker
 
@@ -49,3 +49,7 @@ Lead with a short answer and confidence in plain language. For each subclaim lis
 > An evening visit may replace an afternoon visit. Compare unique weekly visitors and unmet demand as well as evening entries. Cost each additional staffed hour. If the comparison branch changed its transit service during the pilot, flag that difference before attributing a change to opening hours.
 
 A rise in total visits after extending hours may represent redistribution of existing visits. Check the relevant comparison.
+
+## Why this check matters
+
+A downloaded article can outlive a correction. Crossmark exposes updates for participating publications. An absent status indicator does not establish that a source is current. [Crossref’s Crossmark service](https://www.crossref.org/services/crossmark/)

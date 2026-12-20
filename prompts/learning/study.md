@@ -31,11 +31,11 @@ Set rules for reallocating time
 
 Sort incorrect answers into concept choice, method execution, interpretation and timing. Assign a different remedy to each. A correct solution reached for the wrong reason still needs a fresh question. Define a delayed check that allows a topic to leave intensive practice. If I lose a session, remove the least useful repetition first and preserve the mixed practice and final rehearsal.
 
+For a difficult topic, place a short closed-book attempt on a later day before any rereading. Use a new problem that requires choosing the method. Record what I retrieved unprompted and what needed a hint. If a session is missed, move the retrieval check to the next available slot and trim comfortable repetition. Verify the plan still fits the calendar.
+
 Adapt after each attempt
 
 Show exactly how a score changes tomorrow’s plan. For example, if I explain fewer than four of five new cases correctly, replace a passive reading block with error correction and a fresh set. If I pass twice on different days, increase spacing. Adapt thresholds to the real assessment. Never stack missed sessions beyond the available hours.
-
-Check that time fits the actual calendar. Give adjustment rules for missed sessions and persistent errors.
 
 My next session
 
@@ -49,3 +49,7 @@ Use a schedule table with date, duration, activity, concrete output, check and a
 > On evening one, choose the method for six unlabeled scenarios before computing anything. If two errors involve recognizing paired data, contrast a before-and-after sample with two independent groups next evening. Recheck with unseen wording two evenings later.
 
 Repeating the same questions until memorized cannot demonstrate transfer.
+
+## Why this check matters
+
+The Learning Scientists combine spaced study with active recall. A calendar full of repeated readings can conceal the difference between recognizing a solution and producing it independently. [The Learning Scientists on spaced practice](https://www.learningscientists.org/blog/2016/7/21-1)

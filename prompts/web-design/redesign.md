@@ -42,7 +42,7 @@ Repeat the baseline steps. Show what moved, what became easier to find and what 
 
 First inspect the whole page with styling muted. Check whether the improved action is discoverable and whether requirements remain nearby. Then inspect the rendered result with a long label, zoom and interrupted navigation. Revise and retest each material failure. For a substantial change save comparable captures of both passes.
 
-Compare old and new on the same tasks and widths. Check back navigation, zoom and the failure state. Reverse changes that only move friction elsewhere.
+Write one neutral task before either design is tested. Give the visitor a goal without naming the control, label or path you hope they find. Try the task from a saved deep link and from the homepage at matched widths. Compare first wrong turns, backtracking and recovery at zoom. Distinguish your own walkthrough from a session with an actual participant. Reverse changes that move friction to the next screen.
 
 5. Leave a reversible change
 
@@ -56,3 +56,7 @@ Give a route and content preservation checklist. For every changed section expla
 > Put the next shift’s date, eligibility and signup action in the same reading group. If the shift fills while someone is reading, replace the stale action with the next valid option. Keep the selected date and explain the change.
 
 A lower click count can still send people to the wrong event. Verify the selected event as well as the destination.
+
+## Why this check matters
+
+A task that says “click Volunteer” gives away the answer. Asking where someone can help this Saturday tests whether the new hierarchy actually communicates the route. Moderated testing observes people carrying out concrete tasks. [GOV.UK on moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)

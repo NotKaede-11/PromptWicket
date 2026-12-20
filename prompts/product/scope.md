@@ -27,6 +27,8 @@ Draw a release boundary
 
 Create a release cut line. For every included item name the user failure it prevents. Compare two viable cuts, one minimizing implementation and one maximizing learning. Estimate using ranges and state what is unknown. Protect time for integration, review, accessibility and deployment preparation.
 
+Write a time budget based on how much this outcome is worth to the team, then compare it with the evidence-based effort range. If the two disagree, shrink the solution before rewriting the estimate. Walk through success, failure and recovery within the smaller boundary. Identify the remaining risk that could still prevent a useful release and the cheapest early way to test it.
+
 Stress-test capacity
 
 Walk through an abandoned operation, a duplicate attempt and a dependency outage. Identify where a human fallback is realistic and what it costs. If capacity shrinks by a quarter, say what to defer while preserving the outcome. End with a first demonstrable slice and acceptance criteria a teammate can verify.
@@ -34,8 +36,6 @@ Walk through an abandoned operation, a duplicate attempt and a dependency outage
 Remove a week from the schedule
 
 Rebuild the plan with less time or with the slowest dependency unavailable. Identify what survives, what a human must do temporarily and what would become unsafe to ship. Spell out the trigger for abandoning that workaround. Give the first demo a concrete dataset, an action and a visible outcome another person can verify. Keep essential access checks, data recovery and accessibility attached to that demo.
-
-Walk one success, one failure and one recovery. Check each dependency and cut scope again if capacity is exceeded.
 
 The first release
 
@@ -49,3 +49,7 @@ Group the backlog into first demonstrable slice, required before release, deferr
 > A staff member checks out drill D7 to an eligible borrower, sees the due date and records its return. A second checkout while D7 is away must fail. Start with an overdue list reviewed by staff. Defer reminders, payments and mobile apps until the return path works.
 
 Deferring every error path leaves a demo that cannot support even one complete real transaction.
+
+## Why this check matters
+
+Shape Up uses an appetite to express how much time a problem warrants. Keeping it separate from an estimate exposes a plan that quietly assumes every dependency will go well. [Basecamp’s Shape Up chapter on setting boundaries](https://basecamp.com/shapeup/1.2-chapter-03)

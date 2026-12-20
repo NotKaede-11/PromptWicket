@@ -27,6 +27,8 @@ Build one complete path
 
 Implement one usable path before adding general abstractions. Identify exact files and public contracts. Use the server as authority for ownership, capacity and derived values. For shared state, explain how concurrent requests are serialized or rejected and how duplicate submissions return a consistent result. Include progress, cancellation, failure and retry where relevant.
 
+In a disposable fixture distinguish three outcomes. Reject invalid input before work starts, lose the response after a successful write, then reuse the same operation identifier with changed input. Define which calls may be retried and what happens to each stored record. Check that a different user cannot reuse someone else’s result. For a read-only feature substitute an expired version and verify that stale data is identified.
+
 Rehearse the first launch
 
 From a clean local start, check one stale view and one failed dependency. Trace the error back to the user-visible recovery action. Include dependency versions, migration order and how to roll back an isolated installation. Mark steps that depend on services you could not run.
@@ -34,8 +36,6 @@ From a clean local start, check one stale view and one failed dependency. Trace 
 Make a promise the UI cannot break
 
 Choose the one invariant that must survive concurrent use. Write a failing behavior test first. Hold two requests at the point where each believes it can proceed, release both and check the final records. Repeat the winner after losing its response. For read-only features, substitute a changed underlying record between requests and test consistency. If the fix relies on timing, redesign the boundary that owns the invariant and rerun.
-
-Test the public behavior, a permission failure and a repeated operation. Run relevant native checks and identify any dependency on external services.
 
 A user can finish the journey
 
@@ -49,3 +49,7 @@ Lead with the working path and how to try it. Include the file tree, changed con
 > Fixture W starts with capacity 1. Release requests A and B together. Accept either winner. The stored reservation count must be 1 and capacity 0. Replay the winner’s request with the same operation ID. Expect its original reservation ID and no second confirmation event.
 
 Checking the success toast alone cannot establish that capacity is safe.
+
+## Why this check matters
+
+Stripe’s API distinguishes failures before endpoint execution from retries after it starts. That distinction is useful when specifying a reservation system, though the application must define its own replay and expiry rules. [Stripe’s idempotent request documentation](https://docs.stripe.com/api/idempotent_requests)

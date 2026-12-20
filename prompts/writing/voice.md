@@ -35,7 +35,7 @@ Read it as the recipient
 
 After editing, state to yourself what the reader would believe I promised, refused or asked for. Compare that with the draft. Test greetings, dates, pronouns, humor and words like might, can and will. Restore a rough but characteristic phrase when smoothing it would erase personality. If an ambiguity changes the commitment, preserve the uncertainty or ask one focused question. Do not send the message.
 
-Compare every factual statement, commitment and degree of certainty with the original. Flag ambiguity instead of guessing.
+Scan the revision for a hidden change of responsibility. For every promise, request or deadline, compare who acts, what they do and how certain it is. A sentence like “the draft will be ready” can promise more than “I can check the draft.” Use an explicit actor when the source supports one. Preserve uncertainty when it does not. Keep this check out of the final copy.
 
 What to return
 
@@ -49,3 +49,7 @@ Put the edited piece alone at the top so I can copy it without removing commenta
 > Draft fragment — “i can check on friday but idk when ill be done yet.” Possible edit — “I can check on Friday, but I don’t know yet when I’ll finish.” Promising a finished draft on Friday would change the agreement.
 
 A shorter message can be worse if it removes the reason a request matters.
+
+## Why this check matters
+
+Google’s style guide explains how a passive construction can leave the actor unclear. In a personal note, supplying the wrong actor can quietly create a commitment. [Google’s style guide on active voice](https://developers.google.com/style/voice)

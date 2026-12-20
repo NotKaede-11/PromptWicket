@@ -35,7 +35,7 @@ Test the limits
 
 Explain what the result rules out and what it leaves open. Ask whether the baseline was fair and whether a different population or parameter would change the claim. End with one recall, one application and one critique question with solutions separated for self-testing.
 
-Check units, baseline choice, sample and alternative explanations. Mark statements from the paper separately from your interpretation.
+Pick the sentence that carries the paper’s central conclusion. Recover the exact operational definition behind one result, including the question, intervention or scoring rule, comparator, sample and units. Rephrase the claim with that definition made explicit. Show what a looser paraphrase would incorrectly imply. Where the instrument or protocol is missing, identify the gap without inventing it.
 
 Teach-back material
 
@@ -49,3 +49,7 @@ Begin with a three-sentence account of the question, contribution and limitation
 > If a graph shows change from baseline, two groups can end at the same level but show different bars. With illustrative scores 40 to 70 and 60 to 70, the gains are 30 and 10. Check whether the caption actually reports gain, final score or an adjusted estimate.
 
 A worked example can explain the method but cannot be attributed to the authors unless reported.
+
+## Why this check matters
+
+Pew’s randomized wording example changed the meaning of the measured response with one adjective. A reader who sees only a chart label can miss a distinction made by the actual instrument. [Pew Research Center’s survey wording experiment](https://www.pewresearch.org/short-reads/2019/01/29/good-jobs-vs-jobs-survey-experiments-can-measure-the-effects-of-question-wording-and-more/)

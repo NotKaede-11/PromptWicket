@@ -27,6 +27,8 @@ Resolve uncertain operations
 
 Build a reconciliation table. For each uncertain item name the authoritative signal, the lowest-cost safe check and what would justify a retry. Check that the inputs, configuration and output version match. If an operation may already have committed, inspect a stable job identifier or destination before replay. Continue independent work while an unsafe branch is blocked.
 
+For each uncertain remote write, find the documented replay window and the operation identity used at the time. Distinguish a stored failure, a rejected request that never began and a response lost after success. If a key may have expired, do not use replay as a status check. Look for a durable receipt or destination record. Keep the branch on hold while completing independent work.
+
 Test the restart boundary
 
 Choose the first unfinished unit. Match its input revision and expected output to a verified artifact. If possible, verify one unit in isolation and inspect the result before continuing a batch. Never infer that a remote action failed just because the log ended. When progress depends on an uncertain external effect, explain which read-only receipt, record or operator decision would unblock it.
@@ -34,8 +36,6 @@ Choose the first unfinished unit. Match its input revision and expected output t
 Decide what to carry forward
 
 Classify prior evidence by what it depends on. A changed input invalidates results derived from it. A new environment may require a new smoke test. A changed filename alone may leave the underlying artifact valid. Save the evidence behind each skip so the next session can verify it cheaply.
-
-Test that the checkpoint belongs to this revision. If records conflict, isolate the uncertain branch and progress on safe independent tasks.
 
 Checkpoint for the next session
 
@@ -49,3 +49,7 @@ Leave a handoff containing scope, verified revision, last confirmed operation, u
 > Reports 1–8 exist, but the source changed after report 6. Compare each report’s source fingerprint. Keep the matching reports and regenerate only stale local outputs when authorized. The earlier upload is unresolved until its destination receipt can be matched. Do not resubmit it.
 
 Never use a missing log line as evidence that an external write failed.
+
+## Why this check matters
+
+Stripe’s API v1 documents retained results and eventual removal of keys. A key that prevented duplication yesterday may not protect a much later retry. Other providers have their own rules. [Stripe’s API idempotency reference](https://docs.stripe.com/api/idempotent_requests)

@@ -35,7 +35,7 @@ Make each finding survive a rebuttal
 
 Before recommending a change, identify the strongest reason the author might already be safe. Check transaction boundaries, validation order, feature flags and underlying library guarantees where relevant. Reduce the issue to the smallest input that distinguishes the old and new behavior. If the risk cannot be reproduced or supported by source, convert it to a bounded question. Keep optional cleanup out of the blocking list.
 
-Try to disprove each issue using existing guards and tests. Cite file and line when available and identify untested areas even with no findings.
+Review the most consequential new test as carefully as the implementation. Describe a plausible broken change that its assertion must reject. Check whether the expected value comes from the same function under review, whether the fixture reaches the changed branch and whether an existing guard defeats your concern. Cite the line and residual gap. If the test is sound, do not manufacture a finding.
 
 Review for the author
 
@@ -49,3 +49,7 @@ Write each finding in the order severity, file and range, trigger, consequence, 
 > A worker can send a notification and then lose its acknowledgement. Before calling this a duplicate-send defect, check whether the provider deduplicates a stable message ID. If the retry creates a fresh ID, propose a fixture that fails after acceptance and verifies exactly one receipt.
 
 A missing check in the changed function may already be enforced by a transaction or caller. Verify that first.
+
+## Why this check matters
+
+Google’s review guidance asks whether tests would fail against broken behavior. An assertion can execute the changed lines yet agree with a defect because it repeats the production calculation. [Google’s engineering review guidance](https://google.github.io/eng-practices/review/reviewer/looking-for.html)

@@ -35,7 +35,7 @@ Test the strongest sentence
 
 For the most impressive claim, ask what a teammate could reasonably dispute. Link it to a specific decision record, revision, screenshot or measurement. Where only a qualitative outcome is available, show the old and new user journey and describe what can be seen directly. Rewrite the opening until the reader can identify my contribution without reading the rest.
 
-Trace each claim to an artifact. Remove confidential details, unsupported numbers and implied ownership. Keep useful qualitative evidence when metrics are absent.
+Choose one approved piece of unfinished work and one final artifact. Explain the constraint or feedback that connects them, the decision I personally owned and the behavior a reader can see changed. If only a final screenshot exists, say which process claims lack support. Keep confidential details out and remove unsupported impact figures from every version, including the spoken one.
 
 What I can stand behind
 
@@ -49,3 +49,7 @@ Target a concise project card, a case study organized around one decision and a 
 > “I built the reporting view that lets staff filter by term and export the visible rows. The team maintained the underlying aggregation. The before-and-after screenshots show the extra filtering step we removed.” Leave time savings unquantified unless someone measured them.
 
 Avoid claiming team-wide ownership or implying a business outcome nobody measured.
+
+## Why this check matters
+
+Portfolio reviewers interviewed by Nielsen Norman Group wanted to see how a design developed. A discarded alternative can demonstrate judgment that a final screenshot alone cannot show. [Nielsen Norman Group’s UX portfolio research](https://www.nngroup.com/articles/ux-design-portfolios/)

@@ -42,7 +42,7 @@ Show the migration of a real instance, the legacy alias period and the point at 
 
 Find two values that match today but must be able to change independently, and two values that differ only through accidental drift. Simulate a change to the base token. Trace affected consumers and show which ones should remain stable. Split aliases when ownership or behavior diverges.
 
-Check error, disabled, busy, focus and high-contrast states. Show where the system needs flexibility and which original styles must remain.
+Before promoting a local pattern, find two real uses and one counterexample. Show which behavior must stay consistent, which states need variation and whether an existing component already solves it. Test busy, disabled, error, focus and high-contrast states. Keep a one-off implementation local when the second use is hypothetical. Identify the evidence that would justify revisiting it.
 
 5. Migration example
 
@@ -56,3 +56,7 @@ Show one real migration as old value, new alias, component state and consuming s
 > Suppose a destructive action and an overdue status both use the same red. Give them distinct semantic aliases over one primitive. Changing the action's hover shade must leave the overdue status unchanged. Include that pair in the regression fixture.
 
 Identical current values are insufficient reason to merge tokens with unrelated future uses.
+
+## Why this check matters
+
+GOV.UK asks for evidence of usefulness across teams or services and evidence that a replacement improves on the existing option. A proposed shared component should have a stronger case than two matching colors. [GOV.UK Design System contribution criteria](https://design-system.service.gov.uk/community/contribution-criteria/)

@@ -35,7 +35,7 @@ Replay one decision
 
 Choose the earliest point at which a different signal could realistically have changed the outcome. Replay the decision using only information available then. Ask who would have seen the signal, what they could have changed and how often the proposed intervention would interrupt normal work. Preserve at least one response that reduced harm. Drop an action if nobody can state what would falsify it.
 
-Check alternative explanations and whether the proposed action would have prevented a concrete recurrence.
+Write down the objective event that should have prompted review, then check whether a person with the information available at the time could have recognized it. For the strongest proposed action, replay the incident with that action in place. Identify the first observable difference and the cost of false alarms. If the event should still be reviewable without crossing a threshold, give people a route to request a review.
 
 Follow-up for the team
 
@@ -49,3 +49,7 @@ Record event, evidence, what was known, consequence and confidence in each expla
 > Two branches passed in isolation and failed on the final merge. For the next two integrations, run one shared contract fixture before merge. Record detection time, false alarms and time spent waiting. If the fixture misses the original mismatch, replace the test before adding another approval step.
 
 A vague action such as “communicate better” gives the team nothing observable to change.
+
+## Why this check matters
+
+Google SRE describes both predefined review triggers and requests from affected stakeholders. This helps a team recognize events worth learning from even when no formal threshold was crossed. [Google SRE on postmortem culture](https://sre.google/sre-book/postmortem-culture/)

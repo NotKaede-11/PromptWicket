@@ -4,6 +4,8 @@
 
 **Quick picks** · [Build five portfolios](prompts/web-design/portfolio-lab.md) · [Fix a stubborn bug](prompts/software-engineering/debug.md) · [Research a decision](prompts/research/deep-research.md) · [Practice an interview](prompts/learning/interview.md)
 
+[Download the latest release](https://github.com/NotKaede-11/PromptWicket/releases/latest) · [Try four real-world cases](CASES.md) · [Browse the catalog](catalog.json)
+
 ## Use a prompt
 
 1. Choose the outcome you need below. Open the category for a description of what each prompt delivers.
@@ -15,6 +17,12 @@ For instance, start [a redesign](prompts/web-design/redesign.md) with this brief
 > Our community garden needs volunteers. On phones the first shift is buried under a long introduction. Keep the existing URLs, photos and signup form. Use these screenshots and the attached HTML. I can only change HTML and CSS. Show me the revised files and how to verify the signup path.
 
 Use redacted material. Leave out credentials, private records and content you cannot share. An assistant with limited tools can draft work or explain how to verify it. A proposed test still needs a result.
+
+## Where the checks come from
+
+Each page ends with **Why this check matters** and a source you can open. The source gives the underlying example or practice. The task instructions and exercises are our own applications of it. You can use the prompt offline without opening the source.
+
+Try the [four review exercises](CASES.md) if you want to see what an apparently good answer can miss. One asks whether two different survey percentages describe a change over time or a change in the question.
 
 ## What makes an answer worth keeping?
 
@@ -47,10 +55,10 @@ You can use these with any assistant or your own skills. [SkillWicket](https://g
 
 ## For agents and maintainers
 
-[Browse the catalog](catalog.json) by ID, category, inputs, mode and deliverable. Each entry also includes a `check` from the prompt so you can see what the answer must demonstrate. [Agent instructions](AGENTS.md) explain how to select one prompt without loading the whole library. If you have a local copy and Python 3.10+, run `python -B choose.py debug` to print just the prompt. Run `python -B choose.py` to list IDs.
+[Browse the catalog](catalog.json) by ID, category, inputs, mode and deliverable. Each entry includes a short `check` from the prompt and a `source` with a label and URL. The CLI prints only the copyable instructions. [Agent instructions](AGENTS.md) explain how to select one prompt without loading the whole library. If you have a local copy and Python 3.10+, run `python -B choose.py debug` to print just the prompt. Run `python -B choose.py` to list IDs.
 
 **Older links** used `prompts/<id>.md`. Look up that ID in the catalog to find its category path. The `resume` ID opens [Resume interrupted work](prompts/product/resume-work.md).
 
 Edit the Markdown first. Keep one version per task, use a fictional example and include a failure the reader could plausibly miss. Update both indexes and the catalog. Run `python -B validate.py` and `python -B -m unittest discover -s tests`.
 
-The prompts have been reviewed as written instructions. Automated checks cover structure, links, selection and common accidental disclosures. We have no cross-model performance benchmark. [License](LICENSE)
+The prompts have been reviewed as written instructions. Offline tests cover structure, local links, source consistency, exact prompt selection and common accidental disclosures. They cannot detect future changes to external pages. We have no cross-model performance benchmark. [License](LICENSE)
