@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Plan a fair comparison.
+Help me design a comparison whose decision rule I would accept before knowing which version wins. Keep proposed choices separate from choices already influenced by observed data.
 
-WHAT I NEED
-Freeze the baseline, unit of comparison, controls, assignment method, metrics and stopping rule before looking at outcomes. Include setup costs and a simple alternative. Define what a meaningful improvement would be.
+My material — [Hypothesis, alternatives, resources and success threshold]
 
-MY MATERIAL
-- Starting information — [Hypothesis, alternatives, resources and success threshold]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Define who qualifies, what receives the intervention, when exposure begins and whose outcome is counted. Name the smallest worthwhile benefit and largest tolerable harm in units the decision owner understands. If either is missing, show how the choice changes over plausible values. State the inputs needed for a sample-size calculation. Planning alone never authorizes a live experiment.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Establish the decision this experiment will change, who is eligible, how assignment happens and where the outcome is measured. Separate design choices we can still set in advance from choices already influenced by observed data. Identify who could be harmed and which review or consent requirements apply.
-
-2. Precommit the decision
+Precommit the decision
 
 Define the hypothesis, minimum worthwhile change, decision date and cost ceiling. Choose the assignment unit and explain interference between units. Define the control experience and ensure both arms receive comparable traffic, measurement windows and support. Separate the primary outcome, secondary measures and guardrails.
 
-3. Define exposure and measurement
+Define exposure and measurement
 
 Specify how eligibility, exposure, repeated participation, dropouts and incomplete follow-up are recorded. State what variance or baseline rate is needed to estimate sample size. Provide a formula or range if inputs are unknown. Set stopping conditions and a treatment for multiple comparisons before reading outcomes.
 
-4. Rehearse interpretation
+Rehearse interpretation
 
 Draft a blank results table containing effect size, uncertainty, counts and guardrail changes. Describe what would justify adoption, another trial or stopping. Walk through a positive result with a failed guardrail and a null result with inadequate precision. Do not manufacture observations.
 
-5. Challenge the result
+Stress the decision before launch
+
+Write a mock results table for four cases. Cover a meaningful gain, a gain paired with unacceptable harm, an inconclusive interval and an apparent win caused by uneven exposure. For each give the action, the reason and the diagnostic to run first. Address early stopping, repeated observations and missing follow-up. If random assignment is unavailable, narrow the causal claim and explain the remaining confounding.
 
 Check confounding, leakage, unequal budgets and sensitivity to outliers. Explain how to interpret inconclusive results.
 
-Walk through a hypothetical subject from eligibility to final analysis. Try a no-effect outcome, an apparent win with a worse guardrail metric and a result too imprecise to act on. Specify the decision in each case before observing outcomes. If assignment or missingness could bias the estimate, explain how to detect it. Label any demonstration data as synthetic.
-
-6. Deliver the result
+Before anyone sees the results
 
 A preregistration-style plan, results table template and a decision rule.
 
@@ -56,6 +46,6 @@ Write the decision rule in observable terms before any analysis. Include eligibi
 
 ## What a useful answer looks like
 
-A higher activation rate paired with unacceptable support load fails the guardrail. Document which trade-off needs a new decision before another trial.
+> For seven-day activation, users who joined yesterday have incomplete follow-up. Define the mature cohort before analysis. If activation improves but support contacts exceed the agreed limit, hold expansion and examine where the extra work comes from.
 
 Do not move the success threshold after learning which group improved.

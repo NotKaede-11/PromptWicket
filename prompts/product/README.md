@@ -2,7 +2,7 @@
 
 # Product decisions and operations
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Choose discovery before committing engineering time and scope when cutting the first release. Use comparison for a purchase, a retrospective to learn from an outcome, and automation for recurring work. Resume helps you continue your own work. A handoff prepares someone else to take over.
 
 - [Test a product idea before building](discovery.md) — A research script, evidence log and build, revise or stop criteria.
 

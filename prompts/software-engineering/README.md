@@ -2,7 +2,7 @@
 
 # Software engineering
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Start with onboarding when you cannot trace an operation. Choose debugging for a known failure, performance for a measured delay, and refactoring when behavior must stay fixed. A migration changes the contract across versions. A release review decides whether the evidence supports shipping.
 
 - [Build the first working feature](vertical-slice.md) — Working changes or complete files with run instructions, test results, data assumptions and a rollback path.
 

@@ -78,10 +78,37 @@ class LibraryTests(unittest.TestCase):
         original = extract(self.root, b)
         copied = extract(self.root, a).replace(a["inputs"], b["inputs"])
         copied = copied.replace(a["deliverable"], b["deliverable"])
+        copied = copied.replace(a["check"], b["check"])
         copied = re.sub(r"^([1-9]\d*)\. .+$", r"\1. Changed heading", copied, flags=re.M)
         text = page.read_text(encoding="utf-8").replace(original, copied)
         page.write_text(text, encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "Duplicate workflow"):
+            validate(self.root)
+
+    def test_missing_decisive_check(self):
+        row = next(r for r in self.rows if r["id"] == "debug")
+        page = self.root / row["path"]
+        text = page.read_text(encoding="utf-8")
+        page.write_text(text.replace(row["check"], "Looks good."), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Missing task check"):
+            validate(self.root)
+
+    def test_moved_pause(self):
+        row = next(r for r in self.rows if r["mode"] == "interactive")
+        page = self.root / row["path"]
+        original = extract(self.root, row)
+        head, rest = original.split("\n\n", 1)
+        replacement = re.sub("wait|pause", "proceed", head, flags=re.I)
+        text = page.read_text(encoding="utf-8").replace(original, replacement + "\n\n" + rest)
+        page.write_text(text, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Missing pause"):
+            validate(self.root)
+
+    def test_broken_numbered_route(self):
+        page = self.first
+        text = page.read_text(encoding="utf-8").replace("\n2. ", "\n4. ", 1)
+        page.write_text(text, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "workflow order"):
             validate(self.root)
 
     def test_interactive_turn(self):

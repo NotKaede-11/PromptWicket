@@ -10,52 +10,42 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Audit a dataset before modeling.
+Determine whether the supplied data can support the intended decision. Build a reviewable path from raw records to eligible examples, preserving the ability to explain why any row changed or disappeared.
 
-WHAT I NEED
-Establish what one row represents. Inspect types, units, duplicates, missingness, impossible combinations and group coverage. Map when each feature becomes available relative to prediction. Propose reversible cleaning rules.
+My material — [Schema, representative sample and intended decision]
 
-MY MATERIAL
-- Starting information — [Schema, representative sample and intended decision]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Define one row, its stable key, the decision time and the time each field became available. Preserve raw data and use redacted identifiers in examples. Start with the schema and a small sample when storage or time is limited. Never extrapolate sample defect rates to the full dataset without a sampling argument. If execution is unavailable, provide checks and expected invariants.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Define what one record means, what the relevant time stamp represents and which decisions this analysis will inform. Preserve raw inputs. Describe units, inclusion rules and what missing or suppressed values mean. If the requested measure cannot be identified from available columns, name the missing evidence. Use clearly labeled synthetic examples for demonstrations only.
-
-2. Profile keys and time
+Profile keys and time
 
 Profile row counts, keys, date ranges, types, missingness and duplicate patterns. Establish the grain of every table. Before joining, state the expected cardinality and inspect unmatched keys on both sides. Trace one entity with multiple events and identify fields recorded after the decision point.
 
-3. Classify and repair
+Classify and repair
 
 Classify anomalies as impossible, suspicious or valid exceptions. Propose an explicit action for each, including when to leave a value untouched. Preserve original values and a reason for each correction. Inspect group coverage, sampling bias, time drift and whether the same entity can cross evaluation splits.
 
-4. Reconcile the transformation
+Follow one record through time
+
+Select one ordinary entity and one with late updates, corrections or multiple events. Reconstruct the values an operator could see at the cutoff. Challenge the result with a record that happened before the cutoff but arrived later. Detect joins that multiply rows. Reconcile retained, rejected, merged and deliberately expanded records at each step, using the right unit for each count.
+
+Reconcile the transformation
 
 Produce a reconciliation from raw to eligible rows with exclusions by reason. Check that a second run yields the same result. Provide assertions for schema, key uniqueness, time boundaries and joins. Separate issues blocking the analysis from improvements that can wait.
 
-5. Challenge the result
-
 Check counts before and after each rule. Look for target leakage, selection bias and train/test overlap. Never overwrite raw data.
 
-Trace one ordinary record and one awkward boundary case by hand. Reconcile totals before and after transformations. Check whether averaging across groups changes the interpretation. Challenge the most consequential assumption by changing it and following the effect through the result. Report rounding choices, uncertainty and what cannot be inferred from a sample. Keep formulas, seeds and transformation order reproducible.
-
-6. Deliver the result
+Data readiness decision
 
 An audit summary, reproducible checks and a list of acceptable and unsupported uses.
 
-Give a before-and-after audit table with counts and percentages, stable checks that can be automated and a reversible cleaning sequence. Identify records that should be quarantined rather than changed automatically.
+Give a before-and-after audit table with counts and percentages, stable checks that can be automated and a reversible cleaning sequence. Identify records that require quarantine and human review.
 ```
 
 ## What a useful answer looks like
 
-Joining one subscriber to three event rows can triple an account total. Compare unique accounts and the sum before and after the join, then aggregate events to the intended grain.
+> A cancellation dated Monday but received Wednesday cannot inform a Tuesday renewal prediction. Keep it in the history for later uses. For the Tuesday snapshot, assert that its cancellation flag is unavailable and that an account with two matching events still contributes one eligible row.
 
 A clean-looking table can still encode information that was unavailable on the forecast date.

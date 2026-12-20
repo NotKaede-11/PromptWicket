@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Write a decision memo.
+Write the memo a decision maker can act on after a single read. Put the choice, the person authorized to make it and the last useful decision date where a hurried reader will see them.
 
-WHAT I NEED
-Lead with the decision required and the consequence of waiting. Compare viable options against the same criteria, including keeping the current approach. Separate reversible steps from costly commitments.
+My material — [Decision, alternatives, evidence, deadline and reader]
 
-MY MATERIAL
-- Starting information — [Decision, alternatives, evidence, deadline and reader]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Use the evidence and constraints I provide. Distinguish confirmed terms, estimates, assumptions and negotiating positions. If the decision hinges on a missing quote, clause or technical result, propose a conditional path and the precise information needed. Keep the memo to one readable page. Move only essential calculations into a short appendix.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Read the source once for intent and once for commitments. Make a short ledger of facts, attribution, deadlines, degree of certainty and terms that must stay intact. Identify the reader, what they already know and what they should understand or do afterward. Use the source language and level of formality unless requested otherwise. Leave sensitive examples out of public drafts.
-
-2. State the decision
+State the decision
 
 Write the decision as a sentence the reader can approve or decline. State who is affected, when a choice is needed and what happens by default. Separate the decision from supporting background. Select criteria before assessing the alternatives, including the cost and risk of delay.
 
-3. Compare the options
+Compare the options
 
 Build a compact comparison. Use the same time horizon, cost units and confidence labels for every option. Include migration effort, dependencies and reversibility. Make a conditional recommendation if a material figure is missing. Show how much one uncertain assumption would need to change to favor another option.
 
-4. Address objections
+Make the approval precise
 
-Put the strongest objection in the reader's own terms and address it directly. Remove any background paragraph that cannot change a decision. Close with the smallest authorized next step, proposed owner role, review date and trigger for reversing course. Do not claim approval or assign a commitment.
+Remove any background paragraph that cannot change the decision. State the authorized next step, proposed owner role, review date and trigger for reversing course. Keep the recommendation distinct from anything that has already been agreed.
 
-5. Challenge the result
+Let the strongest objection change the memo
+
+Read the draft from the position of the person bearing the largest downside. Identify the cost, deadline or risk that would reverse the recommendation. Check that doing nothing is described with its real consequences. If the choice can be staged, identify what a reversible first commitment buys and what it delays. Revise the ask to make the scope of approval unambiguous.
 
 Present the strongest objection to your recommendation. Check that cost, scope and timing assumptions are visible.
 
-Read the revision as the intended recipient. Check the first sentence, the point where evidence appears and the final action. Compare dates, quantities, names, qualifications, ownership and promises with the original. Remove filler that could fit any subject. If an edit changes the meaning or makes an unsupported claim sound certain, undo it. Deliver clean copy separately from editorial notes.
-
-6. Deliver the result
+The decision page
 
 A one-page memo with an explicit ask, rationale, risks and a fallback.
 
@@ -56,6 +46,6 @@ Use a heading that names the decision, a recommendation no longer than two sente
 
 ## What a useful answer looks like
 
-A recommendation to renew for one quarter could be conditional on a verified exit clause. The next step is to obtain that clause before the renewal deadline.
+> Authorize a request for a one-quarter extension while we verify accessibility and migration costs. This authorizes negotiation only. If the vendor declines or the price exceeds the approved ceiling, bring the two-year renewal and migration estimates back for a decision.
 
 Do not turn a proposal to negotiate a term into an assertion that the vendor offers it.

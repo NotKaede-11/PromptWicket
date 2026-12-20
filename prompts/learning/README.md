@@ -2,7 +2,7 @@
 
 # Learning and interviews
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Tutoring, oral defense and interview practice work one question at a time. Reply before asking for feedback. For a schedule or a research proposal, choose the planning prompts and include your real constraints.
 
 - [Teach a difficult concept](teach.md) — A short interactive lesson ending with a transfer problem.
 

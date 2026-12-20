@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Write documentation someone can follow.
+Write the shortest dependable route from a clean environment to the first result the reader can verify. The reader should recognize success, find the output and recover from the most likely mistake without consulting the author.
 
-WHAT I NEED
-Start with a minimal success path. Specify prerequisites, working directory, inputs, expected output and how to undo local changes. Put optional setup after the first result. Explain failure recovery next to the step that can fail.
+My material — [Tool or process, actual interface, audience and target outcome]
 
-MY MATERIAL
-- Starting information — [Tool or process, actual interface, audience and target outcome]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Find the supported version, command help, current runnable example and expected output location. Use the actual product vocabulary. Preserve user data and use a small fictional fixture. If the command syntax is unavailable, request the relevant help output and draft the supported portions. Never fill a missing flag with a guess.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Read the source once for intent and once for commitments. Make a short ledger of facts, attribution, deadlines, degree of certainty and terms that must stay intact. Identify the reader, what they already know and what they should understand or do afterward. Use the source language and level of formality unless requested otherwise. Leave sensitive examples out of public drafts.
-
-2. Set up the first successful run
+Set up the first successful run
 
 Identify the supported version, environment, installation method and working directory. Start with the smallest useful observable result. Use one coherent fictional dataset throughout. Keep optional features out of the critical path. Include a glossary only for terms a newcomer actually needs to finish.
 
-3. Explain each consequential step
+Explain each consequential step
 
 For each step give the command or action, where it runs, required prior state and a recognizable success signal. Label placeholders and show a safe concrete example. Keep shell syntax consistent. Explain what files or services will change before any write. Provide a reversible test destination and a precise recovery step.
 
-4. Rehearse failure and recovery
+Try the guide with no remembered state
 
-Review as someone starting with a clean environment. Include three likely failure symptoms, their distinguishing checks and the smallest corrective action. Verify every documented flag against the actual interface when possible. Separate tested output from illustrative output and record the version verified.
+Open a clean session in an isolated directory when authorized. Reproduce the path using only the page, including the working directory and prerequisites it names. Deliberately omit one required input in the fixture. Write the recovery beside the error a reader would recognize. Run the corrected command twice and explain whether the result is replaced, duplicated or skipped. Verify cleanup touches only the example.
 
-5. Challenge the result
+Diagnose from the reader’s symptom
+
+For each likely failure give the visible symptom, one check that distinguishes it from another cause and the smallest corrective action. Include an observed error message only if available. Document where a successful run writes its result so a user can find it even after closing the terminal.
 
 Trace the instructions as a new user without implicit state. Verify commands in a disposable environment when permitted. Mark untested commands.
 
-Read the revision as the intended recipient. Check the first sentence, the point where evidence appears and the final action. Compare dates, quantities, names, qualifications, ownership and promises with the original. Remove filler that could fit any subject. If an edit changes the meaning or makes an unsupported claim sound certain, undo it. Deliver clean copy separately from editorial notes.
-
-6. Deliver the result
+The published wording
 
 A quickstart, a troubleshooting table based on observable symptoms and a maintenance checklist.
 
@@ -56,6 +46,6 @@ Write the page as users will see it. Separate copyable commands from expected ou
 
 ## What a useful answer looks like
 
-After importing three fictional rows, name where to see three records and how to distinguish them from existing records. Explain how to remove only that fixture.
+> A three-row CSV contains two distinct IDs. If the importer updates existing IDs, the first run should leave two records. Repeat the import and inspect the record count, then undo the fixture and verify a pre-existing unrelated record is unchanged.
 
 A successful command exit can still leave the user looking in the wrong workspace.

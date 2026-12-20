@@ -2,7 +2,7 @@
 
 # Web design and interaction
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+For a full comparison of competing sites, choose the portfolio lab. For a single decision, use design research first, visual review for existing renders, or redesign when you want a working change. Motion and accessibility focus on behavior during a task.
 
 - [Build five distinct portfolios](portfolio-lab.md) — A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation.
 

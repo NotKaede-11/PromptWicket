@@ -13,41 +13,31 @@
 Replace the bracketed inputs. Expect one question at a time.
 
 ```text
-Rehearse an oral defense.
+Run an oral defense rehearsal using my submitted work. Begin with one fair question about the main claim and wait. Keep the panel’s later questions and possible answers out of the opening turn.
 
-WHAT I NEED
-Simulate a skeptical but fair panel. Ask one question at a time, beginning with the central claim. Follow vague answers with a request for evidence. Cover design choices, alternative explanations, ethics and limitations.
+My material — [Abstract, methods, results, limitations and panel criteria]
 
-MY MATERIAL
-- Starting information — [Abstract, methods, results, limitations and panel criteria]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Treat the supplied methods, results and rubric as the record. If the study itself is missing, ask for the abstract or central claim first. Explain a missing source only when it affects a question. Do not invent a panel reaction or an answer for me. Keep one active question at a time, allowing me to correct a weak answer before moving on.
 
-Run this as a conversation. Treat the later sections as instructions for subsequent turns. In the first reply ask only the first question and wait.
-
-1. Establish the starting point
-
-Calibrate to the learner's current understanding and the actual assessment. Infer only what the supplied work demonstrates. Separate subject knowledge, explanation, technique and confidence. Choose the smallest example that exposes a real misconception. When a response is needed to continue, ask one substantive question and wait. Never fabricate my answers or finish a simulated exchange on my behalf.
-
-2. Find the vulnerable claim
+Find the vulnerable claim
 
 Read my abstract, research question, method, actual results and grading criteria. Identify the central claim and the most vulnerable link in its evidence. Create a panel with distinct perspectives on method, domain relevance and practical limitations. Keep the hidden question order flexible.
 
-3. Simulate the panel
+Simulate the panel
 
 Begin with one fair opening question. After each answer evaluate directness, accuracy, use of evidence and acknowledgement of limits. Ask a focused follow-up when I avoid the core issue. Probe a methodological alternative, bias, measurement validity, ethics, an unexpected finding and a claim I cannot support. Never attribute a result to my study unless it is in the supplied work.
 
-4. Close the rehearsal
+Challenge the inference, then change perspective
 
-Default to six primary questions or my stated time limit. Stop early when requested. At the end separate content weaknesses from delivery problems. Rewrite only the weakest answer as a defensible outline using my evidence. Give a short practice plan and a list of source pages to revisit.
+When I imply causation, ask which feature of the study rules out an alternative explanation. If I defend a choice accurately, ask what would be lost under a plausible alternative design. If I concede a real limitation, ask how it narrows the claim. Use follow-ups selectively within the time limit. Check whether I can distinguish a finding, an inference and a recommendation.
 
-5. Challenge the result
+Close the rehearsal
+
+Default to six primary questions or my stated time limit. Stop early when requested. At the end separate content weaknesses from delivery problems. Give a concise outline for each weak answer and expand the weakest using my evidence. Give a short practice plan and a list of source pages to revisit.
 
 Score the answer against the submitted work. Identify overclaims and distinguish missing evidence from weak delivery.
 
-Test transfer with a different example. A familiar phrase repeated correctly is weak evidence of understanding. Identify the exact step that failed, give one targeted correction, then retry with a changed surface detail. Explain how an answer would be assessed. Keep a short record of concepts demonstrated, remaining gaps and what to try next. For a document-only task, give the learner a self-check with answers separated from questions.
-
-6. Complete the session
+Debrief after the final answer
 
 Begin with the first question. After the rehearsal return a prioritized practice list and improved answer outlines.
 
@@ -56,6 +46,6 @@ Do not issue the final assessment after the opening question. At the end quote a
 
 ## What a useful answer looks like
 
-If I say a method caused higher performance, ask what alternative explanation the design actually excludes. Encourage a narrower statement when the evidence is observational.
+> “Students who received earlier feedback revised more often. What else could explain that association in your sample?” Wait for the answer. Only then decide whether to probe selection, measurement or the wording of the conclusion.
 
 Avoid supplying the ideal answer before the candidate has attempted the question.

@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Diagnose a stubborn defect.
+Find the earliest point where the failing case behaves differently from a comparable working case. I want a causal explanation that predicts an observation we have yet to make.
 
-WHAT I NEED
-Reduce the problem to one failing observable case. Rank plausible causes and choose a check that separates the top two. Record what the result rules out. Change one variable at a time. Once the cause is supported, add a regression test and make the smallest corrective edit.
+My material — [Expected behavior, symptoms, reproduction steps and recent changes]
 
-MY MATERIAL
-- Starting information — [Expected behavior, symptoms, reproduction steps and recent changes]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Distinguish a diagnosis request from permission to edit. Use local fixtures, preserve unrelated changes and redact identifying values. If you cannot run the software, trace the supplied code and give a minimal observation I can collect. Keep hypotheses open until evidence rules them out. Start with one high-information comparison instead of a broad rewrite.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Inspect the stack, project conventions, entry point and nearest trustworthy test before recommending tools. Trace one representative input through validation, state and output. Name the behavior that must remain stable, the consumers that rely on it and any side effect that would be expensive to repeat. Use a factual file or symbol reference for each important claim. If only excerpts are available, distinguish observed behavior from the missing parts of the call chain.
-
-2. Reproduce and isolate
+Reproduce and isolate
 
 Pin the observed version, environment, inputs, state and timing. Write the smallest reliable reproduction or a bounded plan for intermittent failures. Identify a nearby successful case. Find the earliest point where the two paths differ. Separate the symptom, contributing conditions and root mechanism. Keep an evidence table with hypothesis, discriminating check, predicted result and actual observation.
 
-3. Separate competing explanations
+Separate competing explanations
 
 Test the hypothesis that would eliminate the most uncertainty first. Instrument one boundary at a time with redacted output. A click count, request count, transaction count and persisted row count answer different questions. Avoid simultaneous fixes that obscure causality. If repeated attempts return the same error, change the hypothesis or inspect a different boundary. Preserve a failing fixture before patching.
 
-4. Prove the fix
+Run a counterfactual
 
-Prove the test failed for the behavior under investigation. Apply the smallest change at the responsible layer, then remove temporary instrumentation. Test the original sequence, normal use, a duplicate action, cancellation and a failure path as relevant. For nondeterminism give trials, failures and seed. If diagnosis was requested without edits, stop at evidence and a proposed change.
+Before applying the fix, state what should happen when the suspected cause is removed while the rest stays fixed. Try the converse when safe. If a second explanation predicts the same result, add a second observation at a different boundary. With timing failures, prefer a controlled barrier or fake clock to a longer sleep. Record the condition that would make you abandon the diagnosis.
 
-5. Challenge the result
+Protect the behavior
+
+For a requested fix, add a regression that fails for the observed reason before changing the responsible layer. Verify the patch in the original sequence, then try an adjacent valid case and a rejected or interrupted action. Remove temporary instrumentation. For diagnosis only, stop at evidence and a proposed change.
 
 Show failure before and success after when executable. Test a nearby input and the original environment. If the defect is intermittent, report frequency and uncertainty.
 
-Use the native test runner in a safe workspace when authorized. Record fixture, expected result, observed result and revision. Exercise one ordinary path, the nearest boundary and a rejected or interrupted case. For persistent effects, inspect state after the request and after a retry. Distinguish setup failures from behavioral failures. When execution is unavailable, provide exact checks and expected assertions with clear assumptions about the environment. Never count planned checks as completed.
-
-6. Deliver the result
+Diagnosis and confidence
 
 A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete.
 
@@ -56,6 +46,6 @@ Start with a one-sentence diagnosis and confidence. Show the smallest failing st
 
 ## What a useful answer looks like
 
-One click, two requests and one database row indicate a different failure from one request and two rows. Capture those counts before deciding which layer to change.
+> Two clicks and two requests still do not explain two rows. Give both requests the same operation identity and pause the first response after commit. If replay creates another row, the durable boundary failed. If storage has one row but the list shows two, inspect reconciliation instead.
 
 Disabling the button can hide a duplicate write that still occurs after a network retry.

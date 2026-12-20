@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Reproduce a published result.
+Attempt a bounded reproduction of one published result. Keep a record that lets someone else resume at the first point where our run and the published procedure diverge.
 
-WHAT I NEED
-Extract exact claim, preprocessing, version, seed, metric and evaluation protocol. Identify missing choices. Start with a cheap sanity check and define a stopping point before expensive work.
+My material — [Paper, available code, data access and compute budget]
 
-MY MATERIAL
-- Starting information — [Paper, available code, data access and compute budget]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Set the claim, metric, comparator, tolerance, cost ceiling and hard stop before launching work. Inspect supplied scripts and environment requirements first. Use only approved compute and data. Preserve the reference implementation and write results separately. When execution is unavailable, produce the smallest runnable recipe and list what remains unmeasured.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Write the question as a claim someone could disagree with. Define scope, dates, unit of analysis, population and exclusions. Keep an evidence ledger with source, stable identifier, publication or revision date, exact location, supported statement and limitation. Identify which sources share an underlying study or dataset. Do not turn several retellings into independent confirmation.
-
-2. Pin the claim
+Pin the claim
 
 Pin the exact claim, table row, artifact version, data split, preprocessing, hardware, metric and tolerance. Distinguish reproduction using original artifacts from an independent reimplementation. Inventory access rights and missing inputs. If a dependency or dataset is unavailable, define a smaller sanity check with an explicitly different claim.
 
-3. Start with a sanity check
+Start with a sanity check
 
 Trace one sample through preprocessing. Match intermediate dimensions, counts, labels and score interpretation. Run the original baseline first when permitted. Use a tiny controlled trial to estimate runtime before committing compute. Keep version, seed, configuration, command and output identity together. Do not start a paid or remote job without explicit authorization.
 
-4. Account for discrepancies
+Spend the budget in stages
+
+Reserve time for a baseline, candidate and one repeat. Check data counts, preprocessing and a single expected output before timing anything. Record code revision, seed, hardware, precision, warmup, synchronization and what the clock includes. If the smoke test diverges, investigate the earliest discrepancy before scaling. Resume from verified artifacts and save incomplete measurements separately.
+
+Account for discrepancies
 
 Compare like for like. Report observed differences, uncertainty and any deliberate departures from the paper. Rank plausible causes of disagreement and change one factor at a time. Distinguish inability to reproduce, resource limits and contradictory evidence. Give another reader the shortest path to repeat the verified portion.
 
-5. Challenge the result
-
 Match intermediate counts, tolerances and baseline output. Record deviations and distinguish failed replication from insufficient access.
 
-Examine a plausible competing explanation. Reopen the passage or table behind each decisive number when possible. Check units, denominators, inclusion rules and the distinction between association and causation. Use stable direct links for sources actually read. Mark abstract-only access and unavailable supplements. If the evidence is missing, restrict conclusions to the supplied material and offer a reproducible acquisition plan without inventing references.
-
-6. Deliver the result
+Reproduction record
 
 A runnable plan or scripts, environment manifest and a discrepancy log.
 
@@ -56,6 +46,6 @@ Give a version manifest, minimal launch recipe and discrepancy table with expect
 
 ## What a useful answer looks like
 
-Matching input shapes but differing token counts suggests checking preprocessing before rerunning the full training pipeline. Record the first point of divergence.
+> A smaller accelerator can test whether the speed ordering survives under a matched local workload. Measure both implementations there, with identical batch size and precision. Label that a local comparison. The paper’s absolute throughput remains unverified.
 
 A smaller model run can test the pipeline but cannot establish reproduction of the published score.

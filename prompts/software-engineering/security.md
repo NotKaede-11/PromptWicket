@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Review application trust boundaries.
+Review the supplied application’s defenses against its intended access policy. Show which boundaries are enforced and how to verify the protections after a change.
 
-WHAT I NEED
-Map where identity, ownership and prices become authoritative. Review tenant isolation, server validation, secrets, session handling, uploads and logging. For relevant payments verify signatures and replay controls. For AI features separate model suggestions from tool authorization.
+My material — [Authorized code, architecture, roles and sensitive data]
 
-MY MATERIAL
-- Starting information — [Authorized code, architecture, roles and sensitive data]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Stay within the authorized code and isolated fixtures. Keep the review read-only. Never contact a live target, use real credentials or include secrets in findings. Start with the intended role and ownership rules. If policy or source is incomplete, separate a missing piece of evidence from an absent safeguard. Prioritize data and actions with the greatest user impact.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Inspect the stack, project conventions, entry point and nearest trustworthy test before recommending tools. Trace one representative input through validation, state and output. Name the behavior that must remain stable, the consumers that rely on it and any side effect that would be expensive to repeat. Use a factual file or symbol reference for each important claim. If only excerpts are available, distinguish observed behavior from the missing parts of the call chain.
-
-2. Map trusted authorities
+Map trusted authorities
 
 Establish the authorized scope, assets, roles, ownership rules and trusted systems. Diagram where input enters, which service decides access, what state changes and what data leaves. Examine server enforcement independently from UI restrictions. Trace secrets through bundles, configuration, errors and logs. Do not reproduce credentials or test live accounts.
 
-3. Use synthetic authorization fixtures
+Use synthetic authorization fixtures
 
 For each material boundary define paired allowed and denied fixtures. Use two synthetic tenants and a restricted role. Validate that rejected requests leave state unchanged. For payments, check server-derived totals, signed provider confirmation and duplicate events. For files, check actual content and ownership. For AI integrations, use mock tools and demonstrate that document text cannot authorize a side effect.
 
-4. Verify mitigations
+Test a change in authority
+
+Use a local fixture with an owner, an authorized collaborator and an unrelated tenant. Revoke the collaborator’s grant. Check the expected behavior of cached views, attachments, queued tasks and fresh requests against the documented revocation window. Confirm rejected operations leave no new state. Verify the owner still has the legitimate workflow. If execution is unavailable, provide assertions and leave those outcomes unverified.
+
+Verify mitigations
 
 Classify each result as confirmed defect, defense improvement or unknown. Tie risk to a reachable effect, include the strongest existing mitigation and give a minimal corrective change with a regression assertion. State what remains outside the review. Never run destructive probes, send data externally or imply certification.
 
-5. Challenge the result
-
 Use only local synthetic fixtures and mock external services. Confirm allowed and denied outcomes, including stored state. Redact sensitive values and avoid live probing.
 
-Keep the review read-only. Use only isolated, approved test environments and synthetic records. Pair each denied scenario with a legitimate action that should still work. Verify status, persisted state and redacted audit output where observable. Distinguish a missing control from a control that may exist outside the supplied code. When execution is unavailable, give expected assertions and leave the result pending.
-
-6. Deliver the result
+Private findings
 
 A prioritized defensive report with evidence, mitigations and a regression test for each material issue.
 
@@ -56,6 +46,6 @@ Provide a private remediation table with asset, enforcing layer, required role, 
 
 ## What a useful answer looks like
 
-A synthetic tenant can download its own invoice. Another tenant receives the expected denial and no file data. The audit log identifies the event without sensitive payloads.
+> An invoice list and its download service have separate enforcement points. After simulated revocation, check visibility and attachment access independently. Also verify the owner can still download and that the denied request did not create a new export job.
 
 Hiding a download link in the interface is insufficient evidence of access control.

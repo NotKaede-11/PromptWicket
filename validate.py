@@ -29,7 +29,7 @@ def read(root, path):
 def catalog(root=ROOT):
     rows = json.loads(read(root, "catalog.json"))
     require(isinstance(rows, list) and rows, "Empty catalog")
-    fields = {"id", "title", "category", "path", "inputs", "mode", "deliverable"}
+    fields = {"id", "title", "category", "path", "inputs", "mode", "deliverable", "check"}
     for row in rows:
         require(isinstance(row, dict) and all(isinstance(row.get(k), str)
                 and row[k].strip() for k in fields), "Incomplete catalog entry")
@@ -58,18 +58,17 @@ def check_prompt(row, text, body):
             and "**Example brief**\n\n> " in before and "## Copy this prompt" in before
             and "## What a useful answer looks like\n\n" in after, f"Incomplete page {path}")
     stages = re.findall(r"^([1-9]\d*)\. [^\n]+\n\n", body, re.M)
-    require(len(stages) >= 5 and list(map(int, stages)) == list(range(1, len(stages) + 1)),
+    require(list(map(int, stages)) == list(range(1, len(stages) + 1)),
             f"Check workflow order in {path}")
+    require(row["check"] in body, f"Missing task check in {path}")
     if row["mode"] == "multi-stage":
-        require(all(x in body.lower() for x in ("[source]", "checkpoint", "baseline", "pass two")),
+        require(bool(stages) and all(x in body.lower() for x in ("[source]", "checkpoint", "baseline", "pass two")),
                 f"Check portfolio evidence in {path}")
     else:
         require(f"[{row['inputs']}]" in body and row["deliverable"] in body,
                 f"Input or deliverable mismatch in {path}")
-        require(re.search(r"\b(?:test|verify|compare|check|retest|challenge)\b", body, re.I),
-                f"Missing review in {path}")
     if row["mode"] == "interactive":
-        require(re.search(r"\b(wait|pause)\b", body.split("\n1. ", 1)[0], re.I), f"Missing pause in {path}")
+        require(re.search(r"\b(wait|pause)\b", body.split("\n\n", 1)[0], re.I), f"Missing pause in {path}")
 
 
 def check_links(root, path, text):

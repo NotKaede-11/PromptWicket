@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Choose between competing products.
+Help me choose between competing products using a trial that could change the recommendation. Start from the task that would make a bad purchase obvious after the first week.
 
-WHAT I NEED
-Define hard requirements before ranking. Compare total ownership cost, portability, reliability and integration effort on one realistic task. Check current primary sources if available. Mark missing evidence explicitly.
+My material — [Candidates, budget, use case and deal breakers]
 
-MY MATERIAL
-- Starting information — [Candidates, budget, use case and deal breakers]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Use the same user count, currency, location, billing horizon and workload for every option. Check current vendor documentation and dated prices when available. Mark missing data as unknown. Without browsing, use the supplied material and list the exact terms to verify. Do not create accounts, start trials, contact sales or authorize payment.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Identify the decision owner, affected people, current workaround, time horizon and cost of doing nothing. Convert vague goals into one observable outcome and a condition that would make the work unnecessary. Distinguish stated preferences, observed behavior and assumptions. Map any handoff where information or responsibility can disappear.
-
-2. Define the same trial
+Define the same trial
 
 Define a realistic trial using the same sample project in every option. Separate deal breakers from preferences. Set weights before reviewing brands, and explain which stakeholders benefit from each criterion. Include the current process as a baseline. Exclude an option only with evidence that it fails a requirement.
 
-3. Verify costs and capability
+Verify costs and capability
 
 Verify current features and pricing against dated primary sources where available. Record plan tier, currency, region, user count, usage assumptions, setup, support, migration and exit costs. Treat an undocumented feature as unknown. Show the calculation for one candidate in detail. Do not convert marketing language into measured performance.
 
-4. Check the decision boundary
+Check the decision boundary
 
 Vary user count, the least certain cost and the highest subjective weight. Identify the point at which another option wins. Provide a concrete export or recovery test that could change the recommendation. Return a conditional answer if a critical unknown remains.
 
-5. Challenge the result
+Price the exit
+
+Create a small reversible trial with fictional data, including a difficult record, a permission rule and one offline or interrupted action. Export the result and describe how to check it in a neutral format. Identify lost fields, attachments, history and rework. Separate one-time migration costs from recurring charges. A hard requirement that fails rules out the option regardless of its weighted score.
 
 Change the two most uncertain weights and see if the winner changes. Include the cost of staying put.
 
-Repeat the comparison under a tighter budget, a delayed rollout and the loss of one key assumption. State the smallest plausible change that reverses the recommendation. Check total cost over the same period and identify any exit cost that would make a trial hard to reverse. Never contact suppliers, buy products or activate services.
-
-6. Deliver the result
+Buying recommendation
 
 A comparison table, conditional recommendation and short trial that could reverse it.
 
@@ -56,6 +46,6 @@ Show deal breakers before numerical rankings. Provide comparable costs over the 
 
 ## What a useful answer looks like
 
-If a low-cost plan lacks the necessary export, confirm whether the next tier includes it and recalculate at that tier. Record unknown export limits explicitly.
+> Trial task — edit one issue offline while a teammate changes its owner, reconnect, then export it. Check that the edit and owner both survive. If exports with attachments require a higher plan, use that plan for the two-year estimate and account for the transition out.
 
 An unreachable low advertised price should never drive a recommendation.

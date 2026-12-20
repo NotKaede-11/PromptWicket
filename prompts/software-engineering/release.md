@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Prepare a release decision.
+Make a release recommendation for the exact artifact under review. A successful build is one piece of evidence. The question is whether the target environment, migration and recovery path are ready together.
 
-WHAT I NEED
-Inventory the exact artifact, configuration changes, migrations and dependencies. Match risks to checks and identify missing owners. Inspect privacy boundaries, preview indexing and post-release monitoring. Rehearse recovery on disposable data if possible.
+My material — [Candidate revision, target, test evidence and rollback capabilities]
 
-MY MATERIAL
-- Starting information — [Candidate revision, target, test evidence and rollback capabilities]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+This is a decision only. Do not deploy, change production, publish or contact anyone. Separate evidence from the candidate build, earlier revisions and local development. Use the documented release criteria. If none exist, propose a provisional minimum and flag the decisions that need an owner. Leave unobserved health checks pending.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Identify the exact revision, build artifact, target environment and decision deadline. List the agreed release conditions, change window, rollback owner by role and recent changes since the last known good deployment. Treat stale test evidence, configuration differences and unreviewed changes after the build as explicit unknowns. This is a readiness assessment. Do not deploy or change live configuration.
-
-2. Identify the candidate
+Identify the candidate
 
 Identify the exact candidate build and target. Compare it with the last known good artifact. Inventory dependency, configuration, migration, permission, analytics and public-content changes. Confirm that the artifact tested is the one under consideration. Separate blockers from acceptable residual risks using criteria agreed before seeing results.
 
-3. Rehearse the change
+Rehearse the change
 
 Write an ordered rehearsal covering startup, one critical journey, rollback, stale clients and a failed dependency. For each gate specify required evidence, owner role and what to do when the signal is missing. Check logs and monitoring for sensitive data and verify that preview content will remain private.
 
-4. Decide whether to proceed
+Walk backward from the first failure
 
-Simulate a failed rollout after the first irreversible step. Explain whether old binaries can read new data and when a forward fix is safer. Include a monitoring window, measurable stop signal and customer impact. End with a decision and unmet conditions. Do not publish, tag, merge or deploy.
+Imagine a single signal deteriorates immediately after rollout. Name its source, observation window, threshold and decision owner by role. Trace the last point where the previous application can safely read the data. Include sessions, background workers and delayed events. If rollback would lose writes, specify containment and forward repair. Require evidence for a rehearsal on disposable data before describing recovery as proven.
 
-5. Challenge the result
+Decide whether the evidence is current
+
+Match each passing check to its revision, artifact digest or equivalent and environment. Flag configuration changes made after the last test. Distinguish a missing observation from a measured failure and explain which can be resolved inside the release window.
 
 Check the built output against source expectations. Treat missing evidence as unknown. Separate release approval from release execution.
 
-Rehearse a rollback on paper for the highest-risk change. Identify the first signal, decision threshold, observation period, who can act and which state may be irreversible. Check whether the recovery procedure works with the new data format. Keep each finding tied to this artifact and distinguish checks actually observed from checks awaiting the release team.
-
-6. Deliver the result
+Decision for the release owner
 
 A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals.
 
@@ -56,6 +46,6 @@ Name the exact candidate in the first line. Separate hard stops, accepted trade-
 
 ## What a useful answer looks like
 
-A hold decision can be justified by a passing build with no verified way to restore the last readable database shape. State the precise rehearsal that would lift the hold.
+> Hold the release if the previous login service cannot read sessions issued after the schema change. To clear the hold, demonstrate both versions against a synthetic session written by the candidate, then test recovery after reverting the application alone.
 
 Passing unit tests cannot settle the compatibility of a deployed migration.

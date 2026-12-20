@@ -2,7 +2,7 @@
 
 # Research and evidence
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Use deep research for a decision, a literature map to compare studies, and the paper guide to understand one argument. When two numbers disagree, reconcile the definitions first. Choose reproduction when you can inspect the method and compare the reported result.
 
 - [Investigate a consequential question](deep-research.md) — An answer first, a claim-to-source table, uncertainty and the evidence most likely to reverse the decision.
 

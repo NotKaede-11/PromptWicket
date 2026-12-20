@@ -1,6 +1,6 @@
 # PromptWicket
 
-50 standalone prompts for building, investigating, writing and learning. Each page gives you a sample brief, one copyable prompt and an example of how to recognize a useful result.
+50 standalone AI prompts for software development, web design, research, data analysis, writing, learning, product decisions, creative work and AI evaluation. Pick a task, paste one block into your preferred assistant and replace the bracketed brief. No installation required.
 
 **Quick picks** · [Build five portfolios](prompts/web-design/portfolio-lab.md) · [Fix a stubborn bug](prompts/software-engineering/debug.md) · [Research a decision](prompts/research/deep-research.md) · [Practice an interview](prompts/learning/interview.md)
 
@@ -15,6 +15,13 @@ For instance, start [a redesign](prompts/web-design/redesign.md) with this brief
 > Our community garden needs volunteers. On phones the first shift is buried under a long introduction. Keep the existing URLs, photos and signup form. Use these screenshots and the attached HTML. I can only change HTML and CSS. Show me the revised files and how to verify the signup path.
 
 Use redacted material. Leave out credentials, private records and content you cannot share. An assistant with limited tools can draft work or explain how to verify it. A proposed test still needs a result.
+
+## What makes an answer worth keeping?
+
+- [Debugging](prompts/software-engineering/debug.md) asks what observation would rule out the leading explanation before applying a fix.
+- [Conflicting sources](prompts/research/conflict.md) tests whether two different adoption rates can both be true by reconstructing the populations each one counted.
+- [Budget spreadsheet](prompts/data/spreadsheet.md) checks that moving a commitment to paid expenses leaves the available balance unchanged.
+- [Oral defense](prompts/learning/defense.md) asks a question and waits. The follow-up depends on what you actually said.
 
 ## Browse by outcome
 
@@ -32,7 +39,7 @@ Use redacted material. Leave out credentials, private records and content you ca
 
 ## Choose the right pace
 
-- **Task** prompts aim for a usable result with checks suited to the available evidence. Give a time limit or ask for a particular format in the optional fields.
+- **Task** prompts aim for a usable result with checks suited to the available evidence. Include any time limit or required format in the brief.
 - **Interactive** prompts for tutoring, defense and interview practice wait for your answer. Reply naturally to continue.
 - **Multi-stage** work can span sessions. The portfolio lab starts with five runnable designs. Each gets two rounds of revision, a content audit and a side-by-side comparison with the existing site. Save the checkpoint before switching sessions.
 
@@ -40,7 +47,7 @@ You can use these with any assistant or your own skills. [SkillWicket](https://g
 
 ## For agents and maintainers
 
-[Browse the catalog](catalog.json) by id, category, inputs, mode and deliverable. [Agent instructions](AGENTS.md) explain how to select one prompt without loading the whole library. If you have a local copy and Python 3.10+, run `python -B choose.py debug` to print just the prompt. Run `python -B choose.py` to list IDs.
+[Browse the catalog](catalog.json) by ID, category, inputs, mode and deliverable. Each entry also includes a `check` from the prompt so you can see what the answer must demonstrate. [Agent instructions](AGENTS.md) explain how to select one prompt without loading the whole library. If you have a local copy and Python 3.10+, run `python -B choose.py debug` to print just the prompt. Run `python -B choose.py` to list IDs.
 
 **Older links** used `prompts/<id>.md`. Look up that ID in the catalog to find its category path. The `resume` ID opens [Resume interrupted work](prompts/product/resume-work.md).
 

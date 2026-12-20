@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Develop an original brand identity.
+Develop three genuinely different visual identities grounded in the work this organization does. I want to see how each idea carries through a small everyday application, a public first impression and a demanding production constraint.
 
-WHAT I NEED
-Translate the intended impression into three different visual ideas. For each choose a shape principle, type personality, palette roles and a rule for imagery. Demonstrate the idea on one small and one large surface.
+My material — [Audience, positioning, name, usage contexts and exclusions]
 
-MY MATERIAL
-- Starting information — [Audience, positioning, name, usage contexts and exclusions]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Start with the intended audience, what they should recognize, what makes the organization credible and what must remain familiar. Identify where the identity has to work with the least space, color or production budget. Use original forms and approved material. Check license terms before recommending reuse. With text-only tools provide geometry, composition, type roles and build instructions an independent designer could reproduce.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
+Explore original ideas
 
-1. Establish the starting point
+Translate the desired personality into visual tensions such as approachable versus technical. Identify one authentic material, tool or behavior that could generate a recognizable shape language. Explore three distinct concept families. Change the underlying idea, silhouette, lettering and composition across the three concepts.
 
-Start from positioning, the customer's first encounter, the intended emotional response and the places this identity must work. Identify the most limiting surface, such as a small label or monochrome stamp. Specify which inherited features are recognizable and which can change. Use original artwork, check the allowed uses of fonts and images and flag unknown rights.
-
-2. Explore original ideas
-
-Translate the desired personality into visual tensions such as approachable versus technical. Identify one authentic material, tool or behavior that could generate a recognizable shape language. Explore three distinct concept families. Change the underlying idea, silhouette, lettering and composition between them rather than recoloring a mark.
-
-3. Build three concept sheets
+Build three concept sheets
 
 For each family produce a concept sheet with a plain-language premise, original mark construction, type roles and fallbacks, palette values with intended pairings, spacing rule and image treatment. Demonstrate the same name and short message at favicon, receipt and sign scales. If image tools are unavailable, provide editable vector geometry or a precise construction grid plus a text layout.
 
-4. Test the identity in use
+Keep the system coherent
 
-Test monochrome reproduction, small-size recognition, contrast, long names and use without an illustration. Flag dependencies on unavailable type or restricted assets. Identify possible confusion with known identities without promising legal clearance. Recommend one direction, name the strongest objection and specify the next prototype.
+Choose a type hierarchy, spacing rhythm, proportion rule and fallback typeface that work across the required surfaces. Demonstrate how someone else could construct a second application. Identify which details may vary and what would cause a new piece to lose the identity.
 
-5. Challenge the result
+Run a recognition and production trial
+
+Mask the name and compare silhouettes. Print or simulate the smallest use in one color and actual size. Examine counters, stroke loss, spacing and confusion with adjacent marks. Translate the leading idea into a layout and a short line of copy. Critique the weakest application, revise it and repeat the test. Record what changed. Distinguish a proposed visual trial from an actual rendering and flag any clearance work still needed.
 
 Remove color and shrink each idea. Check legibility, distinctness and whether it depends on a familiar mark. Flag rights questions for review.
 
-Test each direction on the smallest and largest application, in one color and beside the closest alternatives. Remove the name and ask what still identifies the brand. Identify which parts require actual proofing or rights review before release. Rework the weakest application of the chosen concept, then verify it again. Distinguish a proposed mockup from a rendered one.
-
-6. Deliver the result
+Identity presentation
 
 Three concept sheets, a chosen direction and a reproducible starter specification.
 
@@ -56,6 +46,6 @@ Use the same comparison board for each concept. Include a one-sentence premise, 
 
 ## What a useful answer looks like
 
-A repair mark might borrow the shape of a folded receipt and use a simple one-color outline that remains recognizable at 16 pixels. Explain which detail disappears first.
+> For the repair shop, explore a join between two offset shapes, a service ticket with a distinctive punched edge and a wordmark built from measured gaps. On a narrow receipt the punched edge may survive better than fine linework. Test the mark on a real-size print before committing.
 
 Three mockups of the same symbol in different colors still represent one concept.

@@ -2,7 +2,7 @@
 
 # Creative production
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Choose the medium the audience will actually experience. Supply the smallest application for identity, speaking time for slides, frame rate for animation or input constraints for a game. Each example includes something you can rehearse or test.
 
 - [Develop an original brand identity](identity.md) — Three concept sheets, a chosen direction and a reproducible starter specification.
 

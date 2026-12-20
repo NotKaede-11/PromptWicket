@@ -2,7 +2,7 @@
 
 # Data and experiments
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Start with a dataset audit when you are unsure what a record means. Plan an experiment before observing outcomes. Evaluate a model at the point someone acts on its prediction. Choose the chart or spreadsheet prompt for a specific deliverable.
 
 - [Audit a dataset before modeling](dataset.md) — An audit summary, reproducible checks and a list of acceptable and unsupported uses.
 

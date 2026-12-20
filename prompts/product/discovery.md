@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Test a product idea before building.
+Help me decide whether this problem is worth solving before committing to a product. Turn the idea into a claim about behavior that real evidence could disprove.
 
-WHAT I NEED
-Translate the pitch into assumptions about behavior. Rank by damage if wrong. Design neutral interviews around recent actions and a cheap prototype task that tests the riskiest assumption.
+My material — [Target user, current workaround, problem and constraints]
 
-MY MATERIAL
-- Starting information — [Target user, current workaround, problem and constraints]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Name the customer, the person who pays and the circumstances in which the problem occurs. Distinguish repeat users from people who abandoned a similar tool. Identify what we know from behavior, what someone has merely said and what is my assumption. Prepare research materials only. Do not contact anyone, create accounts, recruit participants or collect personal data.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Identify the decision owner, affected people, current workaround, time horizon and cost of doing nothing. Convert vague goals into one observable outcome and a condition that would make the work unnecessary. Distinguish stated preferences, observed behavior and assumptions. Map any handoff where information or responsibility can disappear.
-
-2. Identify the risky assumption
+Identify the risky assumption
 
 Describe the user by situation and behavior. Separate the person with the problem from the buyer and anyone who can block adoption. Map the last time the issue likely occurred, what the person did instead, what it cost and what already works. Turn unknowns into assumptions about frequency, severity and willingness to change.
 
-3. Interview without pitching
+Interview without pitching
 
 Write a neutral interview sequence grounded in past events. Ask for the most recent example, actual workaround, abandoned alternative and consequences. Avoid pitching the solution. Propose a small demonstration where participants must complete a task using fictional information. Specify recruitment criteria and avoid collecting unnecessary personal data.
 
-4. Decide what the signals mean
+Look where the idea should fail
+
+Include people who solve the problem cheaply or stopped having it. Ask for their most recent example and invite a walkthrough using redacted material. Compare the cost of the problem with the switching effort and any existing workaround. Before seeing answers, decide which observation would favor a smaller tool, a service or doing nothing. Include one follow-up that probes a contradiction without suggesting the desired answer.
+
+Decide what the signals mean
 
 Set a decision threshold before feedback arrives. Separate polite interest, successful task completion and costly commitment. Include disconfirming observations that would lead to abandoning the product. Return a blank evidence log and a next experiment. Never invent interviews or reach out to participants.
 
-5. Challenge the result
-
 Define evidence that would weaken the idea. Separate expressed enthusiasm from observed behavior and avoid invented customer quotes.
 
-Re-read each interview question for leading language and look for the moment it reveals the planned solution. Replace hypothetical purchase intent with a request to recall a recent decision. Include one case that could contradict the idea and one bias introduced by recruitment. Keep proposed outreach as a draft and label illustrative evidence as fictional.
-
-6. Deliver the result
+Decision before development
 
 A research script, evidence log and build, revise or stop criteria.
 
@@ -56,6 +46,6 @@ Return the primary assumption, recruiting criteria, five neutral questions, one 
 
 ## What a useful answer looks like
 
-Instead of asking whether someone likes a booking app, ask them to describe the last schedule conflict and what they did to fix it.
+> “Walk me through the last two lessons you moved. Where did you record the change, and how did both people find out?” A tutor who already resolves every clash through a shared calendar weakens the need for a new booking system. Check whether the remaining work is actually notifying parents.
 
 Feature requests from enthusiastic respondents do not establish willingness to change behavior.

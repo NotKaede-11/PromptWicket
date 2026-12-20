@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Build a presentation around a decision.
+Build a presentation around a decision the audience must make. I want an argument that still works if the projector is imperfect and the meeting is cut short.
 
-WHAT I NEED
-Find the single sentence the audience should remember. Build an arc from problem to evidence to choice. Use claim-based headings, one visual argument per slide and speaking notes that add context.
+My material — [Source material, audience, decision and speaking time]
 
-MY MATERIAL
-- Starting information — [Source material, audience, decision and speaking time]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Identify the decision maker, the specific commitment requested, the likely objection and the available speaking time. Inventory evidence and usage rights. Separate measured facts from proposed targets and label illustrative figures. If my material cannot support the ask, narrow the recommendation or request the missing evidence. Use an editable format if available. Never invent screenshots, quotes or audience reactions.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Start from the audience, desired reaction, delivery surface and available rights. Name a constraint that can become a creative feature. Show two competing choices for the central moment, choose one against the brief and explain the loss. Preserve approved source material. Create original work and credit meaningful influences. Avoid importing the identity of another brand or artist.
-
-2. Set the argument and timing
+Set the argument and timing
 
 Write the decision sentence the audience should remember. Establish what they already know, what they doubt and what they need to authorize. Create a story spine from the cost of the current situation through evidence, alternatives, recommendation and next step. Assign a realistic speaking budget to each section.
 
-3. Construct each slide
+Construct each slide
 
 For each slide give a claim-based headline, minimal on-slide language, visual layout, evidence source, speaker note and transition. Use one explanatory graphic where it makes a comparison clearer. Show uncertainty and denominators. Place supporting details in an appendix and reference them from likely questions. Include an opening hook based on real evidence.
 
-4. Rehearse the decision
+Rehearse the decision
 
 Rehearse the argument with a skeptical reader. Remove slides that repeat a point. Check reading distance, chart labels, color contrast, overflow and timing. If you can produce a file, inspect the actual render and preserve editable objects. Otherwise give a build-ready script with exact asset specifications and timing totals.
 
-5. Challenge the result
+Rehearse two cuts
+
+Make the full talk fit the clock including pauses and a clear close. Then simulate losing a third of the slot. Identify which slides to skip, which claim needs its source on screen and which objection must still be answered. Inspect rendered pages for clipped labels, weak contrast, misleading chart scales and text competing with speech. Revise the weakest slide and time the transition again. Without rendering, give exact checks for the presenter.
 
 Verify numbers and source captions. Estimate speaking time and cut slides if the talk runs long. Check contrast and readability from the back of a room.
 
-Judge the artifact in the intended medium. Check legibility at the smallest intended size, timing under realistic use, and what remains clear with sound or decorative motion removed. Compare a simplified version to the original idea. Make one structural revision and one detail revision where warranted. If rendering or playback is unavailable, provide the exact rehearsal and mark any unobserved behavior.
-
-6. Deliver the result
+Presentation package
 
 An editable deck when supported, otherwise a complete slide script with layouts, visuals, notes and source mapping.
 
@@ -56,6 +46,6 @@ Provide a line for each slide covering intended takeaway, visible text, graphic 
 
 ## What a useful answer looks like
 
-For an eight-minute slot, reserve the final minute for the decision and next action. Move detailed sensitivity assumptions into a labeled appendix.
+> For eight minutes, use 0:00–0:45 for the ask, 0:45–2:15 for evidence, 2:15–4:15 for the pilot, 4:15–6:00 for costs, 6:00–7:00 for objections and 7:00–8:00 for the vote. In the short cut, move the survey breakdown to backup and preserve the funding limit.
 
 A captivating introduction that consumes the evidence and decision time fails the brief.

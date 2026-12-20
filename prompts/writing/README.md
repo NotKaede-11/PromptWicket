@@ -2,7 +2,7 @@
 
 # Writing and documentation
 
-Choose by the result you need. Each page has an example brief, a standalone prompt and one concrete quality check.
+Choose the voice editor for a draft you want to keep recognizable. The memo starts with a decision. Documentation walks a new reader through a task. A case study needs evidence of your own contribution.
 
 - [Edit without losing my voice](voice.md) — A clean revision first, then up to three high-impact edits and any decisions only I can make.
 

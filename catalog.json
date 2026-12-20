@@ -6,7 +6,8 @@
     "path": "prompts/web-design/portfolio-lab.md",
     "inputs": "My approved biography, work samples, design constraints and preferred tools",
     "mode": "multi-stage",
-    "deliverable": "A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation. With chat only, provide independently usable page source in stages and mark browser checks pending."
+    "deliverable": "A local comparison of the baseline and at least five runnable designs, with content audits, two revision passes per design, viewport controls and an evidence-backed recommendation. With chat only, provide independently usable page source in stages and mark browser checks pending.",
+    "check": "A broken essential task is a blocker whatever the score."
   },
   {
     "id": "design-research",
@@ -15,7 +16,8 @@
     "path": "prompts/web-design/design-research.md",
     "inputs": "Audience, product, existing screenshots, references and desired impression",
     "mode": "task",
-    "deliverable": "A sourced visual brief with annotated decisions, a rough layout in words and a first prototype experiment."
+    "deliverable": "A sourced visual brief with annotated decisions, a rough layout in words and a first prototype experiment.",
+    "check": "Name the exact page and interaction behind each observation. Distinguish supplied screenshots from live visits. Drop anything justified only by popularity."
   },
   {
     "id": "redesign",
@@ -24,7 +26,8 @@
     "path": "prompts/web-design/redesign.md",
     "inputs": "Current pages, core audience, priority journey and nonnegotiable behavior",
     "mode": "task",
-    "deliverable": "A revised page or implementation-ready patch, a before/after explanation and concrete remaining risks."
+    "deliverable": "A revised page or implementation-ready patch, a before/after explanation and concrete remaining risks.",
+    "check": "Compare old and new on the same tasks and widths. Check back navigation, zoom and the failure state. Reverse changes that only move friction elsewhere."
   },
   {
     "id": "motion",
@@ -33,7 +36,8 @@
     "path": "prompts/web-design/motion.md",
     "inputs": "Screen states, purpose, device constraints and motion budget",
     "mode": "task",
-    "deliverable": "A state table, minimal implementation and a playback checklist covering the busiest moment."
+    "deliverable": "A state table, minimal implementation and a playback checklist covering the busiest moment.",
+    "check": "Try rapid reversal, repeated taps, a slow device and keyboard operation. Check whether a user can finish while the effect is running. Compare against the cut."
   },
   {
     "id": "accessibility",
@@ -42,7 +46,8 @@
     "path": "prompts/web-design/accessibility.md",
     "inputs": "Page source or screenshots, intended journey and assistive technology available",
     "mode": "task",
-    "deliverable": "Prioritized barriers with the affected step, impact, minimal remediation and a retest for each."
+    "deliverable": "Prioritized barriers with the affected step, impact, minimal remediation and a retest for each.",
+    "check": "Repeat at 200% zoom, narrow width and reduced motion where available. Identify which claims need a screen reader or real device. Never infer conformance from a scan."
   },
   {
     "id": "visual-review",
@@ -51,7 +56,8 @@
     "path": "prompts/web-design/visual-review.md",
     "inputs": "Renders at multiple sizes, user task, brand intent and constraints",
     "mode": "task",
-    "deliverable": "An annotated critique by region, proposed layout and a second-pass decision on each revision."
+    "deliverable": "An annotated critique by region, proposed layout and a second-pass decision on each revision.",
+    "check": "Tie each critique to a visible region. For each change state what would prove the critique wrong. Compare a revised render when available."
   },
   {
     "id": "design-system",
@@ -60,7 +66,8 @@
     "path": "prompts/web-design/design-system.md",
     "inputs": "Screens, component source, brand rules and platform",
     "mode": "task",
-    "deliverable": "Token definitions, reusable component contracts and a migration sequence with the first example."
+    "deliverable": "Token definitions, reusable component contracts and a migration sequence with the first example.",
+    "check": "Check error, disabled, busy, focus and high-contrast states. Show where the system needs flexibility and which original styles must remain."
   },
   {
     "id": "dashboard",
@@ -69,7 +76,8 @@
     "path": "prompts/web-design/dashboard.md",
     "inputs": "Role, recurring decision, metrics and data refresh rules",
     "mode": "task",
-    "deliverable": "A layout or usable component, data contract and example states including an explicit missing-data view."
+    "deliverable": "A layout or usable component, data contract and example states including an explicit missing-data view.",
+    "check": "Simulate missing, stale, extreme and contradictory values. Check table navigation, compact screens and non-color cues."
   },
   {
     "id": "vertical-slice",
@@ -78,7 +86,8 @@
     "path": "prompts/software-engineering/vertical-slice.md",
     "inputs": "Goal, existing stack, users and constraints",
     "mode": "task",
-    "deliverable": "Working changes or complete files with run instructions, test results, data assumptions and a rollback path."
+    "deliverable": "Working changes or complete files with run instructions, test results, data assumptions and a rollback path.",
+    "check": "Test the public behavior, a permission failure and a repeated operation. Run relevant native checks and identify any dependency on external services."
   },
   {
     "id": "onboarding",
@@ -87,7 +96,8 @@
     "path": "prompts/software-engineering/onboarding.md",
     "inputs": "Repository or selected files and the first change I need to make",
     "mode": "task",
-    "deliverable": "A compact call map, setup commands with evidence and the safest first edit."
+    "deliverable": "A compact call map, setup commands with evidence and the safest first edit.",
+    "check": "Cite paths and symbols for material claims. Check an alternate input path and mark any missing coverage. Avoid inferring behavior from names alone."
   },
   {
     "id": "debug",
@@ -96,7 +106,8 @@
     "path": "prompts/software-engineering/debug.md",
     "inputs": "Expected behavior, symptoms, reproduction steps and recent changes",
     "mode": "task",
-    "deliverable": "A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete."
+    "deliverable": "A causal explanation, patch, regression check and one remaining alternative if evidence is incomplete.",
+    "check": "Show failure before and success after when executable. Test a nearby input and the original environment. If the defect is intermittent, report frequency and uncertainty."
   },
   {
     "id": "migration",
@@ -105,7 +116,8 @@
     "path": "prompts/software-engineering/migration.md",
     "inputs": "Current contract, desired change, consumers and deployment constraints",
     "mode": "task",
-    "deliverable": "A staged migration, representative code or queries, compatibility matrix and rollback runbook."
+    "deliverable": "A staged migration, representative code or queries, compatibility matrix and rollback runbook.",
+    "check": "Simulate mixed versions, interruption halfway through, repeat execution and invalid legacy records. Define reconciliation counts and a stop threshold."
   },
   {
     "id": "refactor",
@@ -114,7 +126,8 @@
     "path": "prompts/software-engineering/refactor.md",
     "inputs": "Code, public contract and maintenance problem",
     "mode": "task",
-    "deliverable": "A reviewable patch grouped by intent, regression evidence and the trade-off still present."
+    "deliverable": "A reviewable patch grouped by intent, regression evidence and the trade-off still present.",
+    "check": "Compare normal, boundary and rejected inputs before and after. Check downstream consumers and remove speculative abstractions."
   },
   {
     "id": "performance",
@@ -123,7 +136,8 @@
     "path": "prompts/software-engineering/performance.md",
     "inputs": "Slow task, workload, target environment and existing metrics",
     "mode": "task",
-    "deliverable": "A before/after record, focused change, limitations and a revert criterion."
+    "deliverable": "A before/after record, focused change, limitations and a revert criterion.",
+    "check": "Repeat matched runs and report sample size, median and variability. Compare output correctness, tail behavior and memory costs. Label estimates clearly."
   },
   {
     "id": "code-review",
@@ -132,7 +146,8 @@
     "path": "prompts/software-engineering/code-review.md",
     "inputs": "Diff, intended behavior and constraints",
     "mode": "task",
-    "deliverable": "A severity-ordered review, test gaps and a concise merge recommendation with conditions."
+    "deliverable": "A severity-ordered review, test gaps and a concise merge recommendation with conditions.",
+    "check": "Try to disprove each issue using existing guards and tests. Cite file and line when available and identify untested areas even with no findings."
   },
   {
     "id": "test-plan",
@@ -141,7 +156,8 @@
     "path": "prompts/software-engineering/test-plan.md",
     "inputs": "Feature contract, risk tolerance and current suite",
     "mode": "task",
-    "deliverable": "A risk-to-test matrix, executable examples and a small fast development subset."
+    "deliverable": "A risk-to-test matrix, executable examples and a small fast development subset.",
+    "check": "Explain what broken implementation each test rejects. Remove duplicate assertions and detect order, clock and environment dependencies."
   },
   {
     "id": "security",
@@ -150,7 +166,8 @@
     "path": "prompts/software-engineering/security.md",
     "inputs": "Authorized code, architecture, roles and sensitive data",
     "mode": "task",
-    "deliverable": "A prioritized defensive report with evidence, mitigations and a regression test for each material issue."
+    "deliverable": "A prioritized defensive report with evidence, mitigations and a regression test for each material issue.",
+    "check": "Use only local synthetic fixtures and mock external services. Confirm allowed and denied outcomes, including stored state. Redact sensitive values and avoid live probing."
   },
   {
     "id": "release",
@@ -159,7 +176,8 @@
     "path": "prompts/software-engineering/release.md",
     "inputs": "Candidate revision, target, test evidence and rollback capabilities",
     "mode": "task",
-    "deliverable": "A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals."
+    "deliverable": "A go, hold or conditional decision with blocking evidence, rollback steps and expected healthy signals.",
+    "check": "Check the built output against source expectations. Treat missing evidence as unknown. Separate release approval from release execution."
   },
   {
     "id": "deep-research",
@@ -168,7 +186,8 @@
     "path": "prompts/research/deep-research.md",
     "inputs": "Decision, location, time window and evidence standard",
     "mode": "task",
-    "deliverable": "An answer first, a claim-to-source table, uncertainty and the evidence most likely to reverse the decision."
+    "deliverable": "An answer first, a claim-to-source table, uncertainty and the evidence most likely to reverse the decision.",
+    "check": "Verify each consequential claim against the cited passage. Identify conflicts, shared sources and material missing data. With no browsing, work from supplied sources and produce a search plan."
   },
   {
     "id": "literature",
@@ -177,7 +196,8 @@
     "path": "prompts/research/literature.md",
     "inputs": "Research question, databases, timeframe and eligibility rules",
     "mode": "task",
-    "deliverable": "A reproducible search log, evidence matrix, synthesis and ranked research questions."
+    "deliverable": "A reproducible search log, evidence matrix, synthesis and ranked research questions.",
+    "check": "Flag missing full texts, potential publication bias and repeated datasets. Distinguish gaps in the sample from gaps in the field."
   },
   {
     "id": "paper",
@@ -186,7 +206,8 @@
     "path": "prompts/research/paper.md",
     "inputs": "Paper, my background and the claim I need to understand",
     "mode": "task",
-    "deliverable": "A layered explanation, a glossary and three diagnostic questions with answers."
+    "deliverable": "A layered explanation, a glossary and three diagnostic questions with answers.",
+    "check": "Check units, baseline choice, sample and alternative explanations. Mark statements from the paper separately from your interpretation."
   },
   {
     "id": "conflict",
@@ -195,7 +216,8 @@
     "path": "prompts/research/conflict.md",
     "inputs": "Claims and available sources",
     "mode": "task",
-    "deliverable": "A reconciliation table, strongest supported conclusion and unresolved disagreements."
+    "deliverable": "A reconciliation table, strongest supported conclusion and unresolved disagreements.",
+    "check": "Find the strongest reading of each side. Specify a discriminating observation and avoid averaging incompatible estimates."
   },
   {
     "id": "reproduce",
@@ -204,7 +226,8 @@
     "path": "prompts/research/reproduce.md",
     "inputs": "Paper, available code, data access and compute budget",
     "mode": "task",
-    "deliverable": "A runnable plan or scripts, environment manifest and a discrepancy log."
+    "deliverable": "A runnable plan or scripts, environment manifest and a discrepancy log.",
+    "check": "Match intermediate counts, tolerances and baseline output. Record deviations and distinguish failed replication from insufficient access."
   },
   {
     "id": "dataset",
@@ -213,7 +236,8 @@
     "path": "prompts/data/dataset.md",
     "inputs": "Schema, representative sample and intended decision",
     "mode": "task",
-    "deliverable": "An audit summary, reproducible checks and a list of acceptable and unsupported uses."
+    "deliverable": "An audit summary, reproducible checks and a list of acceptable and unsupported uses.",
+    "check": "Check counts before and after each rule. Look for target leakage, selection bias and train/test overlap. Never overwrite raw data."
   },
   {
     "id": "experiment",
@@ -222,7 +246,8 @@
     "path": "prompts/data/experiment.md",
     "inputs": "Hypothesis, alternatives, resources and success threshold",
     "mode": "task",
-    "deliverable": "A preregistration-style plan, results table template and a decision rule."
+    "deliverable": "A preregistration-style plan, results table template and a decision rule.",
+    "check": "Check confounding, leakage, unequal budgets and sensitivity to outliers. Explain how to interpret inconclusive results."
   },
   {
     "id": "chart",
@@ -231,7 +256,8 @@
     "path": "prompts/data/chart.md",
     "inputs": "Data, audience and key decision",
     "mode": "task",
-    "deliverable": "A chart or reproducible specification with caption, accessible summary and caveats."
+    "deliverable": "A chart or reproducible specification with caption, accessible summary and caveats.",
+    "check": "Recalculate important values and check denominators, axis truncation, color dependence and uncertainty. Avoid causal language for associations."
   },
   {
     "id": "model",
@@ -240,7 +266,8 @@
     "path": "prompts/data/model.md",
     "inputs": "Prediction task, data split, deployment setting and error costs",
     "mode": "task",
-    "deliverable": "A reproducible evaluation procedure, comparison table and deployment conditions."
+    "deliverable": "A reproducible evaluation procedure, comparison table and deployment conditions.",
+    "check": "Check duplicates across splits, future information, threshold tuning and performance against the baseline. Report uncertainty and important failure examples."
   },
   {
     "id": "spreadsheet",
@@ -249,7 +276,8 @@
     "path": "prompts/data/spreadsheet.md",
     "inputs": "Source columns, calculation rules, units and desired report",
     "mode": "task",
-    "deliverable": "A workbook when supported or precise sheet layouts and formulas with a worked test case."
+    "deliverable": "A workbook when supported or precise sheet layouts and formulas with a worked test case.",
+    "check": "Hand-calculate a small example. Change one input and predict dependent outputs. Test duplicates, blank rows and zero denominators."
   },
   {
     "id": "voice",
@@ -258,7 +286,8 @@
     "path": "prompts/writing/voice.md",
     "inputs": "Draft, audience, purpose and optional writing sample",
     "mode": "task",
-    "deliverable": "A clean revision first, then up to three high-impact edits and any decisions only I can make."
+    "deliverable": "A clean revision first, then up to three high-impact edits and any decisions only I can make.",
+    "check": "Compare every factual statement, commitment and degree of certainty with the original. Flag ambiguity instead of guessing."
   },
   {
     "id": "brief",
@@ -267,7 +296,8 @@
     "path": "prompts/writing/brief.md",
     "inputs": "Decision, alternatives, evidence, deadline and reader",
     "mode": "task",
-    "deliverable": "A one-page memo with an explicit ask, rationale, risks and a fallback."
+    "deliverable": "A one-page memo with an explicit ask, rationale, risks and a fallback.",
+    "check": "Present the strongest objection to your recommendation. Check that cost, scope and timing assumptions are visible."
   },
   {
     "id": "docs",
@@ -276,7 +306,8 @@
     "path": "prompts/writing/docs.md",
     "inputs": "Tool or process, actual interface, audience and target outcome",
     "mode": "task",
-    "deliverable": "A quickstart, a troubleshooting table based on observable symptoms and a maintenance checklist."
+    "deliverable": "A quickstart, a troubleshooting table based on observable symptoms and a maintenance checklist.",
+    "check": "Trace the instructions as a new user without implicit state. Verify commands in a disposable environment when permitted. Mark untested commands."
   },
   {
     "id": "career",
@@ -285,7 +316,8 @@
     "path": "prompts/writing/career.md",
     "inputs": "Project artifacts, my role, audience and permission boundaries",
     "mode": "task",
-    "deliverable": "A concise portfolio case study, a short interview version and an evidence checklist."
+    "deliverable": "A concise portfolio case study, a short interview version and an evidence checklist.",
+    "check": "Trace each claim to an artifact. Remove confidential details, unsupported numbers and implied ownership. Keep useful qualitative evidence when metrics are absent."
   },
   {
     "id": "teach",
@@ -294,7 +326,8 @@
     "path": "prompts/learning/teach.md",
     "inputs": "Topic, learning goal, available time and prior knowledge",
     "mode": "interactive",
-    "deliverable": "A short interactive lesson ending with a transfer problem. Pause for my answer when interaction is possible."
+    "deliverable": "A short interactive lesson ending with a transfer problem. Pause for my answer when interaction is possible.",
+    "check": "Ask me to predict an outcome before revealing it. Use my answer to isolate the misconception and revisit that step."
   },
   {
     "id": "study",
@@ -303,7 +336,8 @@
     "path": "prompts/learning/study.md",
     "inputs": "Exam date, syllabus, past mistakes and realistic study windows",
     "mode": "task",
-    "deliverable": "A dated schedule, a first practice set with separate answers and a weekly progress check."
+    "deliverable": "A dated schedule, a first practice set with separate answers and a weekly progress check.",
+    "check": "Check that time fits the actual calendar. Give adjustment rules for missed sessions and persistent errors."
   },
   {
     "id": "defense",
@@ -312,7 +346,8 @@
     "path": "prompts/learning/defense.md",
     "inputs": "Abstract, methods, results, limitations and panel criteria",
     "mode": "interactive",
-    "deliverable": "Begin with the first question. After the rehearsal return a prioritized practice list and improved answer outlines."
+    "deliverable": "Begin with the first question. After the rehearsal return a prioritized practice list and improved answer outlines.",
+    "check": "Score the answer against the submitted work. Identify overclaims and distinguish missing evidence from weak delivery."
   },
   {
     "id": "proposal",
@@ -321,7 +356,8 @@
     "path": "prompts/learning/proposal.md",
     "inputs": "Question, access to participants or data, timeline and constraints",
     "mode": "task",
-    "deliverable": "A proposal outline, feasibility risks and a first pilot with success criteria."
+    "deliverable": "A proposal outline, feasibility risks and a first pilot with success criteria.",
+    "check": "Test whether each planned observation answers the question and whether consent, access and timing are realistic. Do not invent results."
   },
   {
     "id": "interview",
@@ -330,7 +366,8 @@
     "path": "prompts/learning/interview.md",
     "inputs": "Role description, experience, weak areas and time",
     "mode": "interactive",
-    "deliverable": "Begin with the first scenario, then provide targeted feedback after each response and a closing practice plan."
+    "deliverable": "Begin with the first scenario, then provide targeted feedback after each response and a closing practice plan.",
+    "check": "Distinguish missing knowledge from unclear explanation. Do not fill in experience I did not claim. Use a consistent scoring rubric."
   },
   {
     "id": "discovery",
@@ -339,7 +376,8 @@
     "path": "prompts/product/discovery.md",
     "inputs": "Target user, current workaround, problem and constraints",
     "mode": "task",
-    "deliverable": "A research script, evidence log and build, revise or stop criteria."
+    "deliverable": "A research script, evidence log and build, revise or stop criteria.",
+    "check": "Define evidence that would weaken the idea. Separate expressed enthusiasm from observed behavior and avoid invented customer quotes."
   },
   {
     "id": "scope",
@@ -348,7 +386,8 @@
     "path": "prompts/product/scope.md",
     "inputs": "Outcome, capacity, constraints and feature wishlist",
     "mode": "task",
-    "deliverable": "An ordered release backlog with acceptance criteria, exclusions and the first demonstrable slice."
+    "deliverable": "An ordered release backlog with acceptance criteria, exclusions and the first demonstrable slice.",
+    "check": "Walk one success, one failure and one recovery. Check each dependency and cut scope again if capacity is exceeded."
   },
   {
     "id": "compare",
@@ -357,7 +396,8 @@
     "path": "prompts/product/compare.md",
     "inputs": "Candidates, budget, use case and deal breakers",
     "mode": "task",
-    "deliverable": "A comparison table, conditional recommendation and short trial that could reverse it."
+    "deliverable": "A comparison table, conditional recommendation and short trial that could reverse it.",
+    "check": "Change the two most uncertain weights and see if the winner changes. Include the cost of staying put."
   },
   {
     "id": "retro",
@@ -366,7 +406,8 @@
     "path": "prompts/product/retro.md",
     "inputs": "Timeline, decisions, incidents and outcomes",
     "mode": "task",
-    "deliverable": "A timeline and one to three small experiments with suggested owners, leading indicators and review dates."
+    "deliverable": "A timeline and one to three small experiments with suggested owners, leading indicators and review dates.",
+    "check": "Check alternative explanations and whether the proposed action would have prevented a concrete recurrence."
   },
   {
     "id": "automation",
@@ -375,7 +416,8 @@
     "path": "prompts/product/automation.md",
     "inputs": "Current steps, inputs, boundaries, failure history and permitted tools",
     "mode": "task",
-    "deliverable": "A workflow diagram in text, implementation or pseudocode, dry-run output and recovery instructions. Do not activate a schedule."
+    "deliverable": "A workflow diagram in text, implementation or pseudocode, dry-run output and recovery instructions. Do not activate a schedule.",
+    "check": "Simulate duplicate events, partial completion and an uncertain response. Confirm that re-entry cannot repeat a completed action."
   },
   {
     "id": "resume",
@@ -384,7 +426,8 @@
     "path": "prompts/product/resume-work.md",
     "inputs": "Last checkpoint, goal, artifacts and observed failure",
     "mode": "task",
-    "deliverable": "A verified state summary, work completed within scope and a compact next checkpoint."
+    "deliverable": "A verified state summary, work completed within scope and a compact next checkpoint.",
+    "check": "Test that the checkpoint belongs to this revision. If records conflict, isolate the uncertain branch and progress on safe independent tasks."
   },
   {
     "id": "handoff",
@@ -393,7 +436,8 @@
     "path": "prompts/product/handoff.md",
     "inputs": "Project goal, files, decisions, status and next owner",
     "mode": "task",
-    "deliverable": "A concise handoff document, verification commands and explicit unresolved decisions."
+    "deliverable": "A concise handoff document, verification commands and explicit unresolved decisions.",
+    "check": "Check that a new contributor could locate each artifact and reproduce one result. Remove credentials, personal details and stale instructions."
   },
   {
     "id": "identity",
@@ -402,7 +446,8 @@
     "path": "prompts/creative/identity.md",
     "inputs": "Audience, positioning, name, usage contexts and exclusions",
     "mode": "task",
-    "deliverable": "Three concept sheets, a chosen direction and a reproducible starter specification."
+    "deliverable": "Three concept sheets, a chosen direction and a reproducible starter specification.",
+    "check": "Remove color and shrink each idea. Check legibility, distinctness and whether it depends on a familiar mark. Flag rights questions for review."
   },
   {
     "id": "slides",
@@ -411,7 +456,8 @@
     "path": "prompts/creative/slides.md",
     "inputs": "Source material, audience, decision and speaking time",
     "mode": "task",
-    "deliverable": "An editable deck when supported, otherwise a complete slide script with layouts, visuals, notes and source mapping."
+    "deliverable": "An editable deck when supported, otherwise a complete slide script with layouts, visuals, notes and source mapping.",
+    "check": "Verify numbers and source captions. Estimate speaking time and cut slides if the talk runs long. Check contrast and readability from the back of a room."
   },
   {
     "id": "storyboard",
@@ -420,7 +466,8 @@
     "path": "prompts/creative/storyboard.md",
     "inputs": "Subject, message, running time, format and available assets",
     "mode": "task",
-    "deliverable": "A timed shot list, asset checklist, rough animatic plan and one scene ready to prototype."
+    "deliverable": "A timed shot list, asset checklist, rough animatic plan and one scene ready to prototype.",
+    "check": "Add shot durations and check continuity, caption legibility and comprehension without audio. Cut a shot that repeats information."
   },
   {
     "id": "game",
@@ -429,7 +476,8 @@
     "path": "prompts/creative/game.md",
     "inputs": "Player fantasy, input device, session length and constraints",
     "mode": "task",
-    "deliverable": "A runnable prototype or complete minimal source with controls, a playtest script and the next balancing experiment."
+    "deliverable": "A runnable prototype or complete minimal source with controls, a playtest script and the next balancing experiment.",
+    "check": "Test failure, restart, input boundaries and an unexpected player strategy. Check whether skill changes the outcome more than luck."
   },
   {
     "id": "prompt",
@@ -438,7 +486,8 @@
     "path": "prompts/ai-workflows/prompt.md",
     "inputs": "Original prompt, intended output, limits and one disappointing result",
     "mode": "task",
-    "deliverable": "One standalone copyable prompt and a concise explanation of the most consequential edits."
+    "deliverable": "One standalone copyable prompt and a concise explanation of the most consequential edits.",
+    "check": "Walk through a normal case, an ambiguous request and a tool-limited case without executing them. State where judgment is still required."
   },
   {
     "id": "evaluation",
@@ -447,6 +496,7 @@
     "path": "prompts/ai-workflows/evaluation.md",
     "inputs": "Two approaches, representative tasks, tool access and constraints",
     "mode": "task",
-    "deliverable": "A reusable evaluation sheet and decision rule. With observations, return a supported verdict and limitations."
+    "deliverable": "A reusable evaluation sheet and decision rule. With observations, return a supported verdict and limitations.",
+    "check": "Check individual regressions, aggregate cost and timing variability. Missing telemetry remains unknown. Do not launch paid evaluations unless authorized."
   }
 ]

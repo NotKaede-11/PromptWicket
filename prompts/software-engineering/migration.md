@@ -10,44 +10,34 @@
 
 ## Copy this prompt
 
-Replace the bracketed inputs. Leave optional fields blank when they do not apply.
+Replace the bracketed brief with your material and any limits on time, access or output.
 
 ```text
-Migrate a shared contract.
+Design a migration that can pause safely while old and new versions coexist. Treat old messages, restored backups, scheduled jobs and rollback builds as active clients until there is evidence they have expired.
 
-WHAT I NEED
-Enumerate real producers, readers, caches and queued payloads. Plan a compatible expansion, a resumable migration and eventual cleanup. Keep old readers working until migration evidence supports removal. Show where rollback stops being safe.
+My material — [Current contract, desired change, consumers and deployment constraints]
 
-MY MATERIAL
-- Starting information — [Current contract, desired change, consumers and deployment constraints]
-- Constraints, exclusions and available tools — [optional]
-- Desired depth, time budget or preferred format — [optional]
+Start from the current schema and actual reader behavior. Define which information must survive a round trip and who may authorize irreversible cleanup. Keep live data untouched. Use a disposable copy or fictional records. If history or volumes are missing, provide a sizing method and leave throughput and completion dates open.
 
-Use my material first. Ask a focused question only if the answer changes the work materially. Otherwise label the assumption and proceed. Keep sensitive data private and stay within the permissions I have given.
-
-1. Establish the starting point
-
-Inspect the stack, project conventions, entry point and nearest trustworthy test before recommending tools. Trace one representative input through validation, state and output. Name the behavior that must remain stable, the consumers that rely on it and any side effect that would be expensive to repeat. Use a factual file or symbol reference for each important claim. If only excerpts are available, distinguish observed behavior from the missing parts of the call chain.
-
-2. Inventory mixed versions
+Inventory mixed versions
 
 Inventory production and offline consumers, queues, caches, exports, validators and stored examples. Document old, transitional and target shapes with a concrete payload per version. Define lossless and lossy conversions and what to do with ambiguous records. Identify authoritative fields while versions coexist.
 
-3. Design a reversible rollout
+Design a reversible rollout
 
 Sequence expansion, compatible reads, writes, backfill, cutover and retirement. For each stage give preconditions, exact change, owner role, health signal, stop condition and rollback. Make backfill resumable with stable cursors and idempotent writes. Explain concurrent edits, duplicate messages and old readers encountering new data.
 
-4. Reconcile interruptions
+Recover from a cutover that stops halfway
 
-Walk through interruption after partial progress, replay, malformed records and rollback after new-only writes. Reconcile counts and a sample of business-level values. State when a restore or forward repair becomes necessary. Withhold destructive cleanup until all readers and retention windows are accounted for.
+Draw the interruption line immediately after a durable write but before the progress marker advances. Replay the same batch. Show how to distinguish a prior successful conversion from an unrelated concurrent edit. Specify source version, conflict policy, checkpoint, quarantine destination and the reconciliation equation. If down-conversion loses information, describe a forward repair and the point after which rollback needs it.
 
-5. Challenge the result
+Retire the old format safely
+
+Pick a record from each conversion class and compare its business meaning in both formats. Track reads of the old representation across consumers and delayed jobs. Name the evidence that must accumulate over the retention period before cleanup is safe. Keep removal as a separate decision.
 
 Simulate mixed versions, interruption halfway through, repeat execution and invalid legacy records. Define reconciliation counts and a stop threshold.
 
-Use the native test runner in a safe workspace when authorized. Record fixture, expected result, observed result and revision. Exercise one ordinary path, the nearest boundary and a rejected or interrupted case. For persistent effects, inspect state after the request and after a retry. Distinguish setup failures from behavioral failures. When execution is unavailable, provide exact checks and expected assertions with clear assumptions about the environment. Never count planned checks as completed.
-
-6. Deliver the result
+Rollout and recovery record
 
 A staged migration, representative code or queries, compatibility matrix and rollback runbook.
 
@@ -56,6 +46,6 @@ Supply one row per rollout stage with compatible readers and writers, advance si
 
 ## What a useful answer looks like
 
-An address without a postal code may require a review state. Preserve the original string and record the reason rather than inventing a placeholder that later systems treat as valid.
+> In a batch of 100 legacy addresses, 93 parse, 5 need review and 2 changed after the read. Account for all 100. Retry the 2 against current versions, keep the 5 original strings and hold field removal while a replay consumer can still require them.
 
 A backfill count of 100% says nothing about whether the mapping preserved meaning.
