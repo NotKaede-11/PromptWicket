@@ -1,0 +1,352 @@
+[
+  {
+    "id": "portfolio-lab",
+    "title": "Build five distinct portfolios",
+    "category": "Web and interface design",
+    "path": "prompts/portfolio-lab.md",
+    "inputs": "My approved biography, work samples, design constraints and preferred tools"
+  },
+  {
+    "id": "design-research",
+    "title": "Research a visual direction",
+    "category": "Web and interface design",
+    "path": "prompts/design-research.md",
+    "inputs": "Audience, product, existing screenshots, references and desired impression"
+  },
+  {
+    "id": "redesign",
+    "title": "Rescue an existing website",
+    "category": "Web and interface design",
+    "path": "prompts/redesign.md",
+    "inputs": "Current pages, core audience, priority journey and nonnegotiable behavior"
+  },
+  {
+    "id": "motion",
+    "title": "Direct an interaction sequence",
+    "category": "Web and interface design",
+    "path": "prompts/motion.md",
+    "inputs": "Screen states, purpose, device constraints and motion budget"
+  },
+  {
+    "id": "accessibility",
+    "title": "Trace an accessible journey",
+    "category": "Web and interface design",
+    "path": "prompts/accessibility.md",
+    "inputs": "Page source or screenshots, intended journey and assistive technology available"
+  },
+  {
+    "id": "visual-review",
+    "title": "Critique a rendered interface",
+    "category": "Web and interface design",
+    "path": "prompts/visual-review.md",
+    "inputs": "Renders at multiple sizes, user task, brand intent and constraints"
+  },
+  {
+    "id": "design-system",
+    "title": "Extract a design system",
+    "category": "Web and interface design",
+    "path": "prompts/design-system.md",
+    "inputs": "Screens, component source, brand rules and platform"
+  },
+  {
+    "id": "vertical-slice",
+    "title": "Build the first working feature",
+    "category": "Software development",
+    "path": "prompts/vertical-slice.md",
+    "inputs": "Goal, existing stack, users and constraints"
+  },
+  {
+    "id": "onboarding",
+    "title": "Understand an unfamiliar codebase",
+    "category": "Software development",
+    "path": "prompts/onboarding.md",
+    "inputs": "Repository or selected files and the first change I need to make"
+  },
+  {
+    "id": "debug",
+    "title": "Diagnose a stubborn defect",
+    "category": "Software development",
+    "path": "prompts/debug.md",
+    "inputs": "Expected behavior, symptoms, reproduction steps and recent changes"
+  },
+  {
+    "id": "migration",
+    "title": "Migrate a shared contract",
+    "category": "Software development",
+    "path": "prompts/migration.md",
+    "inputs": "Current contract, desired change, consumers and deployment constraints"
+  },
+  {
+    "id": "refactor",
+    "title": "Refactor without changing behavior",
+    "category": "Software development",
+    "path": "prompts/refactor.md",
+    "inputs": "Code, public contract and maintenance problem"
+  },
+  {
+    "id": "performance",
+    "title": "Find a real performance bottleneck",
+    "category": "Software development",
+    "path": "prompts/performance.md",
+    "inputs": "Slow task, workload, target environment and existing metrics"
+  },
+  {
+    "id": "code-review",
+    "title": "Review a proposed change",
+    "category": "Software development",
+    "path": "prompts/code-review.md",
+    "inputs": "Diff, intended behavior and constraints"
+  },
+  {
+    "id": "test-plan",
+    "title": "Design tests that catch regressions",
+    "category": "Software development",
+    "path": "prompts/test-plan.md",
+    "inputs": "Feature contract, risk tolerance and current suite"
+  },
+  {
+    "id": "security",
+    "title": "Review application trust boundaries",
+    "category": "Software development",
+    "path": "prompts/security.md",
+    "inputs": "Authorized code, architecture, roles and sensitive data"
+  },
+  {
+    "id": "release",
+    "title": "Prepare a release decision",
+    "category": "Software development",
+    "path": "prompts/release.md",
+    "inputs": "Candidate revision, target, test evidence and rollback capabilities"
+  },
+  {
+    "id": "deep-research",
+    "title": "Investigate a consequential question",
+    "category": "Research and data",
+    "path": "prompts/deep-research.md",
+    "inputs": "Decision, location, time window and evidence standard"
+  },
+  {
+    "id": "literature",
+    "title": "Map a research field",
+    "category": "Research and data",
+    "path": "prompts/literature.md",
+    "inputs": "Research question, databases, timeframe and eligibility rules"
+  },
+  {
+    "id": "paper",
+    "title": "Read a difficult paper",
+    "category": "Research and data",
+    "path": "prompts/paper.md",
+    "inputs": "Paper, my background and the claim I need to understand"
+  },
+  {
+    "id": "conflict",
+    "title": "Resolve conflicting sources",
+    "category": "Research and data",
+    "path": "prompts/conflict.md",
+    "inputs": "Claims and available sources"
+  },
+  {
+    "id": "dataset",
+    "title": "Audit a dataset before modeling",
+    "category": "Research and data",
+    "path": "prompts/dataset.md",
+    "inputs": "Schema, representative sample and intended decision"
+  },
+  {
+    "id": "experiment",
+    "title": "Plan a fair comparison",
+    "category": "Research and data",
+    "path": "prompts/experiment.md",
+    "inputs": "Hypothesis, alternatives, resources and success threshold"
+  },
+  {
+    "id": "chart",
+    "title": "Explain data visually",
+    "category": "Research and data",
+    "path": "prompts/chart.md",
+    "inputs": "Data, audience and key decision"
+  },
+  {
+    "id": "model",
+    "title": "Evaluate a predictive model",
+    "category": "Research and data",
+    "path": "prompts/model.md",
+    "inputs": "Prediction task, data split, deployment setting and error costs"
+  },
+  {
+    "id": "reproduce",
+    "title": "Reproduce a published result",
+    "category": "Research and data",
+    "path": "prompts/reproduce.md",
+    "inputs": "Paper, available code, data access and compute budget"
+  },
+  {
+    "id": "voice",
+    "title": "Edit without losing my voice",
+    "category": "Writing and learning",
+    "path": "prompts/voice.md",
+    "inputs": "Draft, audience, purpose and optional writing sample"
+  },
+  {
+    "id": "brief",
+    "title": "Write a decision memo",
+    "category": "Writing and learning",
+    "path": "prompts/brief.md",
+    "inputs": "Decision, alternatives, evidence, deadline and reader"
+  },
+  {
+    "id": "docs",
+    "title": "Write documentation someone can follow",
+    "category": "Writing and learning",
+    "path": "prompts/docs.md",
+    "inputs": "Tool or process, actual interface, audience and target outcome"
+  },
+  {
+    "id": "teach",
+    "title": "Teach a difficult concept",
+    "category": "Writing and learning",
+    "path": "prompts/teach.md",
+    "inputs": "Topic, learning goal, available time and prior knowledge"
+  },
+  {
+    "id": "study",
+    "title": "Build a study plan that adapts",
+    "category": "Writing and learning",
+    "path": "prompts/study.md",
+    "inputs": "Exam date, syllabus, past mistakes and realistic study windows"
+  },
+  {
+    "id": "defense",
+    "title": "Rehearse an oral defense",
+    "category": "Writing and learning",
+    "path": "prompts/defense.md",
+    "inputs": "Abstract, methods, results, limitations and panel criteria"
+  },
+  {
+    "id": "proposal",
+    "title": "Turn an idea into a feasible study",
+    "category": "Writing and learning",
+    "path": "prompts/proposal.md",
+    "inputs": "Question, access to participants or data, timeline and constraints"
+  },
+  {
+    "id": "discovery",
+    "title": "Test a product idea before building",
+    "category": "Product and operations",
+    "path": "prompts/discovery.md",
+    "inputs": "Target user, current workaround, problem and constraints"
+  },
+  {
+    "id": "scope",
+    "title": "Cut a product down to a useful first release",
+    "category": "Product and operations",
+    "path": "prompts/scope.md",
+    "inputs": "Outcome, capacity, constraints and feature wishlist"
+  },
+  {
+    "id": "compare",
+    "title": "Choose between competing products",
+    "category": "Product and operations",
+    "path": "prompts/compare.md",
+    "inputs": "Candidates, budget, use case and deal breakers"
+  },
+  {
+    "id": "retro",
+    "title": "Run a blameless project retrospective",
+    "category": "Product and operations",
+    "path": "prompts/retro.md",
+    "inputs": "Timeline, decisions, incidents and outcomes"
+  },
+  {
+    "id": "automation",
+    "title": "Automate a repeated process safely",
+    "category": "Product and operations",
+    "path": "prompts/automation.md",
+    "inputs": "Current steps, inputs, boundaries, failure history and permitted tools"
+  },
+  {
+    "id": "resume",
+    "title": "Resume interrupted work",
+    "category": "Product and operations",
+    "path": "prompts/resume.md",
+    "inputs": "Last checkpoint, goal, artifacts and observed failure"
+  },
+  {
+    "id": "identity",
+    "title": "Develop an original brand identity",
+    "category": "Creative production",
+    "path": "prompts/identity.md",
+    "inputs": "Audience, positioning, name, usage contexts and exclusions"
+  },
+  {
+    "id": "slides",
+    "title": "Build a presentation around a decision",
+    "category": "Creative production",
+    "path": "prompts/slides.md",
+    "inputs": "Source material, audience, decision and speaking time"
+  },
+  {
+    "id": "storyboard",
+    "title": "Storyboard an original short animation",
+    "category": "Creative production",
+    "path": "prompts/storyboard.md",
+    "inputs": "Subject, message, running time, format and available assets"
+  },
+  {
+    "id": "game",
+    "title": "Prototype a distinctive playable loop",
+    "category": "Creative production",
+    "path": "prompts/game.md",
+    "inputs": "Player fantasy, input device, session length and constraints"
+  },
+  {
+    "id": "dashboard",
+    "title": "Design a dashboard for action",
+    "category": "Creative production",
+    "path": "prompts/dashboard.md",
+    "inputs": "Role, recurring decision, metrics and data refresh rules"
+  },
+  {
+    "id": "spreadsheet",
+    "title": "Build an auditable spreadsheet",
+    "category": "Creative production",
+    "path": "prompts/spreadsheet.md",
+    "inputs": "Source columns, calculation rules, units and desired report"
+  },
+  {
+    "id": "prompt",
+    "title": "Improve a prompt against its actual goal",
+    "category": "AI and professional practice",
+    "path": "prompts/prompt.md",
+    "inputs": "Original prompt, intended output, limits and one disappointing result"
+  },
+  {
+    "id": "evaluation",
+    "title": "Evaluate an AI workflow fairly",
+    "category": "AI and professional practice",
+    "path": "prompts/evaluation.md",
+    "inputs": "Two approaches, representative tasks, tool access and constraints"
+  },
+  {
+    "id": "career",
+    "title": "Build a credible project case study",
+    "category": "AI and professional practice",
+    "path": "prompts/career.md",
+    "inputs": "Project artifacts, my role, audience and permission boundaries"
+  },
+  {
+    "id": "interview",
+    "title": "Practice a role-specific interview",
+    "category": "AI and professional practice",
+    "path": "prompts/interview.md",
+    "inputs": "Role description, experience, weak areas and time"
+  },
+  {
+    "id": "handoff",
+    "title": "Prepare a reliable project handoff",
+    "category": "AI and professional practice",
+    "path": "prompts/handoff.md",
+    "inputs": "Project goal, files, decisions, status and next owner"
+  }
+]
