@@ -1,6 +1,6 @@
 # PromptWicket
 
-50 standalone AI prompts for software development, web design, research, data analysis, writing, learning, product decisions, creative work and AI evaluation. Pick a task, paste one block into your preferred assistant and replace the bracketed brief. No installation required.
+A library of 50 standalone AI prompts with worked examples and quality checks. Choose a task in coding, web design, research, data analysis, writing, learning, product decisions, creative work or AI evaluation. Copy one block into your preferred assistant and replace the bracketed brief. No installation required.
 
 **Quick picks** · [Build five portfolios](prompts/web-design/portfolio-lab.md) · [Fix a stubborn bug](prompts/software-engineering/debug.md) · [Research a decision](prompts/research/deep-research.md) · [Practice an interview](prompts/learning/interview.md)
 
